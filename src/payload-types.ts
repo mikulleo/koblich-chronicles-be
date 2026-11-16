@@ -3285,7 +3285,7 @@ export interface MindsetConfig {
     /**
      * Claude model to use for evaluations
      */
-    model?: ('claude-sonnet-5' | 'claude-opus-5') | null;
+    model?: ('claude-sonnet-5-5' | 'claude-opus-5-5') | null;
     /**
      * Maximum tokens for AI response (default: 4000). Claude 5 models think by default, and thinking tokens count against this budget — keep headroom above the length of the JSON answer itself or the response gets truncated.
      */

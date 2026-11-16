@@ -138,10 +138,10 @@ export const MindsetConfig: GlobalConfig = {
         {
           name: 'model',
           type: 'select',
-          defaultValue: 'claude-sonnet-5',
+          defaultValue: 'claude-sonnet-5-5',
           options: [
-            { label: 'Claude Sonnet 5', value: 'claude-sonnet-5' },
-            { label: 'Claude Opus 5', value: 'claude-opus-5' },
+            { label: 'Claude Sonnet 5.5', value: 'claude-sonnet-5-5' },
+            { label: 'Claude Opus 5.5', value: 'claude-opus-5-5' },
           ],
           admin: {
             description: 'Claude model to use for evaluations',

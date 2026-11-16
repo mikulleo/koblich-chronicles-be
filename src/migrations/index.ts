@@ -16,6 +16,7 @@ import * as migration_20260824_100000_add_break_even_secured_to_trades from './2
 import * as migration_20261110_100000_add_action_journal from './20261110_100000_add_action_journal';
 import * as migration_20261111_100000_add_gratitude_journal from './20261111_100000_add_gratitude_journal';
 import * as migration_20261111_120000_add_pre_market_notes_three_ps from './20261111_120000_add_pre_market_notes_three_ps';
+import * as migration_20261116_100000_update_mindset_model_ids_claude_5_5 from './20261116_100000_update_mindset_model_ids_claude_5_5';
 
 export const migrations = [
   {
@@ -107,5 +108,10 @@ export const migrations = [
     up: migration_20261111_120000_add_pre_market_notes_three_ps.up,
     down: migration_20261111_120000_add_pre_market_notes_three_ps.down,
     name: '20261111_120000_add_pre_market_notes_three_ps',
+  },
+  {
+    up: migration_20261116_100000_update_mindset_model_ids_claude_5_5.up,
+    down: migration_20261116_100000_update_mindset_model_ids_claude_5_5.down,
+    name: '20261116_100000_update_mindset_model_ids_claude_5_5',
   },
 ];

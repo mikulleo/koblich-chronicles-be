@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-11-12T11:47:22.277Z",
+  "dateRange": {
+    "start": "2026-11-01",
+    "end": "2026-11-12",
+    "label": "1 Nov 2026 – 12 Nov 2026"
+  },
+  "excludedUserIds": [],
+  "activeOnly": false,
+  "users": [
+    {
+      "id": "6",
+      "name": "Leos Mikulka",
+      "file": "users/6-leos-mikulka.html",
+      "checkIns": 8,
+      "disciplineLogs": 8,
+      "evaluations": 9,
+      "journals": 7
+    }
+  ]
+}

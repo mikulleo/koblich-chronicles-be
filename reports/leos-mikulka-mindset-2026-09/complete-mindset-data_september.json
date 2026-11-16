@@ -1,0 +1,3395 @@
+{
+  "exportMetadata": {
+    "generatedAt": "2026-10-02T17:55:37.192Z",
+    "databaseMode": "read-only",
+    "scope": "Trading Gym Mindset — one exact production user",
+    "dateRange": {
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "label": "1 Sept 2026 – 30 Sept 2026",
+      "dateFieldPolicy": "Check-ins, discipline logs, AI evaluations, and journals are filtered by their primary date field. Discipline rules are included as a current reference snapshot."
+    }
+  },
+  "sourceNotes": {
+    "aiEvaluations": "Stored in mindset_evaluations. The complete generated AI output is included below for every evaluation and regeneration.",
+    "deterministicInsights": "The /mental-check-ins/insights response is generated server-side on request from the stored check-ins; it is not persisted as its own record.",
+    "whatYouMightNotKnowAboutYourself": "Computed client-side from stored AI pattern tags, AI scores, and self-reported check-ins. The exact current derived snapshot is included below.",
+    "disciplineRules": "Rules are not day-scoped records. All current rule definitions are included so September discipline entries remain understandable."
+  },
+  "user": {
+    "id": 6,
+    "name": "Leos Mikulka",
+    "email": "mikulkal@atlas.cz",
+    "country": "CZ",
+    "preferences": {
+      "defaultTimeframe": "month",
+      "defaultChartView": "grid",
+      "targetPositionSize": 25000
+    },
+    "createdAt": "2026-03-25T20:45:47.779Z",
+    "updatedAt": "2026-09-09T10:19:30.115Z"
+  },
+  "storedProductionData": {
+    "mentalCheckIns": [
+      {
+        "id": 131,
+        "user": 6,
+        "date": "2026-09-01T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-01T08:33:02.443Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 2,
+            "fomoLevel": 2
+          },
+          "contextFlags": [
+            "market_volatile"
+          ],
+          "intentions": [
+            "stay_patient",
+            "stick_to_plan"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-09-02T06:23:18.621Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "This was extremely well managed session. No forced longs - there was a temptation - but I came quickly to the conclusion \"this is just a temptation, this was not in my plan for today\" (and you know what - it reversed hard into the closed... I'd be forced to take a loss on my trigger; so good job). \nPlanned short trade triggered on hard stops and quickly moved to breakeven = capital protection #1 under current conditions. \nNo remorse on taking other exits. ",
+            "whatWentPoorly": "Slight micromanagement on the profitable trades, could have captured a tiny bit more. ",
+            "lessonsLearned": "FOMO never wins.",
+            "tomorrowFocus": "If today was a weak session when there was still a chance to short, now we're on the crossroads: getting oversold (shorts can get quickly punished) VS bad conditions for longs (rally can be just a dead-cat bounce) -> tomorrow is even more important \"sit out day\" ",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-02T06:23:18.857Z",
+        "createdAt": "2026-09-01T08:33:02.535Z"
+      },
+      {
+        "id": 132,
+        "user": 6,
+        "date": "2026-09-02T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-03T09:20:04.119Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "market_volatile"
+          ],
+          "intentions": [
+            "protect_gains",
+            "avoid_fomo"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-09-03T09:23:22.752Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "Rock solid. As planned - I did absolutely nothing.",
+            "whatWentPoorly": "- Honestly one position, which is acting extremely well against the market, I cancelled my buy (as my process said: \"Do nothing\") - no remorse at all since I avoided FOMO (it could have reversed), but I have to watch out not getting overly passive. \n- Given I did absolutely nothing, I could still be a bit more present to my ego and completely let go & get to a mindset outside of the trading world",
+            "lessonsLearned": "Today was a clear example of: there is time to go long, time to go short and and time to go fishing ... no we're in the \"fishing\" point in time",
+            "tomorrowFocus": "...sitting on my hands continued",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": [
+            "not_taking_setups"
+          ]
+        },
+        "analysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "inaccurate",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-03T09:23:23.161Z",
+        "createdAt": "2026-09-03T09:20:04.252Z"
+      },
+      {
+        "id": 133,
+        "user": 6,
+        "date": "2026-09-03T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-04T06:30:45.423Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 5,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "market_volatile"
+          ],
+          "intentions": [
+            "stick_to_plan"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-09-04T06:32:21.672Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 4,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "No audibles, sitting on my hands, only the \"hard stops\" planned trades",
+            "whatWentPoorly": "Wasn't present enough from the start - the 1st short had an opportunity to take profits in like 1-2 mins after opening, then in reversed.\nHanging on my losses a bit too tight instead of reducing into the close. ",
+            "lessonsLearned": "",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": [
+            "moving_stops"
+          ]
+        },
+        "analysis": {
+          "stateConsistency": -0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-04T06:32:21.864Z",
+        "createdAt": "2026-09-04T06:30:45.557Z"
+      },
+      {
+        "id": 135,
+        "user": 6,
+        "date": "2026-09-04T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-08T05:21:15.791Z",
+          "ratings": {
+            "focus": 4,
+            "patience": 4,
+            "confidence": 2,
+            "calmness": 2,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [],
+          "intentions": [
+            "protect_gains",
+            "stay_calm"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-09-08T05:22:20.990Z",
+          "ratings": {
+            "planAdherence": 3,
+            "emotionalStability": 2,
+            "selectivity": 3
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": true,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I didn't spiral - I bit the loss at the end and moved on; no revenge trading",
+            "whatWentPoorly": "I moved my stop on the short and ignored the strength - I should have instead be long and capture gains",
+            "lessonsLearned": "First loss is the best loss",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": -1,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-08T05:22:21.281Z",
+        "createdAt": "2026-09-08T05:21:15.922Z"
+      },
+      {
+        "id": 136,
+        "user": 6,
+        "date": "2026-09-09T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-09T10:24:02.094Z",
+          "ratings": {
+            "focus": 4,
+            "patience": 5,
+            "confidence": 3,
+            "calmness": 4,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "recent_loss",
+            "market_volatile"
+          ],
+          "intentions": [
+            "stay_patient"
+          ],
+          "biggestRisk": "overtrading"
+        },
+        "postMarket": {
+          "completedAt": null,
+          "ratings": {
+            "planAdherence": null,
+            "emotionalStability": null,
+            "selectivity": null
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": null,
+            "whatWentPoorly": null,
+            "lessonsLearned": null,
+            "tomorrowFocus": null,
+            "emotionalHighlight": null
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "updatedAt": "2026-09-09T10:24:02.234Z",
+        "createdAt": "2026-09-09T10:24:02.233Z"
+      },
+      {
+        "id": 137,
+        "user": 6,
+        "date": "2026-09-14T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-14T18:18:21.639Z",
+          "ratings": {
+            "focus": 2,
+            "patience": 3,
+            "confidence": 1,
+            "calmness": 1,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "recent_loss",
+            "losing_streak",
+            "market_volatile"
+          ],
+          "intentions": [
+            "stay_calm"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-09-16T05:48:29.811Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 2,
+            "selectivity": 3
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": true,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "",
+            "whatWentPoorly": "",
+            "lessonsLearned": "Overall I'm getting my stress-level maxed out due to excessive risk. I was a bit saved by the bell, however it is clear that my wrong timing (\"We are at the end of correction - deeply oversold - I should be building up positions\" vs \"I know at these levels even more significant flush can come that can further take down my equity\") is doing a lot of damage.",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": [
+            "moving_stops"
+          ]
+        },
+        "analysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 0,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": [
+            "post-loss reactivity"
+          ]
+        },
+        "updatedAt": "2026-09-16T05:48:30.010Z",
+        "createdAt": "2026-09-14T18:18:21.832Z"
+      },
+      {
+        "id": 138,
+        "user": 6,
+        "date": "2026-09-16T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-16T10:32:58.668Z",
+          "ratings": {
+            "focus": 3,
+            "patience": 1,
+            "confidence": 1,
+            "calmness": 2,
+            "urgencyToMakeMoney": 3,
+            "fomoLevel": 3
+          },
+          "contextFlags": [
+            "account_at_low",
+            "big_news_day",
+            "market_volatile"
+          ],
+          "intentions": [
+            "stay_calm",
+            "stay_patient"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-09-17T05:52:42.484Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 2,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I managed to sit on my hands and do zero trades despite being pulled in by many FOMO factors in extremely narrow leadership. Looking at the action at the close - this would cost me additional risk and I'd have additional losses. ",
+            "whatWentPoorly": "Emotional rollercoaster - watching closely P&L go up&down - no detachment. \nOne name - HOOD - I know it's volatile and probably long-term play - but instead of closing it and biting the loss I am putting a bit more risk on (0.75% of equity more) by moving the stop lower.",
+            "lessonsLearned": "Sit out is the power",
+            "tomorrowFocus": "Evaluate the market - Day 2 post-FOMC may be very important tell.",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 1.5,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-17T05:52:42.664Z",
+        "createdAt": "2026-09-16T10:32:58.948Z"
+      },
+      {
+        "id": 139,
+        "user": 6,
+        "date": "2026-09-17T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-17T11:10:01.996Z",
+          "ratings": {
+            "focus": 3,
+            "patience": 4,
+            "confidence": 2,
+            "calmness": 2,
+            "urgencyToMakeMoney": 3,
+            "fomoLevel": 5
+          },
+          "contextFlags": [
+            "market_volatile",
+            "account_at_low"
+          ],
+          "intentions": [
+            "avoid_fomo",
+            "stay_patient",
+            "stay_calm"
+          ],
+          "biggestRisk": "fomo_entries"
+        },
+        "postMarket": {
+          "completedAt": "2026-09-19T17:41:38.762Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 4,
+            "selectivity": 4
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I was very selective with getting onboard.\nDidn't panic or micromanage anything.\nNo excessive FOMO",
+            "whatWentPoorly": "Kind of glued to the P&L very closely, this is unnecessary - triggers ego excessively\nToo much hesitation causing me to buy a tiny bit extended - I should have tried a tiny position already on the strong open (tough \"hindsight\" - because on the other hand the rule of waiting first 60-90min before things settle paid of this year - there were too many reversals)",
+            "lessonsLearned": "",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 1.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-19T17:41:39.077Z",
+        "createdAt": "2026-09-17T11:10:02.199Z"
+      },
+      {
+        "id": 141,
+        "user": 6,
+        "date": "2026-09-23T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-23T12:46:34.899Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 3,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "recent_win"
+          ],
+          "intentions": [
+            "stay_calm",
+            "protect_gains",
+            "be_selective"
+          ],
+          "biggestRisk": "revenge_trading"
+        },
+        "postMarket": {
+          "completedAt": "2026-09-24T04:50:59.360Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 4,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I adhered fully to the plan. Sat on my hands - despite quite a bad day, I honored my stops and didn't force anything",
+            "whatWentPoorly": "After taking one of my stops seeing it pop back a little (less than 1%) I immediately started having second thoughts - \"maybe I was too tight on my stop\" - instead of just having a 10-second memory and let it go immediately",
+            "lessonsLearned": "Sometimes sitting is really the best - but most importantly what is showing that the patience and not forcing much in last 2 days was a good decision - it could cost me here today. ",
+            "tomorrowFocus": "Assess how the market is acting pre-market - see leaders, deliberately choose if there is any potential involvement ",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-09-24T04:50:59.602Z",
+        "createdAt": "2026-09-23T12:46:35.084Z"
+      },
+      {
+        "id": 143,
+        "user": 6,
+        "date": "2026-09-29T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-09-29T18:53:15.818Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 2,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "end_of_month",
+            "market_volatile"
+          ],
+          "intentions": [
+            "stay_calm",
+            "stick_to_plan"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": null,
+          "ratings": {
+            "planAdherence": null,
+            "emotionalStability": null,
+            "selectivity": null
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": null,
+            "whatWentPoorly": null,
+            "lessonsLearned": null,
+            "tomorrowFocus": null,
+            "emotionalHighlight": null
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "updatedAt": "2026-09-29T18:53:16.093Z",
+        "createdAt": "2026-09-29T18:53:16.093Z"
+      },
+      {
+        "id": 144,
+        "user": 6,
+        "date": "2026-09-30T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-10-01T05:26:44.607Z",
+          "ratings": {
+            "focus": 4,
+            "patience": 4,
+            "confidence": 4,
+            "calmness": 4,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "end_of_month"
+          ],
+          "intentions": [
+            "protect_gains"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-10-01T05:31:24.438Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 4,
+            "selectivity": 3
+          },
+          "behaviors": {
+            "forcedTrades": true,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "Honored the stops - HOOD which fundamentally/theme-wise was the name in my portfolio \"I trusted the most\" - but I had to respect the stops unfortunately. \nManaged to rather let go after the stop - avoided any revenge trading. \nStayed calm even the portfolio went into drawdown - defaulting to natural price action of single names. \nNames that I forced - closed for breakeven when they did not work (instead of letting them slip into a loss)",
+            "whatWentPoorly": "Forced unnecessary too many trades (3). \nCaused myself an anger/stress unnecessary - watching P&L instead of closing the platform and go to take a nap",
+            "lessonsLearned": "Look trading is \"simple\", not easy - honor stops, do not panic over drawdown when things are acting fine",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": [
+            "overtrading"
+          ]
+        },
+        "analysis": {
+          "stateConsistency": -0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-10-01T05:31:24.876Z",
+        "createdAt": "2026-10-01T05:26:44.727Z"
+      }
+    ],
+    "disciplineRules": [
+      {
+        "id": 4,
+        "user": 6,
+        "title": "Hard stops only",
+        "description": "Even when a name can be spready, honor the stops. You may get picked up but will save damage during other times.",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-03-30T18:34:29.803Z",
+        "createdAt": "2026-03-28T18:59:52.554Z"
+      },
+      {
+        "id": 5,
+        "user": 6,
+        "title": "Decent cushion names - wait for 10day/20day MA close",
+        "description": "Leaders lead - and usually the longest",
+        "category": "exit_rules",
+        "isActive": true,
+        "updatedAt": "2026-03-30T18:40:34.899Z",
+        "createdAt": "2026-03-30T18:40:34.899Z"
+      },
+      {
+        "id": 6,
+        "user": 6,
+        "title": "Never more than 1.5% risk on trade (unless a decent cushion)",
+        "description": "Unless at least ~50% cushion, never risk more than 1.5% of equity\nNo traction: max 0.25%\n<50%: max 1.5%\n>50%: max 2.5%",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:00:57.955Z",
+        "createdAt": "2026-03-30T18:41:39.717Z"
+      },
+      {
+        "id": 9,
+        "user": 6,
+        "title": "sDDR rules",
+        "description": "House money is house money! If you have it, don't lose it\nNo cushion: ~half of profits up to +16%\n+16-50%: max 8%\n+50-100%: max 12%\n+100% above: max 15%",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-06-09T12:53:46.296Z",
+        "createdAt": "2026-03-30T18:43:08.839Z"
+      },
+      {
+        "id": 10,
+        "user": 6,
+        "title": "Increasing equity risk",
+        "description": "Can increase only if 2 consecutive trades are working OR 2R+ has been paid",
+        "category": "position_sizing",
+        "isActive": false,
+        "updatedAt": "2026-08-05T07:40:47.177Z",
+        "createdAt": "2026-04-14T06:01:46.454Z"
+      },
+      {
+        "id": 11,
+        "user": 6,
+        "title": "No size increase if equity below 10day MA",
+        "description": "Cannot increase position size on a new trade if equity below 10day MA",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:02:29.877Z",
+        "createdAt": "2026-04-14T06:02:29.877Z"
+      },
+      {
+        "id": 12,
+        "user": 6,
+        "title": "Size decrease if equity below 20day MA",
+        "description": "Must decrease position size on a new trade if equity below 20day MA",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:02:53.245Z",
+        "createdAt": "2026-04-14T06:02:53.245Z"
+      },
+      {
+        "id": 13,
+        "user": 6,
+        "title": "No traction right off the gate",
+        "description": "If a new position is more than 1% below the buy price on the buy date -> cut in half",
+        "category": "exit_rules",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:03:19.222Z",
+        "createdAt": "2026-04-14T06:03:19.222Z"
+      },
+      {
+        "id": 14,
+        "user": 6,
+        "title": "Journal",
+        "description": "Even if bullet points, check on yourself pre-during-post",
+        "category": "routine",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:40:36.147Z",
+        "createdAt": "2026-04-14T06:03:52.902Z"
+      },
+      {
+        "id": 16,
+        "user": 6,
+        "title": "No Shotgun Approach",
+        "description": "Progressive Exposure - max. 2 new positions at the same time.\nCannot increase until traction on those 2 (2R, ideally 3R+).\nOtherwise this disturbs sDDR as I need to move stops to keep it under control and I'm facing the risk of circumventing winners.",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-08-12T11:56:40.489Z",
+        "createdAt": "2026-05-10T17:39:01.558Z"
+      },
+      {
+        "id": 17,
+        "user": 6,
+        "title": "Tomorrow Be Somebody Greater Than Today",
+        "description": "",
+        "category": "emotional",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:40:25.750Z",
+        "createdAt": "2026-05-10T17:40:25.749Z"
+      },
+      {
+        "id": 18,
+        "user": 6,
+        "title": "Am I me as a trader? ",
+        "description": "Pre-market: is this my process? \nPost-market (during close): am I on my process?\nDuring: is it my process or my ego?",
+        "category": "emotional",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:41:54.835Z",
+        "createdAt": "2026-05-10T17:41:54.835Z"
+      },
+      {
+        "id": 22,
+        "user": 6,
+        "title": "sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity",
+        "description": "",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-08-07T11:09:43.971Z",
+        "createdAt": "2026-08-07T11:09:43.971Z"
+      }
+    ],
+    "disciplineLogs": [
+      {
+        "id": 45,
+        "user": 6,
+        "date": "2026-09-01T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984c9"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984ca"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984cb"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984cc"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984cd"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984ce"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984cf"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984d0"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984d1"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984d2"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984d3"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a97bfeeb2c649003ff984d4"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-09-02T06:19:26.102Z",
+        "createdAt": "2026-09-02T06:19:26.102Z"
+      },
+      {
+        "id": 46,
+        "user": 6,
+        "date": "2026-09-02T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984d9"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984da"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984db"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984dc"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984dd"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984de"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984df"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984e0"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984e1"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984e2"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984e3"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a993cebb2c649003ff984e4"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-09-03T09:24:59.751Z",
+        "createdAt": "2026-09-03T09:24:59.750Z"
+      },
+      {
+        "id": 47,
+        "user": 6,
+        "date": "2026-09-03T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984eb"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984ec"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984ed"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984ee"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984ef"
+          },
+          {
+            "rule": 13,
+            "status": "violated",
+            "notes": "I knew there is an overnight risk of shorts further gapping but in my view they're still \"laggards\" and a good hedge - honestly I'm kind of stuck in between \"hopeful\" and \"fear of loss\" ",
+            "mentalStateAtViolation": "fearful",
+            "id": "6a9a6579b2c649003ff984f0"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f1"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f2"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f3"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f4"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f5"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6a9a6579b2c649003ff984f6"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 11,
+          "violated": 1,
+          "complianceRate": 92
+        },
+        "updatedAt": "2026-09-04T06:30:17.142Z",
+        "createdAt": "2026-09-04T06:30:17.142Z"
+      },
+      {
+        "id": 48,
+        "user": 6,
+        "date": "2026-09-15T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "violated",
+            "notes": "as written in my journal - all of this is coming from knowing we're at the end of a correction (but it can take an another ugly slide and 1-3 weeks extra)",
+            "mentalStateAtViolation": "frustrated",
+            "id": "6aaa2f5e4722de003f1dbb09"
+          },
+          {
+            "rule": 18,
+            "status": "violated",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0a"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0b"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0c"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0d"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0e"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb0f"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb10"
+          },
+          {
+            "rule": 9,
+            "status": "violated",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb11"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb12"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb13"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aaa2f5e4722de003f1dbb14"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 9,
+          "violated": 3,
+          "complianceRate": 75
+        },
+        "updatedAt": "2026-09-16T05:55:42.065Z",
+        "createdAt": "2026-09-16T05:55:22.232Z"
+      },
+      {
+        "id": 49,
+        "user": 6,
+        "date": "2026-09-16T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb19"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1a"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1b"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1c"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1d"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1e"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb1f"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb20"
+          },
+          {
+            "rule": 9,
+            "status": "violated",
+            "notes": "sDDR rules + Hard stops only is basically one breach --> by moving my stop lower I breached the overall risk ... not sure if to call it FOMO or rather Fear or Being Stopped out of something that may turn out to be a big winner",
+            "mentalStateAtViolation": "fomo",
+            "id": "6aab80994722de003f1dbb21"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb22"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aab80994722de003f1dbb23"
+          },
+          {
+            "rule": 4,
+            "status": "violated",
+            "notes": null,
+            "mentalStateAtViolation": "fomo",
+            "id": "6aab80994722de003f1dbb24"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 10,
+          "violated": 2,
+          "complianceRate": 83
+        },
+        "updatedAt": "2026-09-17T05:54:33.823Z",
+        "createdAt": "2026-09-17T05:54:33.822Z"
+      },
+      {
+        "id": 50,
+        "user": 6,
+        "date": "2026-09-30T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb48"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb49"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4a"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4b"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4c"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4d"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4e"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb4f"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb50"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb51"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb52"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6abdeee84722de003f1dbb53"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-10-01T05:26:00.179Z",
+        "createdAt": "2026-10-01T05:26:00.179Z"
+      }
+    ],
+    "mindsetEvaluations": [
+      {
+        "id": 91,
+        "user": 6,
+        "date": "2026-09-01T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "131",
+          "disciplineLogId": "45",
+          "dataHash": "083e1d88dbdc55bc"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Excellent session today, and it fits a clear pattern building over the last week. You correctly identified a FOMO temptation in real time, labeled it as 'not in my plan,' and let it pass — and the market rewarded that discipline by reversing hard against the trade you didn't take. That's the exact skill you've been building since your 8/25 note about resisting FOMO on the futures gap. Your planned short triggered cleanly, you protected capital by moving to breakeven, and you showed no remorse on other exits — that emotional stability is the real story here, not just the P&L outcome. Intention adherence at 100% with zero drift-related traps continues a strong streak across your last several sessions.\n\nThe only soft spot was slight micromanagement on winners, trimming a bit early instead of letting the plan play out. This is a minor and common issue for traders sharpening their selectivity — it's worth noting but not worth overreacting to, especially against a backdrop of otherwise flawless execution and honest, specific journaling both pre and post market.",
+          "patternsIdentified": [
+            "Consistent avoidance of FOMO entries across multiple sessions",
+            "Slight tendency to trim winners early despite otherwise strong plan adherence",
+            "Strong correlation between detailed pre-market journaling and same-day discipline"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Recognized FOMO temptation and did not take the trade, which then reversed against it."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Planned short triggered on hard stop and moved quickly to breakeven, protecting capital."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence logged at 100% with stay_patient and stick_to_plan intentions both honored."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal clearly names FOMO temptation and rationalizes why it was correctly avoided."
+            },
+            {
+              "code": "cutting_winners_early",
+              "evidence": "Trader noted slight micromanagement on profitable trades, capturing less than possible."
+            }
+          ],
+          "actionableInsights": [
+            "On winning trades, set a partial-scale rule (e.g., trim 1/3 at target, let rest run) to reduce micromanagement without fully removing control",
+            "Keep using the pre-market 'is this ego or edge' framing — it's clearly working to filter out FOMO trades",
+            "Continue logging risk predictions vs outcomes; your calibration on predicted risk (impatience) not materializing is a good self-awareness data point"
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "Correctly identified and avoided a FOMO trade that would have resulted in a loss",
+            "100% plan adherence and intention adherence with zero rule violations",
+            "No emotional remorse or second-guessing on other exits, indicating strong emotional stability"
+          ],
+          "focusForTomorrow": "Work on letting winning trades run closer to full target by pre-committing to a scale-out structure before entry, reducing in-the-moment micromanagement.",
+          "overallScore": 9
+        },
+        "tokenUsage": {
+          "inputTokens": 4871,
+          "outputTokens": 999,
+          "estimatedCost": 0.0296
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-02T06:23:42.227Z",
+        "createdAt": "2026-09-02T06:23:26.655Z"
+      },
+      {
+        "id": 92,
+        "user": 6,
+        "date": "2026-09-02T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "132",
+          "disciplineLogId": "45",
+          "dataHash": "cde5f156c4c8e55e"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "inaccurate",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Another disciplined 'fishing' day where you correctly identified the environment didn't warrant risk and sat on your hands. Plan adherence, emotional stability, and selectivity all scored 5/5, and your intention adherence hit 100% for the third check-in in a row. The one moment worth flagging is cancelling a buy on a position acting well against the market - you noted no remorse, and that's the right frame, but you also flagged the risk of becoming overly passive. That self-awareness is valuable; watch that 'do nothing' doesn't quietly become 'never pull the trigger even when the plan says go.' Your predicted risk (impatience) didn't materialize, but that's a good problem to have compared to the alternative.\n\nThe deeper note in your reflection - wanting to detach from the trading world entirely when there's nothing to do rather than just quietly not-trading while still watching - is a mature instinct. It suggests you're starting to see that the ego wants engagement even when the market doesn't offer edge. That's exactly the kind of insight that prevents forced trades down the line.",
+          "patternsIdentified": [
+            "Correctly identified low-opportunity 'fishing' environment and sat out",
+            "Watching for over-passivity as a byproduct of disciplined sitting out",
+            "Strong multi-day streak of 100% intention adherence"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Did absolutely nothing as planned in a volatile, low-edge environment."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence hit 100%, third consecutive day of full adherence."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Noted risk of 'getting overly passive' and wanting to fully detach mentally when not trading."
+            },
+            {
+              "code": "not_taking_setups",
+              "evidence": "Cancelled a buy on a position acting well against the market per 'do nothing' rule."
+            }
+          ],
+          "actionableInsights": [
+            "Set a light monitoring checklist for 'do nothing' days so passivity doesn't calcify into avoidance of valid future setups.",
+            "When cancelling a trade per process, log the specific reason (process vs fear) to distinguish healthy discipline from creeping avoidance.",
+            "Practice fully stepping away from screens on confirmed no-trade days to protect the ego-detachment you're building."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "Excellent selectivity and patience in a volatile, low-opportunity market",
+            "No FOMO despite a strong-looking setup against the current stance",
+            "Self-aware about the fine line between discipline and passivity"
+          ],
+          "focusForTomorrow": "Reassess if market conditions have shifted from 'fishing' to 'fishing or shooting' so you don't over-anchor to passivity when a real setup appears.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 4509,
+          "outputTokens": 932,
+          "estimatedCost": 0.0275
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-03T09:23:44.324Z",
+        "createdAt": "2026-09-03T09:23:29.264Z"
+      },
+      {
+        "id": 93,
+        "user": 6,
+        "date": "2026-09-03T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "133",
+          "disciplineLogId": "47",
+          "dataHash": "577da156156d5d73"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": -0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Solid discipline day overall - you held to your 100% intention adherence, kept sizing within your predefined max risk, and avoided taking any audibles despite trading a choppy, bounce-prone tape you flagged as risky in your pre-market note. That's exactly the setup you warned yourself about ('this may trick me even more to start going after setups') and you didn't get baited into overtrading. Good self-awareness there.\n\nHowever, the risk prediction was a blind spot: you anticipated FOMO/chasing risk but the actual trap was moving stops and being too tight-fisted on losers into the close instead of reducing. You also flagged missing a quick scalp-profit window on the first short before it reversed - that's a presence/execution issue, not a plan issue. The mental state tag of 'fearful' on the rule violation is worth noting given your other traps (holding losers too long, moving stops) - these often cluster together when fear of being wrong overrides the original stop-loss logic.\n\nThe pattern across the last 3 days shows strong intention-setting and mostly clean compliance, but this is the second time in 3 sessions your predicted risk didn't match what actually happened (drift patterns keep showing up outside your stated concern). Tightening the gap between what you expect to struggle with and what actually trips you up will sharpen your pre-market prep.",
+          "patternsIdentified": [
+            "Blind spot between predicted risk (FOMO/chasing) and actual risk (moving stops, holding losers)",
+            "Difficulty being fully present at market open leading to missed profit-taking window",
+            "Reducing into the close instead of holding losers too tight"
+          ],
+          "patternTags": [
+            {
+              "code": "moving_stops",
+              "evidence": "Trap fallen into was moving_stops despite hard stops being planned."
+            },
+            {
+              "code": "holding_losers",
+              "evidence": "Trader noted hanging onto losses too tight instead of reducing into the close."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Risk Prediction flagged as Blind Spot - predicted FOMO but actual issue was stop management."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention Adherence recorded at 100% with only hard-stop planned trades taken."
+            },
+            {
+              "code": "fear_hesitation",
+              "evidence": "Rule violation logged with mental state 'fearful' around stop/loss management."
+            }
+          ],
+          "actionableInsights": [
+            "Before the open, set a mental checkpoint for the first 5 minutes of a new position to actively assess whether to bank quick profits rather than default to holding for the full target.",
+            "Build a specific 'reduce into close' rule for losing positions that are near invalidation but haven't hit hard stop yet, so you're not passively hanging on hoping for recovery.",
+            "Add a post-mortem question specifically comparing predicted risk vs actual risk each day to close the blind-spot gap you're seeing recur."
+          ],
+          "riskAlerts": [
+            "Fear-driven stop management (moving stops, holding losers tight) is starting to show up together - watch for this combo escalating into larger losses on a day with less favorable price action."
+          ],
+          "strengthsHighlighted": [
+            "No audible trades taken - stuck strictly to hard-stop planned trades",
+            "100% intention adherence for third day in a row",
+            "Honest, specific journaling that names both wins and the exact failure points"
+          ],
+          "focusForTomorrow": "Practice active position management in the first few minutes after entry (take partial profits when offered) and set a hard rule for reducing losers into the close rather than holding tight.",
+          "overallScore": 7
+        },
+        "tokenUsage": {
+          "inputTokens": 5178,
+          "outputTokens": 1155,
+          "estimatedCost": 0.0329
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-04T06:32:44.943Z",
+        "createdAt": "2026-09-04T06:32:27.476Z"
+      },
+      {
+        "id": 94,
+        "user": 6,
+        "date": "2026-09-04T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "135",
+          "disciplineLogId": "47",
+          "dataHash": "80fba26dc43e64cd"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": -1,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Today's session shows a repeat of a specific leak: moving stops on a short instead of respecting the level, which is the second consecutive day this exact trap appears (also flagged 2026-09-03). Your pre-market state was already fragile - confidence and calmness rated 2/5 - and that carried through into weaker plan adherence (3/5) and emotional stability (2/5). The good news is you did catch yourself: taking the first loss and walking away without revenge trading is a real, measurable improvement over past spirals, and your journaling ('First loss is the best loss') shows you're extracting the right lesson even when execution slipped.\n\nThe core issue isn't emotional control after the fact - it's the in-trade impulse to override a level when price shows strength against your position. You correctly identified you should have flipped bias to long instead of defending a losing short, which is a sharp read, but the moved stop cost you the clean exit. Given this is now a recurring trap (moving_stops appeared 09-03 and today), this deserves a hard rule, not just an intention.",
+          "patternsIdentified": [
+            "Repeat moving-stops trap across two consecutive sessions",
+            "Fast recovery from loss without escalation",
+            "Accurate but late recognition of market strength against position"
+          ],
+          "patternTags": [
+            {
+              "code": "moving_stops",
+              "evidence": "Moved stop on the short and ignored the strength against the position."
+            },
+            {
+              "code": "repeat_rule_violation",
+              "evidence": "Moving stops also appeared as a trap on 2026-09-03, now repeated today."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Took the loss and moved on without spiraling or revenge trading."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal clearly names the mistake and draws a specific, useful lesson."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard rule: stops on shorts are mechanical, no manual overrides once price closes above the invalidation level.",
+            "When a short is being invalidated by strength, treat that as a signal to flip bias to long rather than defend the original position.",
+            "Pre-commit stop levels in the platform (not mental stops) on days when confidence/calmness pre-market is below 3/5."
+          ],
+          "riskAlerts": [
+            "Moving stops has now occurred two sessions in a row - if unaddressed this becomes a habitual override of risk management under emotional weeks."
+          ],
+          "strengthsHighlighted": [
+            "No revenge trading after taking the loss - fast emotional reset",
+            "Honest, specific journaling identifying the exact mistake and correct alternative action"
+          ],
+          "focusForTomorrow": "Treat stop levels as non-negotiable mechanical exits - no manual adjustments once price invalidates the thesis.",
+          "overallScore": 5
+        },
+        "tokenUsage": {
+          "inputTokens": 4868,
+          "outputTokens": 893,
+          "estimatedCost": 0.028
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-08T05:22:40.043Z",
+        "createdAt": "2026-09-08T05:22:24.607Z"
+      },
+      {
+        "id": 96,
+        "user": 6,
+        "date": "2026-09-07T00:00:00.000Z",
+        "evaluationType": "weekly_summary",
+        "inputSnapshot": {
+          "checkInId": null,
+          "disciplineLogId": null,
+          "dataHash": "3ce7c1021046c96b"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "With only one check-in this week and no post-market data logged, this is a thin sample, but there's still meaningful signal in the pre-market note. You're coming off a recent loss into a volatile market, and your confidence sits at a modest 3/5 while patience and calmness are only moderate. The journal entry itself is thoughtful and self-aware — you correctly diagnosed that pressing here would be ego-driven rather than edge-driven, and you set the right intention (patience, no FOMO). That's good process thinking after a loss.\n\nThe red flag is buried in your own risk plan: you wrote your max risk for today as 'over 2% of equity' and even flagged it yourself as 'seems a bit excessive.' That's a meaningful inconsistency — you're mentally prepping for patience and restraint, but your stated risk parameter contradicts that intention. When confidence is already low and you're recovering from a loss, this is exactly the moment sizing discipline matters most.\n\nBecause there's no post-market data, we have zero visibility into whether you actually followed the 'stay_patient' intention or breached your own risk plan. That gap itself is worth addressing — without post-market ratings, you can't close the loop on whether prediction (overtrading) matched reality, and neither can I.",
+          "patternsIdentified": [
+            "Self-aware pre-market reasoning despite low confidence",
+            "Stated risk threshold contradicts stated intention to stay patient",
+            "No post-market data logged, breaking the feedback loop"
+          ],
+          "patternTags": [
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal shows detailed self-questioning about ego vs. edge before trading."
+            },
+            {
+              "code": "oversizing",
+              "evidence": "Trader wrote max risk as 'over 2% of equity' and called it excessive themselves."
+            },
+            {
+              "code": "weak_review",
+              "evidence": "No post-market ratings (planAdherence, emotionalStability, selectivity) were logged."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard numeric max-risk cap (e.g. 1% or 1.5%) before market open instead of a vague 'over 2%' figure that you already flagged as excessive.",
+            "Fill out post-market ratings every session, especially after a recent loss, so you can verify whether your predicted risk (overtrading) actually materialized.",
+            "Given low confidence and market volatility, consider reducing size or trade frequency targets going in, not just intentions."
+          ],
+          "riskAlerts": [
+            "Trader flagged their own max-risk figure as excessive but did not adjust it downward before the session — a real oversizing risk given recent loss and low confidence."
+          ],
+          "strengthsHighlighted": [
+            "Strong, honest self-questioning in the pre-market note about motives for watching/trading",
+            "Correctly identified overtrading as the predicted risk given the context"
+          ],
+          "focusForTomorrow": "Tighten the max-risk number to match the stated intention of patience, and complete post-market ratings to close the loop on today's prediction.",
+          "overallScore": 5
+        },
+        "tokenUsage": {
+          "inputTokens": 3792,
+          "outputTokens": 1139,
+          "estimatedCost": 0.0285
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-14T10:39:16.284Z",
+        "createdAt": "2026-09-14T10:39:00.195Z"
+      },
+      {
+        "id": 97,
+        "user": 6,
+        "date": "2026-09-07T00:00:00.000Z",
+        "evaluationType": "weekly_summary",
+        "inputSnapshot": {
+          "checkInId": null,
+          "disciplineLogId": null,
+          "dataHash": "c4255ef70d13595e"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "This week's data is thin on hard execution metrics (no post-market ratings logged), but the journal entries are rich and self-aware, which is the more valuable signal. You correctly identified that your risk parameters are running too high relative to current volatile, oversold conditions, and you named overconfidence and impatience ('things will turn') as the traps you fell into. There's a real strength here: you avoided overtrading and detached from constant screen-watching, which shows some maturity in restraint. However, the honest admission that you stop journaling exactly when risk is elevated is a blind spot worth flagging - that's precisely when review matters most. Your pre-market note also reveals a risk parameter of 'over 2% of equity' that you yourself called excessive, yet it appears this wasn't tightened before the session.\n\nThe pattern of avoidance when things aren't going well (not journaling, detaching) protects you emotionally in the short term but removes the feedback loop you need to actually fix the sizing issue. Going into next week, the priority isn't more intentions - it's tightening the one lever you already know is broken: position sizing during elevated-risk, oversold, volatile conditions. Mindfulness is a fine secondary focus, but it won't fix a sizing problem; only a hard sizing rule will.",
+          "patternsIdentified": [
+            "Avoidance of journaling exactly when risk is running high, removing the feedback loop needed most",
+            "Overconfidence that oversold conditions will resolve favorably, feeding excess risk-taking",
+            "Reduced overtrading and screen-watching compared to prior patterns - a genuine improvement"
+          ],
+          "patternTags": [
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Trader explicitly names overconfidence and impatience as this week's emotional traps."
+            },
+            {
+              "code": "oversizing",
+              "evidence": "Trader states max risk 'over 2% of equity (seems a bit excessive)' and admits risk parameters running too high."
+            },
+            {
+              "code": "weak_review",
+              "evidence": "Trader admits 'when things don't go well I do not journal.'"
+            },
+            {
+              "code": "overconfidence_after_wins",
+              "evidence": "Journal cites 'over-confidence that the market will turn eventually (oversold)' as driving impatience."
+            },
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Trader notes largely eliminating overtrading and sitting out chop this week."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard cap on position size (e.g. 1% max) specifically for oversold/volatile conditions where the 'market will turn' narrative is active.",
+            "Commit to a brief journal entry even on days risk feels uncomfortable - especially those days, since that's the real blind spot.",
+            "Before each session, write down the max acceptable risk number and treat it as non-negotiable rather than a feeling-based ceiling."
+          ],
+          "riskAlerts": [
+            "Trader acknowledges risk parameters are 'running too high' relative to conditions but has not yet implemented a concrete size reduction.",
+            "Avoidance pattern (not journaling when risk is high) removes the exact feedback needed to catch overconfidence-driven oversizing."
+          ],
+          "strengthsHighlighted": [
+            "Largely eliminated overtrading this week",
+            "Detached from constant screen-watching, reducing ego-driven impulse trades",
+            "Highly honest and specific self-reflection identifying real emotional traps"
+          ],
+          "focusForTomorrow": "Translate the self-awareness into a hard sizing rule - cap risk per trade explicitly and journal on the days it feels uncomfortable to do so.",
+          "overallScore": 6
+        },
+        "tokenUsage": {
+          "inputTokens": 4173,
+          "outputTokens": 1166,
+          "estimatedCost": 0.03
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-14T11:17:01.283Z",
+        "createdAt": "2026-09-14T11:16:46.553Z"
+      },
+      {
+        "id": 98,
+        "user": 6,
+        "date": "2026-09-14T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "137",
+          "disciplineLogId": null,
+          "dataHash": "2857370ef44f4e30"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 0,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": [
+            "post-loss reactivity"
+          ]
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Today's data paints a clear picture of a trader whose stress and equity drawdown are overriding his risk process. Pre-market ratings show extremely low confidence, calmness, and focus (1-2 out of range), all while carrying a losing streak and volatile market conditions - this is the exact context where you predicted last week that overconfidence and impatience would resurface, and it did. You moved a stop today (reactiveAfterLoss + moving_stops), your intention adherence was 0%, and the analysis flagged a blind spot on risk despite having explicitly named your risk-related tendencies in your weekly review.\n\nThe core conflict is right there in your own words: 'we are at the end of correction - I should be building up positions' vs 'even more significant flush can come.' You are trying to call a bottom under maximum stress, sizing at 3% max risk (near your monthly gains), and getting emotionally pulled by the P&L drawdown rather than executing a plan. Your own lessons-learned entry is honest and self-aware, which is a real strength - you clearly see the mechanism doing the damage even if you haven't stopped it yet.\n\nThe pattern from your 9/11 weekly review (don't journal when things go badly, overconfidence that market will turn, high risk parameters) is repeating almost verbatim. This is the highest-priority issue: it's a known, named, repeated violation, and it's compounding with genuine external stress (physical symptoms - sweating, biting nails). Until calmness and confidence ratings recover, any 'bottom calling' size increase should be off the table entirely.",
+          "patternsIdentified": [
+            "Repeating a previously identified pattern (overconfidence that market will turn) despite naming it in last week's review",
+            "Physical stress symptoms carrying into trade management decisions",
+            "Conviction in a top-down thesis (oversold bounce) overriding tactical risk rules"
+          ],
+          "patternTags": [
+            {
+              "code": "moving_stops",
+              "evidence": "Traps fallen into included moving_stops during a reactive post-loss state."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Risk Prediction flagged as Blind Spot despite trader's stated risk plan."
+            },
+            {
+              "code": "repeat_rule_violation",
+              "evidence": "Weekly review already identified overconfidence/impatience about market turning, and it recurred today."
+            },
+            {
+              "code": "external_stress",
+              "evidence": "Trader describes sweating and biting nails from watching portfolio drawdown."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Lessons learned candidly names the exact wrong-timing thought process causing damage."
+            }
+          ],
+          "actionableInsights": [
+            "Before any bottom-calling entry, write down the specific invalidation price and place the stop as a hard order - no mental stops during high-stress sessions.",
+            "Cap risk at 1% (not 3%) until calmness and confidence ratings recover above 5/10 pre-market.",
+            "When physical stress symptoms appear (sweating, nail-biting), treat that as a hard signal to step away from screens rather than push into more risk.",
+            "Re-read your 9/11 weekly review each morning this week since the same overconfidence/impatience pattern is recurring."
+          ],
+          "riskAlerts": [
+            "Trader is sizing near maximum historical risk (3%) while in a losing streak and reporting confidence/calmness at 1/10 - high probability of further account damage if repeated.",
+            "Stop was moved during a reactive post-loss state, indicating risk controls are not holding under stress."
+          ],
+          "strengthsHighlighted": [
+            "Highly honest and specific self-reflection identifying the exact flawed thought process driving losses",
+            "Awareness that this pattern was predicted in last week's review, showing developing self-knowledge"
+          ],
+          "focusForTomorrow": "Do not increase size or add to positions based on 'oversold/bottom' conviction until calmness and confidence ratings recover to at least 5/10 - protect capital first, thesis second.",
+          "overallScore": 3
+        },
+        "tokenUsage": {
+          "inputTokens": 4803,
+          "outputTokens": 1296,
+          "estimatedCost": 0.0338
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-16T05:48:53.986Z",
+        "createdAt": "2026-09-16T05:48:34.197Z"
+      },
+      {
+        "id": 99,
+        "user": 6,
+        "date": "2026-09-16T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "138",
+          "disciplineLogId": "49",
+          "dataHash": "2fb236fac1441520"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 1.5,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Today shows a real split-screen performance. On one hand, you displayed genuine discipline by sitting out entirely on new entries despite FOMO pulling at you in a narrow, volatile tape — and your own post-close review confirms that restraint saved you money. That's the exact 'circuit breaker' behavior you called for in your weekly review. On the other hand, HOOD reveals the same wound reopening: rather than accepting a loss on a name you already know is a long-term/volatile hold, you moved your stop lower and added 0.75% more risk to avoid realizing the pain. This is the identical pattern flagged on 9/14 (moving_stops) and the oversizing/impatience traps from 9/15 — a genuine repeat violation, not a one-off. Your discipline log confirms this with 2 rule violations tied explicitly to a 'fomo' mental state, including breaking hard-stop rules.\n\nThe deeper thread across your recent entries is that stress and losses are compounding night over night — you named this yourself: 'accumulated BS mistakes... continuing to translate into next day(s).' Watching P&L tick up and down without detachment (your own words) is fueling the urge to 'fix' a losing position through stop manipulation rather than sizing/exit discipline. The good news is your self-awareness is sharp — you correctly identified that sitting out was the day's best decision, and you're naming the HOOD trade honestly rather than rationalizing it away. That honesty is your biggest asset right now; use it to build a hard rule around losing positions specifically, since that is your demonstrated blind spot, not the FOMO-driven entries you predicted.",
+          "patternsIdentified": [
+            "Predicted risk (impatience) not the risk that materialized; actual risk was stop manipulation on an existing loser",
+            "Correctly avoided new entries during high FOMO/volatility day",
+            "Repeat of stop-moving behavior from 9/14 on a different name",
+            "Emotional detachment from P&L continues to be a core struggle"
+          ],
+          "patternTags": [
+            {
+              "code": "moving_stops",
+              "evidence": "Moved stop lower on HOOD and added 0.75% more risk instead of closing the loss."
+            },
+            {
+              "code": "repeat_rule_violation",
+              "evidence": "Same moving_stops trap identified on 9/14 recurred today with HOOD."
+            },
+            {
+              "code": "pnl_fixation",
+              "evidence": "Trader described watching P&L go up and down with 'no detachment.'"
+            },
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sat on hands with zero new trades despite strong FOMO pull in narrow leadership."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Predicted risk was impatience, but the real risk that materialized was stop manipulation on an existing position."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard, non-negotiable rule: once a stop is placed on a position, it can only be tightened, never widened or lowered — no exceptions for 'long-term conviction' names.",
+            "Before market open, pre-commit to a max loss level on every open position (like HOOD) so the decision isn't made emotionally intraday.",
+            "Turn off real-time P&L display or check it only at set intervals to reduce the emotional rollercoaster you described.",
+            "Since your predicted risk missed the actual risk two days running, add a specific pre-market question: 'What is my weakest current position and what would make me want to move its stop?'"
+          ],
+          "riskAlerts": [
+            "Moving stops on an existing loser to add risk is a repeat violation (also seen 9/14) and directly contradicts your sDDR rules — this is the pattern most likely to cause outsized damage if left unaddressed.",
+            "Multi-day accumulated stress is explicitly bleeding into decision-making per your own journal notes; this compounding effect increases risk of a larger blowup trade."
+          ],
+          "strengthsHighlighted": [
+            "Executed a full no-trade day despite significant FOMO pressure and volatile, narrow leadership — correctly assessed that trading would have added risk and losses.",
+            "Honest, specific self-reflection: named the HOOD stop-moving mistake directly rather than avoiding it in the review.",
+            "Recognized 'sit out is the power' as an actionable lesson, showing growing self-awareness of your own edge conditions."
+          ],
+          "focusForTomorrow": "Treat every open losing position with the same stop-discipline rule you applied to new entries today: no widening or lowering stops under any circumstance, especially on 'long-term conviction' names like HOOD.",
+          "overallScore": 5
+        },
+        "tokenUsage": {
+          "inputTokens": 5677,
+          "outputTokens": 1484,
+          "estimatedCost": 0.0393
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-17T05:55:05.719Z",
+        "createdAt": "2026-09-17T05:54:44.170Z"
+      },
+      {
+        "id": 100,
+        "user": 6,
+        "date": "2026-09-17T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "139",
+          "disciplineLogId": "49",
+          "dataHash": "e5bb54e370bf4383"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 1.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Today was a genuine step forward. You came in with elevated FOMO (5/5) and low confidence/calmness (2/2), in a volatile, drawdown-stressed environment, and yet you executed with 100% intention adherence, avoided panic, and stayed selective. That's a meaningful contrast to the prior two days where discipline logs show FOMO and frustration driving rule violations (sDDR breaches, hard-stop violations). Your predicted risk (FOMO entries) did NOT materialize - that's a real win in self-awareness and self-control.\n\nThe two things worth flagging: P&L glued-attention creating ego reactivity, and hesitation causing a slightly extended entry. Both are related - when you're anxious about the account being at a low, you watch P&L too closely, which makes you either freeze (hesitate) or react emotionally to small moves. Your own note about the 60-90min wait rule paying off this year is a good piece of evidence-based reasoning - trust that data over hindsight bias about missing the exact open.\n\nThe broader arc across your journal history is important context: you've had a stretch of accumulated stress and 'BS mistakes' translating from one day to the next (your own words from 9/15), and your weekly review flagged overconfidence and impatience as the core recurring trap. Today's clean execution suggests you're breaking that chain, but one good day after two rough ones isn't yet a trend - watch for the emotional carryover pattern re-emerging if you get another losing day soon.",
+          "patternsIdentified": [
+            "Improved selectivity and reduced FOMO despite high pre-market FOMO rating",
+            "P&L monitoring creating ego-driven reactivity",
+            "Hesitation leading to slightly extended entries",
+            "Recovery from multi-day stress/frustration spiral"
+          ],
+          "patternTags": [
+            {
+              "code": "pnl_fixation",
+              "evidence": "Trader noted being 'glued to the P&L very closely' which 'triggers ego excessively'."
+            },
+            {
+              "code": "fear_hesitation",
+              "evidence": "Reported 'too much hesitation causing me to buy a tiny bit extended'."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence recorded at 100% with intentions to avoid FOMO, stay patient and calm."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Recovered from two prior days of high stress/frustration (9/14-9/15) to disciplined, calm execution today."
+            },
+            {
+              "code": "emotional_carryover",
+              "evidence": "Journal history shows accumulated stress from prior days 'continuing to translate into next day(s)' per 9/15 entry."
+            }
+          ],
+          "actionableInsights": [
+            "Set a rule to check P&L at fixed intervals (e.g., every 30-60 min) rather than continuously, to reduce ego-driven reactivity.",
+            "When hesitation strikes at the open, pre-commit to a small starter/limited-size position rather than either full hesitation or full FOMO chase.",
+            "Keep tracking whether the 60-90min wait rule actually costs you edge vs protects you - log outcomes specifically for early vs delayed entries to settle the hindsight debate with data.",
+            "Continue the current pattern of intention-setting before market open - it is clearly working; keep intentions to 2-3 max."
+          ],
+          "riskAlerts": [
+            "Account is at a low and the trader has a documented recent pattern of sDDR rule violations under FOMO/frustration - risk of a repeat violation remains if a losing trade occurs soon."
+          ],
+          "strengthsHighlighted": [
+            "Achieved 100% intention adherence in a high-FOMO, volatile environment",
+            "Avoided panic and did not micromanage positions",
+            "Selectivity rating held at 4/5 despite low starting confidence and calmness",
+            "Predicted risk (FOMO) did not materialize - shows growing self-awareness"
+          ],
+          "focusForTomorrow": "Reduce P&L-checking frequency and use a pre-defined small starter-size rule for strong opens instead of full hesitation or full FOMO entry.",
+          "overallScore": 7
+        },
+        "tokenUsage": {
+          "inputTokens": 5528,
+          "outputTokens": 1334,
+          "estimatedCost": 0.0366
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-19T17:42:03.136Z",
+        "createdAt": "2026-09-19T17:41:45.092Z"
+      },
+      {
+        "id": 101,
+        "user": 6,
+        "date": "2026-09-14T00:00:00.000Z",
+        "evaluationType": "weekly_summary",
+        "inputSnapshot": {
+          "checkInId": null,
+          "disciplineLogId": "49",
+          "dataHash": "3c2f3dd23050fcfd"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "This was a week of visible emotional recovery under real stress, and that deserves credit. You started Sept 14 in a genuinely rough spot — recent losses, a losing streak, calmness rated 1/10 — and by the 17th-18th you were sitting on your hands, respecting stops on crypto (Sept 15), and even stepping away from the screen entirely on the 18th to watch tennis. That's a real behavioral shift, not just a mood shift, and the 0% → 50% → 100% intention adherence trajectory across the week shows you clawing back control day by day.\n\nBut the underlying issue hasn't been resolved, only managed better as volatility calmed. On Sept 14 you moved a stop and took excess risk while telling yourself a market-bottom narrative that overrode your own risk plan — a classic blind spot, since your predicted risk that day wasn't even fomo but you got hit by moving_stops instead. On Sept 15-16 the discipline logs show 75% and 83% compliance with sDDR (drawdown-reduction) rules violated twice while your stated mental state was 'fomo' and 'frustrated' — this is the highest-risk pattern of the week: rules meant specifically to cut risk during a losing streak were the ones being broken. You also flagged P&L-watching as a recurring issue across three separate days (Sept 14, 16, 18), noting it worked in August but has become a problem again under September stress — that's an honest, specific self-diagnosis worth acting on directly.\n\nThe secondary theme is a tug-of-war between hesitation and undersizing on the recovery side (Sept 17, 18: 'too scared to buy the strong gap up,' 'undersize a bit') versus the earlier oversizing/stop-moving on the loss side. You're overcorrecting from one extreme to the other rather than finding a sized, rules-based middle ground.",
+          "patternsIdentified": [
+            "Emotional carryover from losing streak into subsequent days' decisions",
+            "Tug-of-war between oversizing during stress and undersizing during recovery",
+            "Repeated P&L-watching flagged across multiple days as self-identified problem",
+            "sDDR risk-reduction rules broken specifically during high-stress states"
+          ],
+          "patternTags": [
+            {
+              "code": "moving_stops",
+              "evidence": "Sept 14: moved stop lower on HOOD instead of taking the loss, adding 0.75% more risk."
+            },
+            {
+              "code": "repeat_rule_violation",
+              "evidence": "sDDR rules violated on both Sept 15 and Sept 16 discipline logs while in fomo/frustrated states."
+            },
+            {
+              "code": "pnl_fixation",
+              "evidence": "Trader flagged 'glued to P&L' and lack of detachment on Sept 14, 16, and 18."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Went from calmness=1 and 0% intention adherence on Sept 14 to 100% adherence and selective, calm trading by Sept 17."
+            },
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sept 16: sat on hands with zero trades despite strong FOMO pulls in narrow leadership."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Sept 18 journal explicitly names undersizing from fear and re-emerging P&L-watching under September stress."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard rule: when sDDR/drawdown-reduction triggers activate, no discretionary override is allowed regardless of thesis conviction — write the rule where you can see it pre-market.",
+            "When you catch yourself moving a stop, treat that action itself as the exit signal — close the position first, reassess after.",
+            "Build a 15-minute no-screen or P&L-hidden block mid-session to break the P&L-watching habit you've now flagged three times this week.",
+            "Pre-define a small 'starter size' rule for strong gap opens so you neither chase full size nor freeze into undersizing out of fear."
+          ],
+          "riskAlerts": [
+            "Two consecutive days (Sept 15-16) of sDDR/hard-stop rule violations during a live drawdown period — this is the exact scenario the rules exist to protect against.",
+            "Moving a stop lower to add risk on a losing position (HOOD) while already in a losing streak is a compounding-risk pattern to watch closely."
+          ],
+          "strengthsHighlighted": [
+            "Sat out entirely on Sept 16 despite strong FOMO pulls, correctly avoiding what turned out to be added risk/losses",
+            "100% intention adherence and strong selectivity by Sept 17 after a rough start to the week",
+            "Honest, specific journaling that identifies recurring issues (P&L fixation, undersizing) across multiple days rather than vague generalities",
+            "Took a real mental break (Sept 18) and still executed a disciplined thesis-based add without panic"
+          ],
+          "focusForTomorrow": "Pre-commit to a hard, non-negotiable response for sDDR triggers and stop-loss hits — no thesis, no matter how compelling, overrides the mechanical rule while in a drawdown state.",
+          "overallScore": 6
+        },
+        "tokenUsage": {
+          "inputTokens": 6242,
+          "outputTokens": 1670,
+          "estimatedCost": 0.0438
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-19T17:46:29.372Z",
+        "createdAt": "2026-09-19T17:46:05.699Z"
+      },
+      {
+        "id": 102,
+        "user": 6,
+        "date": "2026-09-23T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "141",
+          "disciplineLogId": "49",
+          "dataHash": "617078a14fa5c260"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Solid discipline day despite a rough tape. You honored every stop, adhered 100% to your intentions (stay_calm, protect_gains, be_selective), and your 'Worry Not Fulfilled' outcome shows the revenge-trading risk you flagged pre-market never materialized. That's real progress compared to the 9/16 session where FOMO drove two rule violations.\n\nThe key friction point today was post-stop second-guessing: watching price pop back less than 1% after your exit and immediately questioning whether the stop was too tight. You caught this in real time and didn't act on it, which is the win — but the mental loop itself ('maybe I was too tight') is worth flagging before it becomes a pattern of loosening stops on the next similar day. Your own framing of needing a '10-second memory' is exactly the right target.\n\nZooming out across your recent journals, there's a consistent, mature theme: sitting on hands after gains, resisting the urge to press winners into overexposure, and naming the ego-attachment to P&L directly. That kind of self-awareness (comparing August calm to September stress) is a genuine strength — keep using it as your early-warning system.",
+          "patternsIdentified": [
+            "Post-stop rumination about stop placement after a minor bounce-back",
+            "Recognized personal risk (revenge trading) accurately predicted but not fulfilled",
+            "Elevated max risk% (6.28%) flagged by trader as running hot relative to own 4% guideline"
+          ],
+          "patternTags": [
+            {
+              "code": "strong_risk_management",
+              "evidence": "Honored all stops on a bad day and didn't force any trades."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "100% intention adherence with intentions stay_calm, protect_gains, be_selective."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Trader specifically called out the second-guessing loop after a stop-out and named the fix needed."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Caught the 'maybe I was too tight' thought and did not act on it, staying in plan."
+            },
+            {
+              "code": "oversizing",
+              "evidence": "Pre-market note flagged max risk of 6.28% as 'running a bit too hot' vs self-set 4% cap."
+            }
+          ],
+          "actionableInsights": [
+            "When a stopped-out trade bounces back slightly, use your own '10-second memory' rule as a literal timer — acknowledge the thought, then move on without re-litigating the stop placement.",
+            "Bring today's max risk back down toward your stated 4% ceiling given the recent win — you already flagged this yourself pre-market, now enforce it.",
+            "Keep the post-stop reflection habit but timebox it (write it down once, then close the tab) so it doesn't bleed into the next decision."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "Full stop discipline on a rough day with no forcing of trades",
+            "Accurate self-diagnosis of the second-guessing pattern in real time",
+            "Consistent multi-day pattern of sitting on hands after gains instead of pressing"
+          ],
+          "focusForTomorrow": "Bring risk sizing back in line with your stated 4% max after a recent win, and practice a hard 10-second cutoff on post-stop rumination.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 5755,
+          "outputTokens": 1070,
+          "estimatedCost": 0.0333
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-24T04:51:21.769Z",
+        "createdAt": "2026-09-24T04:51:05.365Z"
+      },
+      {
+        "id": 103,
+        "user": 6,
+        "date": "2026-09-21T00:00:00.000Z",
+        "evaluationType": "weekly_summary",
+        "inputSnapshot": {
+          "checkInId": null,
+          "disciplineLogId": null,
+          "dataHash": "0fb236d014ee216d"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "This was a genuinely strong week of discipline built on top of a good run. Your check-in on 9/23 shows 100% intention adherence, honored stops on a losing day, and no forcing of trades despite a bad session — that's exactly the behavior that protects gains after a hot streak. Across your journal entries, the throughline is consistent: no FOMO, deliberate scaling, selective screening, and an explicit awareness that ego-driven urges (both on losses and wins) are the real threat, not the market itself. That's a mature level of self-observation.\n\nThe recurring soft spot is risk sizing creeping above your own stated max (6.28% vs a self-identified 4% ceiling) justified by a 'new uptrend' thesis, alongside a lingering in-between mindset — half risk-on, half defensive — which leaves you exposed if breadth fails to confirm. You also flagged a small emotional leak: post-stop second-guessing ('maybe I was too tight') that didn't change behavior but shows the ego is still knocking. None of this derailed you this week, but these are the seeds of exactly the risk you predicted (revenge trading) even though it didn't materialize.\n\nOverall this is high-quality trading psychology work — your journaling is specific, honest, and forward-looking. The main ask for next week is to close the gap between your stated risk rules and actual sizing, and to keep leaning into the 'boring/stoic' identity you're building rather than the cycle-theory conviction that's nudging risk up.",
+          "patternsIdentified": [
+            "Sizing above self-defined max despite awareness",
+            "Brief post-stop second-guessing without behavioral deviation",
+            "Deliberate scaling in without FOMO across multiple sessions",
+            "Explicit ego-awareness on both winning and losing days"
+          ],
+          "patternTags": [
+            {
+              "code": "strong_risk_management",
+              "evidence": "Honored stops and sat on hands during a bad day, no forcing despite losses."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention Adherence logged at 100% with stay_calm/protect_gains/be_selective intentions met."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal explicitly names ego attachment to P&L and stoicism as the real work needed."
+            },
+            {
+              "code": "oversizing",
+              "evidence": "Max risk logged at 6.28% while trader states it 'should be max 4%' given recent gains."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Second-guessed a stop for a moment but let it go rather than acting on it."
+            }
+          ],
+          "actionableInsights": [
+            "Set a hard sizing cap this week (e.g., 4%) and log actual risk taken vs. the cap daily to close the gap you already identified.",
+            "When a stop gets hit and price pops back slightly, use a written 10-second rule: name the urge, don't touch the position, move on — you already know this is a discipline test, not new information.",
+            "Resolve the 'in-between' risk stance explicitly: define what specific breadth/price confirmation would justify going fuller risk-on, so you're not sizing off a cycle thesis alone."
+          ],
+          "riskAlerts": [
+            "Running risk above self-defined maximum while breadth is still unconfirmed — this is the exact setup for a larger drawdown if the uptrend thesis fails."
+          ],
+          "strengthsHighlighted": [
+            "Full plan adherence and stop discipline on a losing day",
+            "No FOMO or overtrading despite strong tech tape and a recent win streak",
+            "Deep, specific self-reflection connecting ego to both winning and losing days"
+          ],
+          "focusForTomorrow": "Bring actual position sizing back in line with your stated 4% max risk before adding any new exposure.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 5174,
+          "outputTokens": 1219,
+          "estimatedCost": 0.0338
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-09-26T07:54:39.568Z",
+        "createdAt": "2026-09-26T07:54:20.256Z"
+      },
+      {
+        "id": 104,
+        "user": 6,
+        "date": "2026-09-30T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "144",
+          "disciplineLogId": "50",
+          "dataHash": "f09d42eb65f1454e"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": -0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "blind_spot",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Solid day under duress. You honored your stops on HOOD even on a name you were emotionally attached to, avoided revenge trading after the stop-out, and closed forced trades at breakeven rather than letting them bleed into losses. That's real discipline showing up in the moments that matter. The flip side: you forced three trades into a market that gave you nothing, which created unnecessary P&L anxiety, and your own risk prediction missed what actually happened - a classic blind spot. Your intention was 'protect gains' and you technically honored stops, but the urge to still be 'doing something' (forcing trades) undercuts that intention at a deeper level. You know trading is simple but not easy - the lesson here is behavioral, not analytical: when nothing is working, the edge is in closing the platform, not manufacturing trades to feel productive.",
+          "patternsIdentified": [
+            "Forced trades in a dead market leading to self-inflicted stress",
+            "Watched P&L instead of stepping away when nothing was working",
+            "Correctly avoided revenge trading after a stop-out",
+            "Risk prediction blind spot - predicted risk did not match actual trap (overtrading/forcing)"
+          ],
+          "patternTags": [
+            {
+              "code": "forced_trades",
+              "evidence": "Forced 3 trades unnecessarily in a market offering nothing."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Honored stops on HOOD despite high conviction and avoided revenge trading."
+            },
+            {
+              "code": "pnl_fixation",
+              "evidence": "Watched P&L causing anger/stress instead of closing the platform."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Risk Prediction flagged as Blind Spot - actual trap (overtrading) wasn't the predicted risk."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Stayed calm through portfolio drawdown and let go after the stop without escalating."
+            }
+          ],
+          "actionableInsights": [
+            "When you catch yourself forcing a trade, treat it as a signal to close the platform for 30 minutes rather than take the trade.",
+            "Set a hard rule: if 2 names are forced/breakeven in a session, stop trading for the day.",
+            "Separate 'monitoring the portfolio' from 'watching P&L tick-by-tick' - use alerts instead of staring at live P&L.",
+            "Since risk predictions have missed the actual trap recently, widen your pre-market risk scan to include 'am I forcing activity today' as a checklist item."
+          ],
+          "riskAlerts": [
+            "Pattern of forcing trades to self-soothe anxiety around idle capital/drawdown could escalate into bigger sizing mistakes if unaddressed."
+          ],
+          "strengthsHighlighted": [
+            "Honored stops on a high-conviction name despite emotional attachment",
+            "Avoided revenge trading after a stop-out",
+            "Closed forced trades at breakeven instead of letting them run into losses",
+            "Stayed calm through portfolio drawdown"
+          ],
+          "focusForTomorrow": "If the market isn't offering clean setups, close the platform instead of forcing trades to feel active.",
+          "overallScore": 7
+        },
+        "tokenUsage": {
+          "inputTokens": 5033,
+          "outputTokens": 1010,
+          "estimatedCost": 0.0302
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-10-01T05:31:42.886Z",
+        "createdAt": "2026-10-01T05:31:30.201Z"
+      }
+    ],
+    "mindsetJournal": [
+      {
+        "id": 39,
+        "user": 6,
+        "date": "2026-09-01T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Sit-out practice in progress",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "A bit of FOMO in case we jump. But I'd rather wait for a confirmation than get burned in chop. \nCrypto has been strong = I am involved.\nMarket has been weak = I am hedged\n-> so I AM in a good position -> no reason to over-do stuff",
+            "id": "6a968da1b2c649003ff984c5"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Slightly oversold - but: still many negatives + weak seasonality -> watch out now for dead-cat bounces until \"proven innocent\" ",
+            "id": "6a968da1b2c649003ff984c6"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Keep ego in check - keep yourself centered instead of reacting.",
+            "id": "6a968da1b2c649003ff984c7"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "1.70% of equity",
+            "id": "6a968da1b2c649003ff984c8"
+          }
+        ],
+        "freeContent": "Did the market prove this is time to be pressing? Not at all.\nDid my equity prove I can be pressing? Basically almost yes - I've been able to sit out some of latest chop. \nWill I gain anything today from watching charts or can I do more damage to myself? No - good to get the feel but only ego triggers.",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-01T08:32:33.927Z",
+        "createdAt": "2026-09-01T08:32:33.927Z"
+      },
+      {
+        "id": 40,
+        "user": 6,
+        "date": "2026-09-03T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Sit-out & sit-out even more",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Fully ready ... TO DO NOTHING",
+            "id": "6a993babb2c649003ff984d5"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "As mentioned in the note of previous day \"Daily\" - there's absolutely nothing to do now - we can bounce from oversold (and roll later) or we can fake-out and drop further. Chop, chop, chop = more dangerous than a bear market",
+            "id": "6a993babb2c649003ff984d6"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "",
+            "id": "6a993babb2c649003ff984d7"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0.70% of equity",
+            "id": "6a993babb2c649003ff984d8"
+          }
+        ],
+        "freeContent": "Did the market prove this is time to be pressing? Not at all.\nDid my equity prove I can be pressing? Basically almost yes - I've been able to sit out some of latest chop. \nWill I gain anything today from watching charts or can I do more damage to myself? No - good to get the feel but only ego triggers.",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-03T09:19:39.785Z",
+        "createdAt": "2026-09-03T09:19:39.785Z"
+      },
+      {
+        "id": 41,
+        "user": 6,
+        "date": "2026-09-03T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Sit-out may be more important in an oversold bounce than in a rut",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "As per the title says: \"Sit-out may be more important in an oversold bounce than in a rut\" -> we're bouncing, and this may trick me even more to start going after setups.\nIt's much easier to sit out when the market is down. On the other hand the \"bear ego\" has the urge of exactly thinking \"this must be only an oversold bounce - let's go heavy short\".\n-> and this is the condition when \"going fishing\" is the best idea",
+            "id": "6a993e6ab2c649003ff984e5"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "already mentioned above; there are pockets of strength - but THE MOST IMPORTANT FACTOR TO MY STYLE == BREAKOUTS ARE GETTING SOLD INTO (instead of having follow-through for multiple Rs).",
+            "id": "6a993e6ab2c649003ff984e6"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "I have 2 shorts hard stops set; so we're good there - no other audibles allowed in the market. \nIf it rallies extremely strong - let's wait how single names behave above MAs; until we successfuly hold above, I'll be calling it a \"rut\" ",
+            "id": "6a993e6ab2c649003ff984e7"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0.55% of equity",
+            "id": "6a993e6ab2c649003ff984e8"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-03T09:59:27.876Z",
+        "createdAt": "2026-09-03T09:31:22.268Z"
+      },
+      {
+        "id": 42,
+        "user": 6,
+        "date": "2026-09-09T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Getting back on mental side in a bad market",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "I am ready and willing to accept some drawdown.",
+            "id": "6aa133a3b2c649003ff984f7"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Market is getting heavier but exactly in that situation where \"smart money\" may start entering as weak holders rush for exits.\nWe are getting oversold and surprisingly advance/decline calmed down a bit - we may get further slide, but not it is time to be ready to flip the side (just be careful with excessive risk)",
+            "id": "6aa133a3b2c649003ff984f8"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Patience - no FOMO - am I not scared",
+            "id": "6aa133a3b2c649003ff984f9"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "over 2% of equity (seems a bit excessive) ",
+            "id": "6aa133a3b2c649003ff984fa"
+          }
+        ],
+        "freeContent": "Did the market prove this is time to be pressing? Not at all.\nDid my equity prove I can be pressing? Basically almost yes - I've been able to sit out some of latest chop. \nWill I gain anything today from watching charts or can I do more damage to myself? No - good to get the feel but only ego triggers.",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-09T10:23:31.409Z",
+        "createdAt": "2026-09-09T10:23:31.409Z"
+      },
+      {
+        "id": 43,
+        "user": 6,
+        "date": "2026-09-11T00:00:00.000Z",
+        "entryType": "weekly_review",
+        "title": "Last week: When things don't go well I do not journal",
+        "guidedPrompts": [
+          {
+            "prompt": "What were my best decisions this week?",
+            "response": "- Largely eliminated overtrading\n- Managed to detach myself from watching screen all the time",
+            "id": "6aa7cebdb2c649003ff984fb"
+          },
+          {
+            "prompt": "What patterns do I notice in my behavior?",
+            "response": "- When things don't go well I do not journal -> I try to detach completely - despite the risk being there\n\"Don't go well\" does not mean bad market - but when my risk is running too high given current conditions.\n- Over-confidence that the market will turn eventually (that we are oversold) -> causing incorrect timing. I may be right but I am not right RIGHT NOW",
+            "id": "6aa7cebdb2c649003ff984fc"
+          },
+          {
+            "prompt": "Did I follow my trading rules consistently?",
+            "response": "No. Risk parameters are running too high. ",
+            "id": "6aa7cebdb2c649003ff984fd"
+          },
+          {
+            "prompt": "What emotional traps did I fall into most?",
+            "response": "Overconfidence -> impatience \"things will turn\" ",
+            "id": "6aa7cebdb2c649003ff984fe"
+          },
+          {
+            "prompt": "What is my #1 focus for next week?",
+            "response": "Try to stick with what I have - the portfolio is well allocated - now I cannot do too much reshuffling. \nFocus on mindfulness - focus on current moment more - do not get lost in what ifs/must haves but what is happening right now",
+            "id": "6aa7cebdb2c649003ff984ff"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [
+          "impatience"
+        ],
+        "linkedDate": null,
+        "updatedAt": "2026-09-14T11:16:28.466Z",
+        "createdAt": "2026-09-14T10:38:53.301Z"
+      },
+      {
+        "id": 44,
+        "user": 6,
+        "date": "2026-09-14T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Tough market - tough mind",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Terrible - coming from tough week previously & seeing the futures bleed, I'm in a state where I'm extremely stressed - despite coming back to the present moment and identifying my emotions, I can't get rid of \"sweating and biting nails\" - seeing the portfolio down so much is tough. ",
+            "id": "6aa83a4d4722de003f1dbaf5"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Software seems to be going while \"AI-tech\" trade is taking an extreme hit. ",
+            "id": "6aa83a4d4722de003f1dbaf6"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "It may be time to buy further something - but this is tough -> we may be oversold and it may be a good time to accumulate (at the end when everyboy is \"disgusted\" it is time to buy) - but since we're bleeding it is not easy at all to further increase equity risk without progress. \nI have to be also ready it can get even worse.",
+            "id": "6aa83a4d4722de003f1dbaf7"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "3% - that is quite a lot - that takes me basically back to gains made in August",
+            "id": "6aa83a4d4722de003f1dbaf8"
+          }
+        ],
+        "freeContent": "My ideas might be correct but I am not fully \"in sync\" with the market. Somehow I'm losing the long-term view in the fog of a short/intermediate-term correction. ",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-14T18:17:49.976Z",
+        "createdAt": "2026-09-14T18:17:49.975Z"
+      },
+      {
+        "id": 45,
+        "user": 6,
+        "date": "2026-09-15T00:00:00.000Z",
+        "entryType": "post_market_reflection",
+        "title": "Stress-max, got hit on crypto, my mind is all over the place",
+        "guidedPrompts": [
+          {
+            "prompt": "What trades did I take and why?",
+            "response": "I tried to pullback buy shakeout on \"high conviction\" name. That cost me again (so far).",
+            "id": "6aaa2f004722de003f1dbaf9"
+          },
+          {
+            "prompt": "What decision was I most proud of? What are 1-3 things I did well today?",
+            "response": "Respect stops on crypto. ",
+            "id": "6aaa2f004722de003f1dbafa"
+          },
+          {
+            "prompt": "What would I do differently if I could replay today? What are 1-3 things I didn't do well?",
+            "response": "Today's wasn't any cause - but all the accumulated \"BS\" mistakes and stress-pressure from several days is continuing to translate into next day(s). Market is a living mechanism.\nThings should have been fixed several days back where I should called \"circuit breakers\" and not get risk get out of hand because \"we must be near the end of the correction\". ",
+            "id": "6aaa2f004722de003f1dbafb"
+          },
+          {
+            "prompt": "What is the one thing I need to improve most?",
+            "response": "Patience. ",
+            "id": "6aaa2f004722de003f1dbafc"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [
+          "impatience",
+          "oversizing"
+        ],
+        "linkedDate": null,
+        "updatedAt": "2026-09-16T05:54:08.036Z",
+        "createdAt": "2026-09-16T05:54:08.036Z"
+      },
+      {
+        "id": 46,
+        "user": 6,
+        "date": "2026-09-16T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Calmer but still nervous - trying to wait this out",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Surprisingly to taking a decent losses in two days, I was able to mostly let go. \nHowever still there is that uneasy that \"I have to survive this bottom with potential capitulation\"",
+            "id": "6aaa703b4722de003f1dbb15"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "FOMC will bring volatility today.\nAs in recent days - deeply oversold, near bottom, but these bottoms often form with an extreme capitulation",
+            "id": "6aaa703b4722de003f1dbb16"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "this is a problem - on the other side I still have FOMO in case FOMC bring a huge relief rally",
+            "id": "6aaa703b4722de003f1dbb17"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "",
+            "id": "6aaa703b4722de003f1dbb18"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-16T10:32:27.995Z",
+        "createdAt": "2026-09-16T10:32:27.994Z"
+      },
+      {
+        "id": 47,
+        "user": 6,
+        "date": "2026-09-17T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Looks like Day-2 post-FOMC rally?",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Strong FOMO. Very tough now - strong opens got sold recently; on the other hand we may be coming from a significant bottom.",
+            "id": "6aabca664722de003f1dbb25"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "It may be bottoming as expected. However pre-market strong opens are always tricky.",
+            "id": "6aabca664722de003f1dbb26"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Try to stay centered - do not panic any way - on the upside / on the downside",
+            "id": "6aabca664722de003f1dbb27"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "",
+            "id": "6aabca664722de003f1dbb28"
+          }
+        ],
+        "freeContent": "Try to wait early if possible to see how things develop. You are invested enough. No need to push into extremes - if tried early LIMIT the size",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-17T11:09:26.920Z",
+        "createdAt": "2026-09-17T11:09:26.920Z"
+      },
+      {
+        "id": 48,
+        "user": 6,
+        "date": "2026-09-18T00:00:00.000Z",
+        "entryType": "post_market_reflection",
+        "title": "Good way to end the week",
+        "guidedPrompts": [
+          {
+            "prompt": "What trades did I take and why?",
+            "response": "Further increasing position in leaders (relative strength leaders) - small concetration instead of getting overly diversified ",
+            "id": "6aaeca4e4722de003f1dbb29"
+          },
+          {
+            "prompt": "What decision was I most proud of? What are 1-3 things I did well today?",
+            "response": "Went to watch tennis - took my eyes off the screen for most of the day. \nTrusting the price action instead of micromanaging last days paid off so far (- honestly this is a bit of hindsight - because if if reversed down I'd be talking completely different after having an excessive risk on)\nNo extra FOMO, only planned trades",
+            "id": "6aaeca4e4722de003f1dbb2a"
+          },
+          {
+            "prompt": "What would I do differently if I could replay today? What are 1-3 things I didn't do well?",
+            "response": "Too scared to buy very strong gap up - too scared of the reversal caused me undersize a bit.\nPractice still watching P&L less - I did this well in August - now in September it is a bit of an issue when under stress",
+            "id": "6aaeca4e4722de003f1dbb2b"
+          },
+          {
+            "prompt": "What is the one thing I need to improve most?",
+            "response": "",
+            "id": "6aaeca4e4722de003f1dbb2c"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-19T17:45:50.616Z",
+        "createdAt": "2026-09-19T17:45:50.616Z"
+      },
+      {
+        "id": 49,
+        "user": 6,
+        "date": "2026-09-21T00:00:00.000Z",
+        "entryType": "post_market_reflection",
+        "title": "Market finally going - staying deliberate, no FOMO",
+        "guidedPrompts": [
+          {
+            "prompt": "What trades did I take and why?",
+            "response": "AMD - one of the strongest semis continuing to go - planned trade\nMSFT - long-term standing buy stop hit in last 2 trading minutes of a day - planned trade",
+            "id": "6ab198464722de003f1dbb2d"
+          },
+          {
+            "prompt": "What decision was I most proud of? What are 1-3 things I did well today?",
+            "response": "Huge strength in tech -> no FOMO/overtrading -> I'm aware that I've built up position in last week(s) and following would happen if I act:\n- risk would again get over the board (I got lucky here, with de-risked trades I'm in a good starting position - we don't wanna mess it up)\n- risk overboard would likely put it to micromanagement\n- these trades would be \"ego chasing\" - there are potential better setups on the way forming",
+            "id": "6ab198464722de003f1dbb2e"
+          },
+          {
+            "prompt": "What would I do differently if I could replay today? What are 1-3 things I didn't do well?",
+            "response": "Despite being on holiday/away from the screen, the attachment to check P&L (in this case \"to boost ego\" seeing profits) could have been less -> I wanna total detachment from the ego, i.e. not only NOT feeding it with negatives during bad days but also NOT feeding it with non-sense positives on good days",
+            "id": "6ab198464722de003f1dbb2f"
+          },
+          {
+            "prompt": "What is the one thing I need to improve most?",
+            "response": "Becoming really more \"stoic\" about the trading -> real trading should be boring, not chasing excitement ",
+            "id": "6ab198464722de003f1dbb30"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-21T20:49:10.683Z",
+        "createdAt": "2026-09-21T20:49:10.683Z"
+      },
+      {
+        "id": 50,
+        "user": 6,
+        "date": "2026-09-22T00:00:00.000Z",
+        "entryType": "post_market_reflection",
+        "title": "Sitting in winners - no FOMO",
+        "guidedPrompts": [
+          {
+            "prompt": "What trades did I take and why?",
+            "response": "Tiny bit very deliberate, selective adding to the exposure - otherwise no FOMO ",
+            "id": "6ab3ca034722de003f1dbb31"
+          },
+          {
+            "prompt": "What decision was I most proud of? What are 1-3 things I did well today?",
+            "response": "Sitting without trying to do to much.\nTaking a bit more time off the screen and P&L. \nPutting all hard stops it. ",
+            "id": "6ab3ca034722de003f1dbb32"
+          },
+          {
+            "prompt": "What would I do differently if I could replay today? What are 1-3 things I didn't do well?",
+            "response": "Not much - maybe try to screen more - that again, why when the goal is not to trigger EGO to do any \"on-the-fly\" audibles. \nMaybe more mindfulness outside of trading as well. ",
+            "id": "6ab3ca034722de003f1dbb33"
+          },
+          {
+            "prompt": "What is the one thing I need to improve most?",
+            "response": "",
+            "id": "6ab3ca034722de003f1dbb34"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-23T12:45:55.362Z",
+        "createdAt": "2026-09-23T12:45:55.362Z"
+      },
+      {
+        "id": 51,
+        "user": 6,
+        "date": "2026-09-23T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Patience has paid off, now don't panic if we pull back",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Very focused. But stressed (overall work stress, and running risk a bit too hot). \n",
+            "id": "6ab3cb494722de003f1dbb35"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Extremely solid tech action lately, some small pullback is almost guaranteed soon -> this will be key when not to panic\nIn recent days I managed not to push as we've been extending further out ... the goal is patiently wait for the market to 100% fully prove itself (now we're still yellow rather than full green risk-on). And then (maybe in a week or two if things go well really start pressing).",
+            "id": "6ab3cb494722de003f1dbb36"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "DO NOT PANIC - sh*t may hit the fan any time, but my stops are in and a circuit breaker must be followed if I wanna survive",
+            "id": "6ab3cb494722de003f1dbb37"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "6.28% - this is running a bit too hot (given the recent gain should be max 4%). ",
+            "id": "6ab3cb494722de003f1dbb38"
+          }
+        ],
+        "freeContent": "Did the market prove this is time to be pressing? Aaaalmost yes. \nDid my equity prove I can be pressing? Aaaalmost yes. \nWill I gain anything today from watching charts or can I do more damage to myself? No - keep doing what I've been doing last 2 days (deliberate entries are in for buy-stop - actually only 1; otherwise do nothing).",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-23T12:51:21.381Z",
+        "createdAt": "2026-09-23T12:51:21.381Z"
+      },
+      {
+        "id": 52,
+        "user": 6,
+        "date": "2026-09-26T00:00:00.000Z",
+        "entryType": "weekly_review",
+        "title": "Better conditions",
+        "guidedPrompts": [
+          {
+            "prompt": "What were my best decisions this week?",
+            "response": "Didn't panic under stress. Managed downside on names. I was scaling in progressively without any FOMO. ",
+            "id": "6ab77a1f4722de003f1dbb3f"
+          },
+          {
+            "prompt": "What patterns do I notice in my behavior?",
+            "response": "It is enough not to overly screen and focus only on very limited number of names. This also calms the mind. ",
+            "id": "6ab77a1f4722de003f1dbb40"
+          },
+          {
+            "prompt": "Did I follow my trading rules consistently?",
+            "response": "One rule that is still leaked is overall risk is a bit too high - I'm leaning on a cycle work that this must be a new uptrend leaving very little \"mental readiness\" in case this theory does not work and we flip down. ",
+            "id": "6ab77a1f4722de003f1dbb41"
+          },
+          {
+            "prompt": "What emotional traps did I fall into most?",
+            "response": "Not really emotional traps but a few things:\n- not yet full risk-on but stuck in this \"in-between\" mindset: some names are behaving really well (so I need to increase some risk to gain some profits); overall breadth is still poor and we can easily drop back (and my risk is quite exposed for that)\n- a bit too much passive behavior may lead me to miss some big winners",
+            "id": "6ab77a1f4722de003f1dbb42"
+          },
+          {
+            "prompt": "What is my #1 focus for next week?",
+            "response": "My portfolio is very well allocated - sit tight, be VERY VERY selective ",
+            "id": "6ab77a1f4722de003f1dbb43"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-26T07:54:07.496Z",
+        "createdAt": "2026-09-26T07:54:07.495Z"
+      },
+      {
+        "id": 53,
+        "user": 6,
+        "date": "2026-09-29T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Push or not push? ",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Fully ready. Somehow even that drawdown yesterday didn't de-rail me as I am on my process. ",
+            "id": "6abc08f84722de003f1dbb44"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Same same - breadth extremely poor/oversold while selected tech leading.",
+            "id": "6abc08f84722de003f1dbb45"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Step on brakes if needed. Continue pushing very lightly on the way up.",
+            "id": "6abc08f84722de003f1dbb46"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "4.7% of equity - still running a bit hot, must be quick on a circuit breaker if needed",
+            "id": "6abc08f84722de003f1dbb47"
+          }
+        ],
+        "freeContent": "Did the market prove this is time to be pressing? Aaaalmost yes - it needs that one push higher and we can be good to go.\nDid my equity prove I can be pressing? Aaaalmost yes  - it needs that one push higher and I will be certainly good to go\nWill I gain anything today from watching charts or can I do more damage to myself? No - keep doing what I've been doing - monitor but be very deliberate",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-09-29T18:52:40.223Z",
+        "createdAt": "2026-09-29T18:52:40.223Z"
+      }
+    ]
+  },
+  "clientDerivedData": {
+    "whatYouMightNotKnowAboutYourself": {
+      "storedInDatabase": false,
+      "computedBy": "koblich-chronicles-fe/src/lib/mental-edge/pattern-insights.ts",
+      "sectionTitle": "What you might not know about yourself",
+      "minimumEvaluatedDays": 6,
+      "evaluatedDays": [
+        {
+          "date": "2026-09-30",
+          "codes": [
+            "forced_trades",
+            "strong_risk_management",
+            "pnl_fixation",
+            "blind_spot_risk",
+            "fast_emotional_reset"
+          ],
+          "score": 7,
+          "selfReported": [
+            "trap:overtrading",
+            "behavior:forcedTrades"
+          ],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-23",
+          "codes": [
+            "strong_risk_management",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "fast_emotional_reset",
+            "oversizing"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-21",
+          "codes": [
+            "strong_risk_management",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "oversizing",
+            "fast_emotional_reset"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": false
+        },
+        {
+          "date": "2026-09-17",
+          "codes": [
+            "pnl_fixation",
+            "fear_hesitation",
+            "high_intention_adherence",
+            "fast_emotional_reset",
+            "emotional_carryover"
+          ],
+          "score": 7,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-16",
+          "codes": [
+            "moving_stops",
+            "repeat_rule_violation",
+            "pnl_fixation",
+            "disciplined_no_trade",
+            "blind_spot_risk"
+          ],
+          "score": 5,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-14",
+          "codes": [
+            "moving_stops",
+            "repeat_rule_violation",
+            "pnl_fixation",
+            "fast_emotional_reset",
+            "disciplined_no_trade",
+            "honest_self_reflection"
+          ],
+          "score": 6,
+          "selfReported": [
+            "trap:moving_stops",
+            "behavior:reactiveAfterLoss"
+          ],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-07",
+          "codes": [
+            "honest_self_reflection",
+            "oversizing",
+            "weak_review",
+            "overconfidence_after_wins",
+            "disciplined_no_trade"
+          ],
+          "score": 6,
+          "selfReported": [],
+          "hasCheckIn": false
+        },
+        {
+          "date": "2026-09-04",
+          "codes": [
+            "moving_stops",
+            "repeat_rule_violation",
+            "fast_emotional_reset",
+            "honest_self_reflection"
+          ],
+          "score": 5,
+          "selfReported": [
+            "behavior:reactiveAfterLoss"
+          ],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-03",
+          "codes": [
+            "moving_stops",
+            "holding_losers",
+            "blind_spot_risk",
+            "high_intention_adherence",
+            "fear_hesitation"
+          ],
+          "score": 7,
+          "selfReported": [
+            "trap:moving_stops"
+          ],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-02",
+          "codes": [
+            "disciplined_no_trade",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "not_taking_setups"
+          ],
+          "score": 8,
+          "selfReported": [
+            "trap:not_taking_setups"
+          ],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-09-01",
+          "codes": [
+            "disciplined_no_trade",
+            "strong_risk_management",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "cutting_winners_early"
+          ],
+          "score": 9,
+          "selfReported": [],
+          "hasCheckIn": true
+        }
+      ],
+      "patternFrequency": [
+        {
+          "code": "honest_self_reflection",
+          "label": "Honest self-reflection",
+          "category": "strength",
+          "days": 7,
+          "evidence": [
+            {
+              "date": "2026-09-23",
+              "text": "Trader specifically called out the second-guessing loop after a stop-out and named the fix needed."
+            },
+            {
+              "date": "2026-09-21",
+              "text": "Journal explicitly names ego attachment to P&L and stoicism as the real work needed."
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Sept 18 journal explicitly names undersizing from fear and re-emerging P&L-watching under September stress."
+            },
+            {
+              "date": "2026-09-07",
+              "text": "Trader explicitly names overconfidence and impatience as this week's emotional traps."
+            },
+            {
+              "date": "2026-09-04",
+              "text": "Journal clearly names the mistake and draws a specific, useful lesson."
+            },
+            {
+              "date": "2026-09-02",
+              "text": "Noted risk of 'getting overly passive' and wanting to fully detach mentally when not trading."
+            },
+            {
+              "date": "2026-09-01",
+              "text": "Journal clearly names FOMO temptation and rationalizes why it was correctly avoided."
+            }
+          ]
+        },
+        {
+          "code": "fast_emotional_reset",
+          "label": "Fast emotional reset",
+          "category": "strength",
+          "days": 6,
+          "evidence": [
+            {
+              "date": "2026-09-30",
+              "text": "Stayed calm through portfolio drawdown and let go after the stop without escalating."
+            },
+            {
+              "date": "2026-09-23",
+              "text": "Caught the 'maybe I was too tight' thought and did not act on it, staying in plan."
+            },
+            {
+              "date": "2026-09-21",
+              "text": "Second-guessed a stop for a moment but let it go rather than acting on it."
+            },
+            {
+              "date": "2026-09-17",
+              "text": "Recovered from two prior days of high stress/frustration (9/14-9/15) to disciplined, calm execution today."
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Went from calmness=1 and 0% intention adherence on Sept 14 to 100% adherence and selective, calm trading by Sept 17."
+            },
+            {
+              "date": "2026-09-04",
+              "text": "Took the loss and moved on without spiraling or revenge trading."
+            }
+          ]
+        },
+        {
+          "code": "high_intention_adherence",
+          "label": "Stuck to stated intentions",
+          "category": "strength",
+          "days": 6,
+          "evidence": [
+            {
+              "date": "2026-09-23",
+              "text": "100% intention adherence with intentions stay_calm, protect_gains, be_selective."
+            },
+            {
+              "date": "2026-09-21",
+              "text": "Intention Adherence logged at 100% with stay_calm/protect_gains/be_selective intentions met."
+            },
+            {
+              "date": "2026-09-17",
+              "text": "Intention adherence recorded at 100% with intentions to avoid FOMO, stay patient and calm."
+            },
+            {
+              "date": "2026-09-03",
+              "text": "Intention Adherence recorded at 100% with only hard-stop planned trades taken."
+            },
+            {
+              "date": "2026-09-02",
+              "text": "Intention adherence hit 100%, third consecutive day of full adherence."
+            },
+            {
+              "date": "2026-09-01",
+              "text": "Intention adherence logged at 100% with stay_patient and stick_to_plan intentions both honored."
+            }
+          ]
+        },
+        {
+          "code": "disciplined_no_trade",
+          "label": "Disciplined no-trade day",
+          "category": "strength",
+          "days": 5,
+          "evidence": [
+            {
+              "date": "2026-09-16",
+              "text": "Sat on hands with zero new trades despite strong FOMO pull in narrow leadership."
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Sept 16: sat on hands with zero trades despite strong FOMO pulls in narrow leadership."
+            },
+            {
+              "date": "2026-09-07",
+              "text": "Trader notes largely eliminating overtrading and sitting out chop this week."
+            },
+            {
+              "date": "2026-09-02",
+              "text": "Did absolutely nothing as planned in a volatile, low-edge environment."
+            },
+            {
+              "date": "2026-09-01",
+              "text": "Recognized FOMO temptation and did not take the trade, which then reversed against it."
+            }
+          ]
+        },
+        {
+          "code": "moving_stops",
+          "label": "Moving stops",
+          "category": "execution",
+          "days": 4,
+          "evidence": [
+            {
+              "date": "2026-09-16",
+              "text": "Moved stop lower on HOOD and added 0.75% more risk instead of closing the loss."
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Sept 14: moved stop lower on HOOD instead of taking the loss, adding 0.75% more risk."
+            },
+            {
+              "date": "2026-09-04",
+              "text": "Moved stop on the short and ignored the strength against the position."
+            },
+            {
+              "date": "2026-09-03",
+              "text": "Trap fallen into was moving_stops despite hard stops being planned."
+            }
+          ]
+        },
+        {
+          "code": "pnl_fixation",
+          "label": "P&L fixation",
+          "category": "emotional",
+          "days": 4,
+          "evidence": [
+            {
+              "date": "2026-09-30",
+              "text": "Watched P&L causing anger/stress instead of closing the platform."
+            },
+            {
+              "date": "2026-09-17",
+              "text": "Trader noted being 'glued to the P&L very closely' which 'triggers ego excessively'."
+            },
+            {
+              "date": "2026-09-16",
+              "text": "Trader described watching P&L go up and down with 'no detachment.'"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Trader flagged 'glued to P&L' and lack of detachment on Sept 14, 16, and 18."
+            }
+          ]
+        },
+        {
+          "code": "strong_risk_management",
+          "label": "Strong risk management",
+          "category": "strength",
+          "days": 4,
+          "evidence": [
+            {
+              "date": "2026-09-30",
+              "text": "Honored stops on HOOD despite high conviction and avoided revenge trading."
+            },
+            {
+              "date": "2026-09-23",
+              "text": "Honored all stops on a bad day and didn't force any trades."
+            },
+            {
+              "date": "2026-09-21",
+              "text": "Honored stops and sat on hands during a bad day, no forcing despite losses."
+            },
+            {
+              "date": "2026-09-01",
+              "text": "Planned short triggered on hard stop and moved quickly to breakeven, protecting capital."
+            }
+          ]
+        },
+        {
+          "code": "blind_spot_risk",
+          "label": "Blind spot on the real risk",
+          "category": "context",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-09-30",
+              "text": "Risk Prediction flagged as Blind Spot - actual trap (overtrading) wasn't the predicted risk."
+            },
+            {
+              "date": "2026-09-16",
+              "text": "Predicted risk was impatience, but the real risk that materialized was stop manipulation on an existing position."
+            },
+            {
+              "date": "2026-09-03",
+              "text": "Risk Prediction flagged as Blind Spot - predicted FOMO but actual issue was stop management."
+            }
+          ]
+        },
+        {
+          "code": "oversizing",
+          "label": "Oversizing",
+          "category": "execution",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-09-23",
+              "text": "Pre-market note flagged max risk of 6.28% as 'running a bit too hot' vs self-set 4% cap."
+            },
+            {
+              "date": "2026-09-21",
+              "text": "Max risk logged at 6.28% while trader states it 'should be max 4%' given recent gains."
+            },
+            {
+              "date": "2026-09-07",
+              "text": "Trader states max risk 'over 2% of equity (seems a bit excessive)' and admits risk parameters running too high."
+            }
+          ]
+        },
+        {
+          "code": "repeat_rule_violation",
+          "label": "Repeating a known rule violation",
+          "category": "process",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-09-16",
+              "text": "Same moving_stops trap identified on 9/14 recurred today with HOOD."
+            },
+            {
+              "date": "2026-09-14",
+              "text": "sDDR rules violated on both Sept 15 and Sept 16 discipline logs while in fomo/frustrated states."
+            },
+            {
+              "date": "2026-09-04",
+              "text": "Moving stops also appeared as a trap on 2026-09-03, now repeated today."
+            }
+          ]
+        },
+        {
+          "code": "fear_hesitation",
+          "label": "Fear / hesitation",
+          "category": "emotional",
+          "days": 2,
+          "evidence": [
+            {
+              "date": "2026-09-17",
+              "text": "Reported 'too much hesitation causing me to buy a tiny bit extended'."
+            },
+            {
+              "date": "2026-09-03",
+              "text": "Rule violation logged with mental state 'fearful' around stop/loss management."
+            }
+          ]
+        },
+        {
+          "code": "cutting_winners_early",
+          "label": "Cutting winners early",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-01",
+              "text": "Trader noted slight micromanagement on profitable trades, capturing less than possible."
+            }
+          ]
+        },
+        {
+          "code": "emotional_carryover",
+          "label": "Emotional carryover",
+          "category": "emotional",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-17",
+              "text": "Journal history shows accumulated stress from prior days 'continuing to translate into next day(s)' per 9/15 entry."
+            }
+          ]
+        },
+        {
+          "code": "forced_trades",
+          "label": "Forcing trades",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-30",
+              "text": "Forced 3 trades unnecessarily in a market offering nothing."
+            }
+          ]
+        },
+        {
+          "code": "holding_losers",
+          "label": "Holding losers too long",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-03",
+              "text": "Trader noted hanging onto losses too tight instead of reducing into the close."
+            }
+          ]
+        },
+        {
+          "code": "not_taking_setups",
+          "label": "Missing valid setups",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-02",
+              "text": "Cancelled a buy on a position acting well against the market per 'do nothing' rule."
+            }
+          ]
+        },
+        {
+          "code": "overconfidence_after_wins",
+          "label": "Overconfidence after wins",
+          "category": "emotional",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-07",
+              "text": "Journal cites 'over-confidence that the market will turn eventually (oversold)' as driving impatience."
+            }
+          ]
+        },
+        {
+          "code": "weak_review",
+          "label": "Shallow post-market review",
+          "category": "process",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-09-07",
+              "text": "Trader admits 'when things don't go well I do not journal.'"
+            }
+          ]
+        }
+      ],
+      "unmatchedLegacyObservations": [],
+      "displayedInsights": [
+        {
+          "kind": "pair",
+          "headline": "Repeating a known rule violation almost never shows up alone",
+          "detail": "3 of its 3 days also carry moving stops — 100% overlap.",
+          "soWhat": "Treat these as one problem with one trigger, not two separate fixes. Whichever comes first in the day is the one to interrupt.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.7124999999999999
+        },
+        {
+          "kind": "momentum",
+          "headline": "P&L fixation is new and growing",
+          "detail": "Absent from your earlier 5 days (0), it appeared 3 times in the last 5.",
+          "soWhat": "This isn't an old habit — something changed recently. Look at what's different about the last couple of weeks.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.6375
+        },
+        {
+          "kind": "carryover",
+          "headline": "Fast emotional reset today sets up oversizing tomorrow",
+          "detail": "After a day with fast emotional reset, the next session showed oversizing 3 of 4 times (75%), against a 27% baseline.",
+          "soWhat": "The damage lands the day after. Add a reset routine the evening it happens, not the morning after.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.6187499999999999
+        },
+        {
+          "kind": "cost",
+          "headline": "Moving stops costs you 1.8 points a day",
+          "detail": "Days with it score 5.8 on average; days without score 7.6. Measured over 4 affected and 7 clean days.",
+          "soWhat": "A smaller but real cost. Worth taking on once the bigger drag above is under control.",
+          "supportDays": 4,
+          "confidence": "moderate",
+          "strength": 0.5342857142857143
+        },
+        {
+          "kind": "cost",
+          "headline": "Repeating a known rule violation costs you 2.2 points a day",
+          "detail": "Days with it score 5.3 on average; days without score 7.5. Measured over 3 affected and 8 clean days.",
+          "soWhat": "Of everything you're working on, this has the largest measured drag on your day. Fix it before the smaller stuff.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.47666666666666674
+        }
+      ]
+    }
+  }
+}

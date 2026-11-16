@@ -415,7 +415,7 @@ export async function coachingPrepHandler(req: PayloadRequest): Promise<Response
       lastActionStep,
     })
 
-    const model = aiConfig.model || 'claude-sonnet-5'
+    const model = aiConfig.model || 'claude-sonnet-5-5'
     const result = await generateMindsetEvaluation(
       SYSTEM_PROMPT,
       userPrompt,

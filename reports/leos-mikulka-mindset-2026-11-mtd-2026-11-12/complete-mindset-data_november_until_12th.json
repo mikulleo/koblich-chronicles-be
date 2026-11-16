@@ -1,0 +1,2648 @@
+{
+  "exportMetadata": {
+    "generatedAt": "2026-11-12T11:47:22.277Z",
+    "databaseMode": "read-only",
+    "scope": "Trading Gym Mindset — one exact production user",
+    "dateRange": {
+      "start": "2026-11-01",
+      "end": "2026-11-12",
+      "label": "1 Nov 2026 – 12 Nov 2026",
+      "dateFieldPolicy": "Check-ins, discipline logs, AI evaluations, and journals are filtered by their primary date field. Discipline rules are included as a current reference snapshot."
+    }
+  },
+  "sourceNotes": {
+    "aiEvaluations": "Stored in mindset_evaluations. The complete generated AI output is included below for every evaluation and regeneration.",
+    "deterministicInsights": "The /mental-check-ins/insights response is generated server-side on request from the stored check-ins; it is not persisted as its own record.",
+    "whatYouMightNotKnowAboutYourself": "Computed client-side from stored AI pattern tags, AI scores, and self-reported check-ins. The exact current derived snapshot is included below.",
+    "disciplineRules": "Rules are not day-scoped records. All current rule definitions are included so September discipline entries remain understandable."
+  },
+  "user": {
+    "id": 6,
+    "name": "Leos Mikulka",
+    "email": "mikulkal@atlas.cz",
+    "country": "CZ",
+    "preferences": {
+      "defaultTimeframe": "month",
+      "defaultChartView": "grid",
+      "targetPositionSize": 25000
+    },
+    "createdAt": "2026-03-25T20:45:47.779Z",
+    "updatedAt": "2026-11-05T19:24:04.739Z"
+  },
+  "storedProductionData": {
+    "mentalCheckIns": [
+      {
+        "id": 156,
+        "user": 6,
+        "date": "2026-11-02T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-02T11:52:02.580Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "losing_streak",
+            "recent_loss",
+            "market_volatile",
+            "account_at_low"
+          ],
+          "intentions": [
+            "stay_patient",
+            "stick_to_plan"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-11-02T21:24:19.137Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I managed to sit on my hands & most importantly not to watch markets most of the time. Really needed time to reset; spend largest part of my day with my daughter, out of the screen",
+            "whatWentPoorly": "Still working more on being phase - coming back to \"this is now\", \"everything is perfect now - God brings for us everything we need at the right time\", etc.",
+            "lessonsLearned": "Reset is needed - if I held on trades from last week, yes they'd have rebounded but eventually closed lower and I'd be now in a death spiral",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-02T21:24:19.329Z",
+        "createdAt": "2026-11-02T11:52:02.916Z"
+      },
+      {
+        "id": 157,
+        "user": 6,
+        "date": "2026-11-03T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-03T12:58:40.639Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 3,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 2
+          },
+          "contextFlags": [
+            "recent_loss",
+            "losing_streak",
+            "slept_poorly",
+            "account_at_low"
+          ],
+          "intentions": [
+            "stick_to_plan",
+            "avoid_fomo",
+            "stay_calm",
+            "stay_patient"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-11-04T14:18:19.921Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "Again in a bad tape sitting on my hands, and actually not even feeling any FOMO or urge to overact. ",
+            "whatWentPoorly": "Again, could have been more checking back on mindfulness during a day, like \"I'm here\", \"this is all I need\", \"God has the plan for us and always knows when there is the right time\", ... ",
+            "lessonsLearned": "",
+            "tomorrowFocus": "Must stay patient - follow through wait rally day #1 today -> meaning earliest we can get now is Friday (on 4th day).",
+            "emotionalHighlight": "It seems that RESET was really needed and letting go is doing its work"
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-04T14:18:20.169Z",
+        "createdAt": "2026-11-03T12:58:40.791Z"
+      },
+      {
+        "id": 158,
+        "user": 6,
+        "date": "2026-11-04T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-04T14:27:51.508Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 4
+          },
+          "contextFlags": [
+            "losing_streak",
+            "recent_loss",
+            "market_volatile",
+            "account_at_low",
+            "big_news_day"
+          ],
+          "intentions": [
+            "avoid_fomo",
+            "stay_calm",
+            "stick_to_plan"
+          ],
+          "biggestRisk": "fomo_entries"
+        },
+        "postMarket": {
+          "completedAt": "2026-11-04T21:17:11.815Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "I managed to sit on my hands despite the market gapping up in several areas (consumer defensive, real estate, materials, financials), I managed to sit on my hands and do nothing. Mistake? I don't think so. Why:\n- Know your style = no style drift allowed -> and my style is a swing-trader focused on growth/momentum (I'm not a value guy)\n- There were no clear setups\n- I'm not a gap chaser\n\nEven during the day I came back to the ego repeating \"this is FOMO\", \"this is FOMO talking\", \"I'm here and that's all that matters\", \"let the market pull me in - not me forcing something into the messy market\", \"God will show me when\"",
+            "whatWentPoorly": "Not much - maybe could have spent time reading a book? ",
+            "lessonsLearned": "",
+            "tomorrowFocus": "Another day to watch, today was a follow-through watch day #2 (still 2 days to potential day #4)",
+            "emotionalHighlight": "Practicing sit out power is the key for survival"
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-04T21:17:12.001Z",
+        "createdAt": "2026-11-04T14:27:51.648Z"
+      },
+      {
+        "id": 159,
+        "user": 6,
+        "date": "2026-11-05T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-05T19:24:35.946Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 5,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 2
+          },
+          "contextFlags": [
+            "recent_loss",
+            "account_at_low",
+            "market_volatile"
+          ],
+          "intentions": [
+            "avoid_fomo",
+            "stay_calm",
+            "stay_patient"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-11-06T11:45:16.167Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "Solid sitting on my hands, despite FOMO kicking in premarket ",
+            "whatWentPoorly": "",
+            "lessonsLearned": "Process always wins at the end; even though there may be times pushing it too much may work temporarily, when you need it the most, your process will save you. And it showed clearly today - one of the worst days in last 2 years , and if I did not stuck to my rules & process I'd be much more under water",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-06T11:45:16.332Z",
+        "createdAt": "2026-11-05T19:24:36.045Z"
+      },
+      {
+        "id": 160,
+        "user": 6,
+        "date": "2026-11-06T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-06T11:52:39.087Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 4,
+            "calmness": 5,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "market_volatile",
+            "losing_streak",
+            "account_at_low"
+          ],
+          "intentions": [
+            "stick_to_plan",
+            "stay_calm"
+          ],
+          "biggestRisk": null
+        },
+        "postMarket": {
+          "completedAt": "2026-11-09T12:59:34.387Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "Again - perfectly sitting on my hands. Doing nothing. Stress is down now.",
+            "whatWentPoorly": "",
+            "lessonsLearned": "",
+            "tomorrowFocus": "",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-09T12:59:34.595Z",
+        "createdAt": "2026-11-06T11:52:39.170Z"
+      },
+      {
+        "id": 161,
+        "user": 6,
+        "date": "2026-11-10T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-10T12:05:21.525Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 3,
+            "calmness": 4,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "market_volatile",
+            "losing_streak",
+            "slept_poorly",
+            "recent_loss"
+          ],
+          "intentions": [
+            "stay_calm",
+            "stick_to_plan",
+            "stay_patient"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-11-11T05:31:39.265Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "1. [Self-State] Entered a day with clear \"right-now\" mindset without any FOMO, just objectively defaulting to single setups\n2. [Process Adherence] No trades - still waiting for a follow-through day (which can come as early as tomorrow)\n3. Managed to quickly scan what's going on, i.e. only thing in bad markets you can do is to look for a potential new leaders should we finally recover for a next cycle",
+            "whatWentPoorly": "1. [Self-State] Didn't sleep well and didn't get enough rest through day\n2. [Self-State] Towards EOD seeing some names hold up I switched to \"these leaders must work\" and already started planning how I'll buy them tomorrow. This can be a slippery slope I can't jump the gun. Tomorrow's outcome is 50-50\n3. [Self-State] Despite all my tiredness could have been more grateful and engaging with family rather than irritated",
+            "lessonsLearned": "",
+            "tomorrowFocus": "Planning is a good thing but do not \"pre-engage\". Really close the cycle. Today let go -> tomorrow on market open Being, be ready with Production -> when you see actual triggers (buy points) go to Performance -> let go of a potential outcome, manage risk",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-11T05:31:39.552Z",
+        "createdAt": "2026-11-10T06:53:09.388Z"
+      },
+      {
+        "id": 162,
+        "user": 6,
+        "date": "2026-11-09T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-10T06:57:45.669Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 5,
+            "confidence": 3,
+            "calmness": 3,
+            "urgencyToMakeMoney": 1,
+            "fomoLevel": 1
+          },
+          "contextFlags": [
+            "recent_loss",
+            "market_volatile",
+            "slept_poorly",
+            "account_at_low"
+          ],
+          "intentions": [
+            "stay_patient",
+            "stay_calm"
+          ],
+          "biggestRisk": "impatience"
+        },
+        "postMarket": {
+          "completedAt": "2026-11-10T06:58:25.667Z",
+          "ratings": {
+            "planAdherence": 5,
+            "emotionalStability": 2,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "- Didn't breach my hard-rule to wait for a follow-through day, today rally = day#2 -> earlier entry can be Wednesday\n- Managed not to watch charts too much \n- Recognizing my wild emotions are FOMO kicking in",
+            "whatWentPoorly": "- A lot of stress, FOMO despite knowing largest countertrend rallies come in bear market\n- Unnecessary doubting the process - despite \"nothing to do day\"",
+            "lessonsLearned": "",
+            "tomorrowFocus": "Observe without FOMO. Process is process, be stoic, be mechanical. Get some rest",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": -0.33,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-10T06:58:25.767Z",
+        "createdAt": "2026-11-10T06:57:24.882Z"
+      },
+      {
+        "id": 163,
+        "user": 6,
+        "date": "2026-11-11T00:00:00.000Z",
+        "preMarket": {
+          "completedAt": "2026-11-11T14:22:29.751Z",
+          "ratings": {
+            "focus": 5,
+            "patience": 4,
+            "confidence": 4,
+            "calmness": 4,
+            "urgencyToMakeMoney": 2,
+            "fomoLevel": 2
+          },
+          "contextFlags": [
+            "market_volatile",
+            "account_at_low"
+          ],
+          "intentions": [
+            "be_selective",
+            "stick_to_plan",
+            "avoid_fomo",
+            "stay_calm"
+          ],
+          "biggestRisk": "fomo_entries"
+        },
+        "postMarket": {
+          "completedAt": "2026-11-11T21:29:18.236Z",
+          "ratings": {
+            "planAdherence": 4,
+            "emotionalStability": 5,
+            "selectivity": 5
+          },
+          "behaviors": {
+            "forcedTrades": false,
+            "feltFomo": false,
+            "reactiveAfterLoss": false,
+            "carelessAfterWin": false
+          },
+          "reflections": {
+            "whatWentWell": "1. [Self-State] Didn't allow any space for FOMO despite markets gapping up hard from oversold conditions.\n2. [Process Adherence] Stuck clearly to the process & selectivity with single names; no urge to freestyle all over the place; very planned day\n3. [Process Adherence] No time for losers - no hesitation whether to take a loss, and managed to scale in for a total loss than 0.5R on a not-working position",
+            "whatWentPoorly": "1. [Self-State] Took profits a tiny bit early on a great breakout; got hijacked on \"what if this strong market reverses, I better take at least some off\"\n2. [Market Engagement] Could have been a few more minutes more patient from the open (despite not jumping the gun right away with too many pre-market orders)\n3. [Market Engagement] There was tiny space during the trading day when I saw one name rallying hard (outside of my process/out of my planned entry) and a thought that got into my head was \"damn if this continues rallying like this in next days I may have to buy it from a sub-optimal entry\"",
+            "lessonsLearned": "",
+            "tomorrowFocus": "Try to plan action better during the day; no need to go aggressively on 5min charts out of fear",
+            "emotionalHighlight": ""
+          },
+          "actualTraps": []
+        },
+        "analysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "updatedAt": "2026-11-11T21:29:18.459Z",
+        "createdAt": "2026-11-11T14:22:29.891Z"
+      }
+    ],
+    "disciplineRules": [
+      {
+        "id": 4,
+        "user": 6,
+        "title": "Hard stops only",
+        "description": "Even when a name can be spready, honor the stops. You may get picked up but will save damage during other times.",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-03-30T18:34:29.803Z",
+        "createdAt": "2026-03-28T18:59:52.554Z"
+      },
+      {
+        "id": 5,
+        "user": 6,
+        "title": "Decent cushion names - wait for 10day/20day MA close",
+        "description": "Leaders lead - and usually the longest",
+        "category": "exit_rules",
+        "isActive": true,
+        "updatedAt": "2026-03-30T18:40:34.899Z",
+        "createdAt": "2026-03-30T18:40:34.899Z"
+      },
+      {
+        "id": 6,
+        "user": 6,
+        "title": "Never more than 1.5% risk on trade (unless a decent cushion)",
+        "description": "Unless at least ~50% cushion, never risk more than 1.5% of equity\nNo traction: max 0.25%\n<50%: max 1.5%\n>50%: max 2.5%",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:00:57.955Z",
+        "createdAt": "2026-03-30T18:41:39.717Z"
+      },
+      {
+        "id": 9,
+        "user": 6,
+        "title": "sDDR rules",
+        "description": "House money is house money! If you have it, don't lose it\nNo cushion: ~half of profits up to +16%\n+16-50%: max 8%\n+50-100%: max 12%\n+100% above: max 15%",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-06-09T12:53:46.296Z",
+        "createdAt": "2026-03-30T18:43:08.839Z"
+      },
+      {
+        "id": 10,
+        "user": 6,
+        "title": "Increasing equity risk",
+        "description": "Can increase only if 2 consecutive trades are working OR 2R+ has been paid",
+        "category": "position_sizing",
+        "isActive": false,
+        "updatedAt": "2026-08-05T07:40:47.177Z",
+        "createdAt": "2026-04-14T06:01:46.454Z"
+      },
+      {
+        "id": 11,
+        "user": 6,
+        "title": "No size increase if equity below 10day MA",
+        "description": "Cannot increase position size on a new trade if equity below 10day MA",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:02:29.877Z",
+        "createdAt": "2026-04-14T06:02:29.877Z"
+      },
+      {
+        "id": 12,
+        "user": 6,
+        "title": "Size decrease if equity below 20day MA",
+        "description": "Must decrease position size on a new trade if equity below 20day MA",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:02:53.245Z",
+        "createdAt": "2026-04-14T06:02:53.245Z"
+      },
+      {
+        "id": 13,
+        "user": 6,
+        "title": "No traction right off the gate",
+        "description": "If a new position is more than 1% below the buy price on the buy date -> cut in half",
+        "category": "exit_rules",
+        "isActive": true,
+        "updatedAt": "2026-04-14T06:03:19.222Z",
+        "createdAt": "2026-04-14T06:03:19.222Z"
+      },
+      {
+        "id": 14,
+        "user": 6,
+        "title": "Journal",
+        "description": "Even if bullet points, check on yourself pre-during-post",
+        "category": "routine",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:40:36.147Z",
+        "createdAt": "2026-04-14T06:03:52.902Z"
+      },
+      {
+        "id": 16,
+        "user": 6,
+        "title": "No Shotgun Approach",
+        "description": "Progressive Exposure - max. 2 new positions at the same time.\nCannot increase until traction on those 2 (2R, ideally 3R+).\nOtherwise this disturbs sDDR as I need to move stops to keep it under control and I'm facing the risk of circumventing winners.",
+        "category": "position_sizing",
+        "isActive": true,
+        "updatedAt": "2026-10-09T20:34:46.585Z",
+        "createdAt": "2026-05-10T17:39:01.558Z"
+      },
+      {
+        "id": 17,
+        "user": 6,
+        "title": "Tomorrow Be Somebody Greater Than Today",
+        "description": "",
+        "category": "emotional",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:40:25.750Z",
+        "createdAt": "2026-05-10T17:40:25.749Z"
+      },
+      {
+        "id": 18,
+        "user": 6,
+        "title": "Am I me as a trader? ",
+        "description": "Pre-market: is this my process? \nPost-market (during close): am I on my process?\nDuring: is it my process or my ego?",
+        "category": "emotional",
+        "isActive": true,
+        "updatedAt": "2026-05-10T17:41:54.835Z",
+        "createdAt": "2026-05-10T17:41:54.835Z"
+      },
+      {
+        "id": 22,
+        "user": 6,
+        "title": "sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity",
+        "description": "",
+        "category": "risk_management",
+        "isActive": true,
+        "updatedAt": "2026-08-07T11:09:43.971Z",
+        "createdAt": "2026-08-07T11:09:43.971Z"
+      }
+    ],
+    "disciplineLogs": [
+      {
+        "id": 57,
+        "user": 6,
+        "date": "2026-11-02T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54910"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54911"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54912"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54913"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54914"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54915"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54916"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54917"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54918"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d54919"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d5491a"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6ae8feed31dc920041d5491b"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-02T21:21:49.196Z",
+        "createdAt": "2026-11-02T21:21:49.195Z"
+      },
+      {
+        "id": 58,
+        "user": 6,
+        "date": "2026-11-04T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54920"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54921"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54922"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54923"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54924"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54925"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54926"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54927"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54928"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d54929"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d5492a"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2631dc920041d5492b"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-04T14:16:07.005Z",
+        "createdAt": "2026-11-04T14:16:07.005Z"
+      },
+      {
+        "id": 59,
+        "user": 6,
+        "date": "2026-11-03T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d5492c"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d5492d"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d5492e"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d5492f"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54930"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54931"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54932"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54933"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54934"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54935"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54936"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aeb3e2c31dc920041d54937"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-04T14:16:12.489Z",
+        "createdAt": "2026-11-04T14:16:12.488Z"
+      },
+      {
+        "id": 60,
+        "user": 6,
+        "date": "2026-11-05T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d5493c"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d5493d"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d5493e"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d5493f"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54940"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54941"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54942"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54943"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54944"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54945"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54946"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6aecd7fc31dc920041d54947"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-05T19:24:44.415Z",
+        "createdAt": "2026-11-05T19:24:44.414Z"
+      },
+      {
+        "id": 61,
+        "user": 6,
+        "date": "2026-11-06T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54950"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54951"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54952"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54953"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54954"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54955"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54956"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54957"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54958"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d54959"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d5495a"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af1c39231dc920041d5495b"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-09T12:58:58.466Z",
+        "createdAt": "2026-11-09T12:58:58.465Z"
+      },
+      {
+        "id": 62,
+        "user": 6,
+        "date": "2026-11-09T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54968"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54969"
+          },
+          {
+            "rule": 17,
+            "status": "violated",
+            "notes": "I am not sure if I improve today anyhow. I was extremely tired - it shown on my irritation",
+            "mentalStateAtViolation": "tired",
+            "id": "6af2c01d31dc920041d5496a"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d5496b"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d5496c"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d5496d"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d5496e"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d5496f"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54970"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54971"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54972"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af2c01d31dc920041d54973"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 11,
+          "violated": 1,
+          "complianceRate": 92
+        },
+        "updatedAt": "2026-11-10T06:56:29.011Z",
+        "createdAt": "2026-11-10T06:55:36.997Z"
+      },
+      {
+        "id": 63,
+        "user": 6,
+        "date": "2026-11-10T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a547e"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a547f"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5480"
+          },
+          {
+            "rule": 16,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5481"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5482"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5483"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5484"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5485"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5486"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5487"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5488"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af3fbd119a0aa00457a5489"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 12,
+          "violated": 0,
+          "complianceRate": 100
+        },
+        "updatedAt": "2026-11-11T05:23:29.577Z",
+        "createdAt": "2026-11-11T05:23:29.577Z"
+      },
+      {
+        "id": 64,
+        "user": 6,
+        "date": "2026-11-11T00:00:00.000Z",
+        "entries": [
+          {
+            "rule": 22,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d2"
+          },
+          {
+            "rule": 18,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d3"
+          },
+          {
+            "rule": 17,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d4"
+          },
+          {
+            "rule": 16,
+            "status": "violated",
+            "notes": "Took 3 positions with a tiny risk; 1 extra than allowed - not a major violation though as risk was contained to 0.1% of the equity. ",
+            "mentalStateAtViolation": "impatient",
+            "id": "6af4dc0874ed670042ae41d5"
+          },
+          {
+            "rule": 14,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d6"
+          },
+          {
+            "rule": 13,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d7"
+          },
+          {
+            "rule": 12,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d8"
+          },
+          {
+            "rule": 11,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41d9"
+          },
+          {
+            "rule": 9,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41da"
+          },
+          {
+            "rule": 6,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41db"
+          },
+          {
+            "rule": 5,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41dc"
+          },
+          {
+            "rule": 4,
+            "status": "respected",
+            "notes": null,
+            "mentalStateAtViolation": null,
+            "id": "6af4dc0874ed670042ae41dd"
+          }
+        ],
+        "summary": {
+          "totalRules": 12,
+          "respected": 11,
+          "violated": 1,
+          "complianceRate": 92
+        },
+        "updatedAt": "2026-11-11T21:20:08.766Z",
+        "createdAt": "2026-11-11T21:20:08.766Z"
+      }
+    ],
+    "mindsetEvaluations": [
+      {
+        "id": 116,
+        "user": 6,
+        "date": "2026-11-02T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "156",
+          "disciplineLogId": "57",
+          "dataHash": "79ae9412a4360388"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Today was a clean, intentional reset day after a rough stretch, and it shows discipline maturity. You correctly identified that the environment (losing streak, volatile tape, account at a low) called for stepping away rather than forcing action, and you executed that plan with 100% intention adherence and zero rule violations. The decision to spend time with your daughter instead of staring at screens is exactly the kind of behavior that breaks a frustration spiral before it compounds - your own lesson learned note explicitly recognizes this, referencing how holding onto last week's trades would have led to a 'death spiral.' That's strong self-awareness carried over from the 10/31 weekly review where you admitted drifting from process into prediction and oversizing on conviction alone.\n\nThe one area to keep working on is the 'being present / peaceful mind' practice you mentioned - you're still working toward true calm rather than just mechanical restraint. That's fine; a 0% max-risk day with full compliance is a solid foundation. Just be mindful that this same discipline needs to hold once Thursday's follow-through window opens and you're tempted back into the tape - the real test isn't the no-trade day, it's the first trade back.",
+          "patternsIdentified": [
+            "Deliberate screen-detox to interrupt a losing streak",
+            "Explicit recognition of death-spiral risk from prior week's mismanaged positions",
+            "Still building present-moment calmness practice"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Set 0% max risk and stayed off screens during a losing streak at account low."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Chose family time over markets and explicitly reasoned through avoiding a death spiral."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal notes ongoing work on being present and references prior week's loss of 3 months' profits."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "100% intention adherence with stay_patient and stick_to_plan both honored."
+            }
+          ],
+          "actionableInsights": [
+            "Define concrete re-entry criteria now for Thursday's follow-through window so the first trade back isn't driven by pent-up urgency.",
+            "Continue the screen-limiting practice but pair it with a short written re-grounding ritual (e.g., 2-3 lines) before any market re-engagement.",
+            "Revisit the 10/31 review lessons on sizing discipline before resuming trading to ensure conviction doesn't override risk limits again."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "Zero rule violations and 100% plan adherence during a vulnerable period",
+            "Proactively reduced market exposure to protect emotional state",
+            "Clear-eyed recognition of how holding losers could have worsened drawdown"
+          ],
+          "focusForTomorrow": "Prepare specific, written re-entry rules for Thursday so patience doesn't flip into impulsive urgency when the follow-through window opens.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 4126,
+          "outputTokens": 977,
+          "estimatedCost": 0.027
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-02T21:24:46.908Z",
+        "createdAt": "2026-11-02T21:24:31.227Z"
+      },
+      {
+        "id": 117,
+        "user": 6,
+        "date": "2026-11-03T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "157",
+          "disciplineLogId": "59",
+          "dataHash": "d05e4826f58881c9"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Two days in a row of disciplined no-trade behavior during a difficult, drawdown-affected stretch. Your pre-market ratings show low urgency (1) and low FOMO (2), and that translated directly into 100% intention adherence and 100% rule compliance despite account being at a low and a losing streak flag active. This is exactly the reset you need after the weekly review incident where prediction replaced reaction and risk discipline broke down. The fact you're explicitly waiting for follow-through confirmation and holding 0% max risk shows you've internalized the lesson from 10/31, even with a tempting oversold tech bounce in front of you that you correctly identified as a FOMO trap and sat out.\n\nYour own 'what went poorly' note is the most valuable data point here: you recognize you need more in-session mindfulness check-ins ('I'm here, this is all I need') rather than just passively not trading. That's a mature, process-level refinement, not a surface-level complaint. Poor sleep is also present again - worth watching since fatigue can erode patience exactly when discipline is most tested, as it was leading into the 10/31 drawdown.\n\nKeep reinforcing this reset period. The risk now isn't impulsive action, it's drifting into complacency since 'doing nothing' has been easy with no real setups. When follow-through finally confirms on Friday, your first re-entry will be the real test of whether this discipline holds under live decision pressure, not just in sit-on-hands mode.",
+          "patternsIdentified": [],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sat out despite a tempting oversold tech bounce, waiting for follow-through confirmation."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Trader notes 'RESET was really needed and letting go is doing its work' after prior drawdown."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "100% intention adherence for second consecutive day with stated intentions to stay patient/calm."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Trader specifically identifies need for more in-session mindfulness check-ins as improvement area."
+            },
+            {
+              "code": "poor_sleep_impact",
+              "evidence": "Context flag slept_poorly and journal note 'tired, didn't sleep well' two days running."
+            }
+          ],
+          "actionableInsights": [
+            "Build a simple mid-session mindfulness trigger (e.g., hourly alarm) to practice the 'I'm here, this is all I need' check-in you identified as missing.",
+            "Prioritize sleep hygiene this week since poor sleep has appeared two days in a row and could undermine patience once follow-through confirms and you re-engage.",
+            "Before Friday's potential re-entry, write a pre-committed sizing plan now while calm, so the first live trade after this reset doesn't default back into oversized conviction-based risk."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "Zero FOMO reaction to a visible oversold bounce setup that invited impulsive entry.",
+            "100% rule compliance and plan adherence for two consecutive days during a stressful losing-streak period.",
+            "Clear self-awareness linking current calm behavior to a needed emotional reset from the prior drawdown."
+          ],
+          "focusForTomorrow": "Continue the follow-through wait with zero risk, while adding periodic in-session mindfulness check-ins to actively reinforce calm rather than just passively avoiding trades.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 4447,
+          "outputTokens": 1149,
+          "estimatedCost": 0.0306
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-04T14:18:41.220Z",
+        "createdAt": "2026-11-04T14:18:24.816Z"
+      },
+      {
+        "id": 118,
+        "user": 6,
+        "date": "2026-11-04T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "158",
+          "disciplineLogId": "58",
+          "dataHash": "a986f5728a07414b"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.67,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Three straight days of 100% intention adherence and 100% compliance during a losing streak with the account at a low point is exactly the kind of discipline that rebuilds accounts. Today was the real test — gap-up open across multiple sectors, your own FOMO level rated 4/5 pre-market, and you still sat on your hands. Your internal dialogue ('this is FOMO talking', 'let the market pull me in') shows you've built a real-time defense mechanism against your own impulses, and it worked under pressure, not just in calm conditions. Your reasoning for not trading (no setups matching your style, not a gap-chaser, not a value player) is sound process logic rather than fear-based avoidance — that distinction matters.\n\nThe context here is critical: this follows the 10/31 weekly review where you identified that prediction-based conviction trading (ignoring risk) caused a 3-month drawdown. You're now visibly applying that lesson — mechanical follow-through rules, 0% max risk days, and explicit no-trade enforcement. The drift score of 0.67 today is a bit elevated compared to 11/02's 0.17, worth watching since your ratings (5,5,4,5,1,4) show slightly more internal tension even though behavior stayed clean. That gap between felt urge and executed discipline is good news for willpower but something to monitor if it widens.\n\nKeep reinforcing this. The risk now isn't today's action, it's whether prolonged sitting-out breeds eventual impatience that breaks through on a day when a real setup does appear but gets rejected out of overcorrection, or conversely gets overtraded out of pent-up urge.",
+          "patternsIdentified": [
+            "Three consecutive 0%-risk disciplined no-trade days during a losing streak",
+            "Active real-time self-talk countering FOMO impulses",
+            "Elevated FOMO rating (4/5) despite perfect behavioral adherence",
+            "Clear post-drawdown correction from prediction-based to rule-based trading"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sat out despite multi-sector gap-up open, citing no valid setups and style fit."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence logged at 100% with avoid_fomo, stay_calm, stick_to_plan all honored."
+            },
+            {
+              "code": "fear_hesitation",
+              "evidence": "FOMO level rated 4/5 pre-market yet no entries taken, showing tension between urge and action."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal explicitly interrogates own motives and distinguishes rule-based sitting out from fear."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Maximum risk set to 0% for three straight sessions during account-at-low period."
+            }
+          ],
+          "actionableInsights": [
+            "Continue logging the specific self-talk phrases that work ('this is FOMO talking') as a reusable toolkit for future high-pressure opens.",
+            "Pre-define exactly what a valid swing/momentum setup looks like so the 'no clear setups' judgment stays objective, not just a feeling.",
+            "Since drift ticked up to 0.67, add a quick midday check-in on days with FOMO >=4 to catch any erosion before it becomes action."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "100% plan adherence and 100% discipline compliance for three consecutive days amid a losing streak",
+            "Resisted a strong multi-sector gap-up by sticking to stated trading style (swing/momentum, not gap-chasing)",
+            "Applied lessons from the 10/31 drawdown review by enforcing a strict 0% risk, mechanical follow-through rule"
+          ],
+          "focusForTomorrow": "Maintain the 0%-risk discipline until a true follow-through day confirms, while staying alert that rising FOMO ratings don't quietly erode your threshold for what counts as a valid setup.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 5118,
+          "outputTokens": 1305,
+          "estimatedCost": 0.0349
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-04T21:17:44.109Z",
+        "createdAt": "2026-11-04T21:17:27.236Z"
+      },
+      {
+        "id": 119,
+        "user": 6,
+        "date": "2026-11-05T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "159",
+          "disciplineLogId": "60",
+          "dataHash": "1df390cfbdaf746c"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.17,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "emotionally_set",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Four straight days of 100% plan adherence during one of the toughest stretches in two years is a genuinely strong display of discipline, especially given the context flags: recent loss, account at a low, volatile market. Your pre-market note on 11/4 calling out the exact FOMO trap ('futures bouncing hard into the open') before it happened, and then actually avoiding it today, shows you're closing the gap between knowing your rules and living them. This is a real recovery pattern after the 10/31 weekly review where you admitted getting heavy on conviction without respecting risk — you've clearly internalized that lesson and are now reacting instead of predicting.\n\nThe standout moment today was resisting the 'what if it's a bottom' narrative when your follow-through rule hadn't triggered. That's the exact mental trap that wrecked you in late October, and this time you caught it in real time and sat on your hands anyway. Your reflection that 'process always wins' isn't just a nice sentiment — you have the receipts from 10/31 showing what happens when you deviate.\n\nOne small flag: you noted watching the market closely despite knowing you'd do nothing, which still exposes you to the FOMO pull unnecessarily. Given you're actively fighting FOMO urges, removing the visual trigger (closing the screen, as you literally wrote in your 11/4 plan) would reduce the cognitive load of resisting temptation. Keep building this streak — the real test will be the first green/high-conviction day after the follow-through rule triggers, where overconfidence from this discipline could tempt you to oversize to 'make it back.'",
+          "patternsIdentified": [
+            "Four-day streak of 100% intention adherence during account drawdown",
+            "Proactively identified own FOMO blind spot in pre-market notes before it occurred",
+            "Continued watching screens despite no intention to trade, adding unnecessary temptation exposure",
+            "Clear behavioral contrast and self-awareness versus the 10/31 overtrading/moving_stops blowup"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sat on hands with 0% risk and 100% adherence despite strong FOMO pull on a volatile bounce day."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence logged at 100% with intentions avoid_fomo/stay_calm/stay_patient fully honored."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal explicitly walks through the internal FOMO dialogue and why the trade was avoided."
+            },
+            {
+              "code": "fomo_entries",
+              "evidence": "Pre-market FOMO level of 2 and journal admits seriously considering an episodic pivot trade against the rule."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "Despite recent_loss and account_at_low flags, ratings stayed steady at 5s with no spiral noted."
+            }
+          ],
+          "actionableInsights": [
+            "Close the trading screens entirely during no-trade days instead of passively watching, per your own 11/4 plan.",
+            "Pre-commit a specific risk cap and size reduction for the first trade after the follow-through rule finally triggers, to guard against overconfidence after this disciplined streak.",
+            "Use idle market-watching time for the reading you mentioned instead, to reduce temptation exposure."
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "100% discipline compliance and plan adherence across 4 consecutive high-stress days",
+            "Accurately predicted and then avoided the exact FOMO trap identified in pre-market notes",
+            "Strong contrast/learning shown from the 10/31 drawdown event"
+          ],
+          "focusForTomorrow": "When the follow-through rule finally triggers, re-enter with reduced size on the first trade to avoid overcorrecting after this disciplined no-trade streak.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 5289,
+          "outputTokens": 1267,
+          "estimatedCost": 0.0349
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-06T11:45:38.787Z",
+        "createdAt": "2026-11-06T11:45:21.295Z"
+      },
+      {
+        "id": 120,
+        "user": 6,
+        "date": "2026-11-02T00:00:00.000Z",
+        "evaluationType": "weekly_summary",
+        "inputSnapshot": {
+          "checkInId": null,
+          "disciplineLogId": "61",
+          "dataHash": "81083b9c9195c631"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": null,
+          "intentionAdherence": null,
+          "riskPredictionAccuracy": null,
+          "emotionalDrift": null
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "This is an exceptional week of discipline under genuinely difficult conditions. You were trading (or rather, not trading) through a losing streak, account at a low, poor sleep, and a volatile, gap-heavy tape — and across all five days you maintained 100% plan adherence, 100% intention follow-through, and zero rule violations. That's not luck, that's a process working exactly as designed. The follow-through count rule gave you an objective mechanical anchor, and you used it correctly even when futures were bouncing hard into the open on 11/04 — recognizing that pull as FOMO rather than opportunity is a high-level skill most traders never develop. Your internal dialogue ('I'm here', 'let the market pull me in, not me forcing it', 'no style drift allowed') shows you've built real self-awareness tools and are using them in real time, not just journaling about them after the fact.\n\nThe pattern worth watching isn't a behavioral slip — it's that FOMO intensity actually crept up mid-week (fomoLevel 4 on 11/04) even as your calmness/confidence ratings stayed artificially flat around 5. State drift of 0.67 on 11/04 and 0.5 on 11/03 suggests more internal friction than your numeric self-ratings captured, which you then had to fight with explicit mantras. The good news: you won that fight every time. Going forward, the risk isn't this week — it's the day the follow-through signal finally triggers after this much pent-up stillness. You'll need to make sure the itch to finally 'do something' doesn't translate into oversized or rushed first entries.",
+          "patternsIdentified": [
+            "Consistent use of follow-through-day rule as an objective no-trade trigger",
+            "Rising FOMO intensity mid-week despite flat self-ratings, indicating some rating ceiling effect",
+            "Strong verbal/mantra-based emotional regulation technique used in real time",
+            "Account-at-low and losing-streak context handled without any compensatory urgency"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "Sat on hands all 5 days with 100% plan adherence despite volatile, gapping market conditions."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Max risk stated as 0% every day and followed through with zero rule violations."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "Intention adherence logged at 100% across all five days."
+            },
+            {
+              "code": "fast_emotional_reset",
+              "evidence": "11/02 entry notes reset was needed and 'letting go is doing its work' after prior losses."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal entries candidly describe FOMO urges and the internal fight against them rather than hiding them."
+            }
+          ],
+          "actionableInsights": [
+            "When the follow-through signal finally confirms, pre-commit to a smaller-than-usual starting size for the first 1-2 trades to counteract pent-up urgency.",
+            "Add a mid-day check-in rating (not just pre/post) on days with high state drift like 11/04 to catch internal friction your flat pre-market numbers may be masking.",
+            "Keep using the specific mantras that worked this week ('let the market pull me in') as a written pre-market checklist item, not just an in-the-moment reaction.",
+            "Consider logging FOMO level changes intraday, since it jumped from 1-2 to 4 within a day and your rating only captured the morning snapshot."
+          ],
+          "riskAlerts": [
+            "Extended no-trade streak combined with account-at-low context creates pressure that could surface as oversizing or urgency once the follow-through signal finally confirms — watch the first re-entry trade closely."
+          ],
+          "strengthsHighlighted": [
+            "Zero discipline violations across 5 difficult days",
+            "Objective mechanical rule (follow-through count) used correctly to override emotional urges",
+            "Transparent, specific journaling that names FOMO and ego patterns in real time",
+            "Protected personal time (e.g., time with daughter) as part of emotional reset strategy"
+          ],
+          "focusForTomorrow": "Prepare a specific, pre-committed sizing and entry plan for the first trade once the follow-through signal confirms, so discipline carries through the transition from sitting out to re-engaging.",
+          "overallScore": 9
+        },
+        "tokenUsage": {
+          "inputTokens": 6804,
+          "outputTokens": 1389,
+          "estimatedCost": 0.0412
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-09T13:00:16.665Z",
+        "createdAt": "2026-11-09T12:59:58.089Z"
+      },
+      {
+        "id": 121,
+        "user": 6,
+        "date": "2026-11-09T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "162",
+          "disciplineLogId": "62",
+          "dataHash": "11382b3259967b6e"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": -0.33,
+          "intentionAdherence": 50,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "You held the line on the hard rule again today - no trade despite the market rallying into a second follow-through day - and that's the fourth or fifth consecutive day you've done this under real pressure. That's genuinely strong behavioral discipline. But the internal cost is rising: emotional stability dropped to 2/5, drift hit -0.33 (your worst in this stretch outside 11/04), and intention adherence fell to just 50% against your stated goals of staying patient and calm. You correctly predicted impatience as your risk, but the real story today was FOMO and self-doubt about the process itself - a classic blind spot since you named the wrong threat. The combination of poor sleep, recent losses, account at a low, and volatile markets is clearly compounding your emotional load even while your hands stay still. Mechanically you're doing everything right; internally you're burning more fuel than the price action demands.",
+          "patternsIdentified": [
+            "Behavioral discipline (no trade) holding while emotional state deteriorates underneath it",
+            "Predicted risk (impatience) didn't match actual risk (FOMO/process-doubt)",
+            "Rising emotional cost of sitting out despite correct process"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "No trade taken despite a rallying market and a clear FOMO pull."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Predicted risk was impatience but the actual struggle was FOMO and doubting the process."
+            },
+            {
+              "code": "fear_hesitation",
+              "evidence": "Unnecessary doubting of the process on a self-identified 'nothing to do day'."
+            },
+            {
+              "code": "poor_sleep_impact",
+              "evidence": "Context flags show slept_poorly alongside a discipline violation tied to tiredness."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Journal explicitly names FOMO kicking in and doubts despite knowing the countertrend-rally risk."
+            }
+          ],
+          "actionableInsights": [
+            "Before market open, write down your actual predicted risk AND a backup risk (today impatience was named but FOMO/doubt was the real one) to widen your radar.",
+            "Given slept_poorly + recent_loss + account_at_low context flags stacking, schedule a lighter pre-market routine (shorter screen time) rather than full prep to protect emotional bandwidth.",
+            "Log a quick 1-line midday emotional check during volatile 'nothing to do' days so drift is caught before it compounds into next-day carryover."
+          ],
+          "riskAlerts": [
+            "Emotional stability (2/5) is trending well below plan adherence (5/5) - the behavioral win is masking internal fatigue that could crack on a less clear-cut setup day.",
+            "Stacked context flags (recent_loss, slept_poorly, account_at_low, market_volatile) create a higher-risk psychological environment than usual; watch for a delayed FOMO trade on the actual follow-through day (Wednesday)."
+          ],
+          "strengthsHighlighted": [
+            "Held the hard follow-through-day rule for a 5th straight session despite a rallying market.",
+            "Self-aware recognition in real time that 'wild emotions are FOMO kicking in' rather than acting on it.",
+            "Avoided excessive chart-watching despite high stress."
+          ],
+          "focusForTomorrow": "Separate the behavioral win (no trade) from the emotional read - name the real risk (FOMO/process-doubt, not just impatience) each morning and build in a recovery routine for the poor sleep/stress stack before Wednesday's potential entry.",
+          "overallScore": 6
+        },
+        "tokenUsage": {
+          "inputTokens": 5428,
+          "outputTokens": 1161,
+          "estimatedCost": 0.0337
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-10T06:59:11.348Z",
+        "createdAt": "2026-11-10T06:58:55.623Z"
+      },
+      {
+        "id": 122,
+        "user": 6,
+        "date": "2026-11-10T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "161",
+          "disciplineLogId": "63",
+          "dataHash": "5213cf61c0e28cf4"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Your last action step was to observe without FOMO, stay mechanical, and rest — you held the discipline side well with 100% intention adherence and no trades taken while waiting for a follow-through day, but rest did not happen and it's showing up in subtle ways (EOD narrative-building about 'these leaders must work,' irritability with family). The process itself is rock solid; the leak is in how fatigue is quietly pre-loading tomorrow's bias before any trigger exists.\n\nBring to your next coaching session: how sleep deprivation is bleeding into pre-engagement with trade ideas before confirmation, and how to convert 'good mood from no-FOMO days' into actual rest/recovery behavior rather than more screen-watching.",
+          "patternsIdentified": [
+            "Consistent high discipline (0% risk, no premature trades) across a multi-day follow-through wait",
+            "Recurring poor sleep mentioned repeatedly (11/10, 11/03) without a stated recovery fix",
+            "Tendency to pre-plan trades mentally before setups confirm, even on disciplined no-trade days"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "No trades taken, still waiting for follow-through day, 0% max risk."
+            },
+            {
+              "code": "poor_sleep_impact",
+              "evidence": "Didn't sleep well and didn't get enough rest through the day."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Predicted risk was impatience but actual risk was EOD pre-engagement/planning bias."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "100% intention adherence with stay_calm, stick_to_plan, stay_patient all honored."
+            },
+            {
+              "code": "external_stress",
+              "evidence": "Irritation with family despite wanting to be more grateful/engaging."
+            }
+          ],
+          "actionableInsights": [
+            "[Self-State] Treat sleep as a non-negotiable risk input — set a hard wind-down time tonight regardless of market excitement.",
+            "[Self-State] Catch the 'these leaders must work' narrative in real time and label it as pre-engagement, not analysis.",
+            "[Self-State] Redirect irritability at home by closing the market screen earlier instead of watching with no intention to act."
+          ],
+          "riskAlerts": [
+            "Mental pre-commitment to buying specific leaders tomorrow before any actual trigger — watch for confirmation bias hijacking the follow-through rule."
+          ],
+          "strengthsHighlighted": [
+            "[Self-State] Entered the day FOMO-free with an objective, single-setup mindset.",
+            "[Process Adherence] Sat on hands with 0% risk while still correctly scanning for potential new leaders.",
+            "[Process Adherence] 100% plan adherence and intention adherence despite volatile, loss-streak market conditions."
+          ],
+          "focusForTomorrow": "On open, stay strictly in 'Being' mode — no buying decisions until an actual trigger prints; if the pre-planned leaders set up, size and manage risk mechanically without attaching to the outcome.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 6544,
+          "outputTokens": 1002,
+          "estimatedCost": 0.0347
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-11T05:31:59.443Z",
+        "createdAt": "2026-11-11T05:31:46.806Z"
+      },
+      {
+        "id": 123,
+        "user": 6,
+        "date": "2026-11-10T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "161",
+          "disciplineLogId": "63",
+          "dataHash": "5213cf61c0e28cf4"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Your last action step was to observe without FOMO, stay mechanical, and rest — and on the discipline/no-trade side you nailed it again today (100% compliance, no trades, waiting for a confirmed follow-through day). The rest part clearly didn't happen though, and that fatigue is starting to leak into both your mindset and your home life.\n\nThe bigger flag today isn't FOMO in the classic sense — it's a subtler version: mentally pre-committing to tomorrow's trades based on names 'holding up' into EOD. You caught it yourself, which is good self-awareness, but this is exactly the blind spot that can erode an otherwise flawless process streak. Treat today as closed, fully closed, and let tomorrow's triggers decide tomorrow's action — not tonight's narrative.",
+          "patternsIdentified": [
+            "Strong recurring discipline on no-trade days despite market volatility and FOMO temptation",
+            "Repeated pre-market acknowledgment of FOMO risk followed by successful avoidance, but poor sleep is a consistent undercurrent",
+            "Tendency to start building a thesis/narrative before confirmation triggers appear"
+          ],
+          "patternTags": [
+            {
+              "code": "disciplined_no_trade",
+              "evidence": "No trades taken, still waiting for a confirmed follow-through day."
+            },
+            {
+              "code": "poor_sleep_impact",
+              "evidence": "Slept poorly and felt tired through the day, affecting mood with family."
+            },
+            {
+              "code": "blind_spot_risk",
+              "evidence": "Predicted risk was impatience, but actual risk was pre-planning tomorrow's trades based on EOD strength."
+            },
+            {
+              "code": "honest_self_reflection",
+              "evidence": "Explicitly flagged the 'these leaders must work' slippery slope as it was happening."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Max risk set at 0% and fully respected with zero trades and 100% compliance."
+            }
+          ],
+          "actionableInsights": [
+            "[Self-State] Prioritize sleep hygiene tonight — fatigue is now showing up in family interactions, not just trading.",
+            "[Self-State] Catch the 'these leaders must work' narrative-building before it hardens into a tomorrow-morning bias.",
+            "[Self-State] Build in a small gratitude/reset practice at EOD to separate trading fatigue from family time."
+          ],
+          "riskAlerts": [
+            "Pre-committing to tomorrow's buys based on today's late strength could override mechanical trigger-based entries if not checked at the open."
+          ],
+          "strengthsHighlighted": [
+            "[Self-State] Operated with a clear, FOMO-free mindset and defaulted to objective observation.",
+            "[Process Adherence] Held the no-trade discipline, still awaiting a confirmed follow-through day.",
+            "[Self-State] Proactively scanned for potential new leaders without jumping the gun on entries."
+          ],
+          "focusForTomorrow": "At the open, fully close yesterday's cycle: enter in 'Being' mode with no pre-set bias, wait for an actual trigger before shifting to 'Performance' and risk management.",
+          "overallScore": 7
+        },
+        "tokenUsage": {
+          "inputTokens": 6528,
+          "outputTokens": 1016,
+          "estimatedCost": 0.0348
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-11T09:09:49.057Z",
+        "createdAt": "2026-11-11T09:09:36.346Z"
+      },
+      {
+        "id": 124,
+        "user": 6,
+        "date": "2026-11-11T00:00:00.000Z",
+        "evaluationType": "daily_post_market",
+        "inputSnapshot": {
+          "checkInId": "163",
+          "disciplineLogId": "64",
+          "dataHash": "a07c5bab738380c6"
+        },
+        "deterministicAnalysis": {
+          "stateConsistency": 0.5,
+          "intentionAdherence": 100,
+          "riskPredictionAccuracy": "worry_not_fulfilled",
+          "emotionalDrift": []
+        },
+        "aiAnalysis": {
+          "coachingFeedback": "Your last action step was to avoid 'pre-engaging' and only move from Being to Performance once an actual trigger appeared — today's data shows strong follow-through: 100% intention adherence, no FOMO shotgun entries despite a gap-up open, and disciplined cutting of a non-working position at 0.5R. The follow-through day trigger fired and you engaged selectively rather than emotionally, which is exactly the Production→Performance sequencing you set out to practice.\n\nWhere the gap shows up is subtler: you held the right process but your Self-State still got hijacked twice — once into a slightly early profit-take on a winner, and once with an intrusive 'I may have to chase this' thought on a rallying name outside your plan. Both are small, but they're the same root pattern (fear of missing/losing the move) wearing a different mask than yesterday's FOMO. The discipline log also flags a 'No Shotgun Approach' violation tied to impatience, worth reconciling against your otherwise clean selectivity rating.",
+          "patternsIdentified": [
+            "Self-State remains the recurring weak pillar across the last several entries (did well x2 vs for improvement x4), even as Process Adherence stays consistently strong (3-0)",
+            "Fear-driven reactivity is shifting shape: pre-market FOMO on bounce days, now mid-day urge-to-chase and early profit-taking on winners",
+            "Pattern of excellent planning/preparation consistently outpacing in-the-moment emotional control once trades are live"
+          ],
+          "patternTags": [
+            {
+              "code": "cutting_winners_early",
+              "evidence": "Took profits early on a breakout due to fear the strong market would reverse."
+            },
+            {
+              "code": "fear_hesitation",
+              "evidence": "Intrusive thought about having to chase a rallying name at a sub-optimal entry."
+            },
+            {
+              "code": "strong_risk_management",
+              "evidence": "Scaled out of a non-working position keeping loss under 0.5R."
+            },
+            {
+              "code": "high_intention_adherence",
+              "evidence": "100% intention adherence with stated intentions of selectivity and avoiding FOMO both honored."
+            },
+            {
+              "code": "impatience",
+              "evidence": "Discipline log shows a 'No Shotgun Approach' violation tied to an impatient mental state."
+            }
+          ],
+          "actionableInsights": [
+            "[Self-State] Build a 10-second pause rule before trimming a winner early — ask 'is this invalidation or just discomfort?'",
+            "[Market Engagement] When an outside-plan name rallies, write down the thought and the price level you'd actually buy at, then close the loop instead of carrying it mentally",
+            "[Process Adherence] Reconcile the 'No Shotgun Approach' violation with today's otherwise clean selectivity rating to find the exact moment it slipped"
+          ],
+          "riskAlerts": [],
+          "strengthsHighlighted": [
+            "[Self-State] Held firm against FOMO on a hard gap-up open driven by oversold bounce conditions",
+            "[Process Adherence] Stuck to single-name selectivity with no freestyling across the session",
+            "[Process Adherence] Cut a non-working position quickly, capping loss under 0.5R with no hesitation"
+          ],
+          "focusForTomorrow": "Before trimming any winner or reacting to an outside-plan mover, name the specific invalidation level out loud — if price hasn't hit it, hold and let the plan play out.",
+          "overallScore": 8
+        },
+        "tokenUsage": {
+          "inputTokens": 7220,
+          "outputTokens": 1109,
+          "estimatedCost": 0.0383
+        },
+        "status": "completed",
+        "errorMessage": null,
+        "updatedAt": "2026-11-11T21:29:39.412Z",
+        "createdAt": "2026-11-11T21:29:25.380Z"
+      }
+    ],
+    "mindsetJournal": [
+      {
+        "id": 61,
+        "user": 6,
+        "date": "2026-11-02T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Bad market, account at low, need to mentally reset",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Ready in the way that I have to step back, calm down, don't watch markets too much - there is nothing to do.",
+            "id": "6ae879b531dc920041d5490c"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Tech very volatile, value leading; but we may be close to upcycle",
+            "id": "6ae879b531dc920041d5490d"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Nothing - Follow-through wait is on: meaning earliest I can get involved is Thursday",
+            "id": "6ae879b531dc920041d5490e"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0%",
+            "id": "6ae879b531dc920041d5490f"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-02T11:53:25.592Z",
+        "createdAt": "2026-11-02T11:53:25.592Z"
+      },
+      {
+        "id": 62,
+        "user": 6,
+        "date": "2026-11-03T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Follow-through not even day #1 yet",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Fully ready, just tired, didn't sleep well",
+            "id": "6ae9da5f31dc920041d5491c"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Nothing - Follow-through wait is on - further decline yesterday - meaning earliest I can get involved is Friday.\nPremarket it looks like there might be a strong bounce in oversold tech == FOMO can be kicking in. But a follow-through rule is a rule and I have to wait.",
+            "id": "6ae9da5f31dc920041d5491d"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Sit, wait & observe. If FOMO is strong, close the screen completely. Enjoy the time off",
+            "id": "6ae9da5f31dc920041d5491e"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0%",
+            "id": "6ae9da5f31dc920041d5491f"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-03T12:58:07.945Z",
+        "createdAt": "2026-11-03T12:58:07.945Z"
+      },
+      {
+        "id": 63,
+        "user": 6,
+        "date": "2026-11-04T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "IMPORTANT: Real FOMO test under not-confirmed follow-through day",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Fully ready - must sit on my hands no matter what. \nI fully understand I cannot get influenced by all these talk by \"the best minds in business\" with predictions (like we are now in seasonally extremely strong market, etc) - I have my rules - I have my style --> no style drift allowed! ",
+            "id": "6aeb40af31dc920041d54938"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Today is the real FOMO test as futures are bouncing hard into the open -> this feeling is exactly what FOMO is - urge not during regular hours, but the blind spot could be planning too many entries despite the strict mechanical rule that I cannot trade until at least Friday. Yesterday was only a follow-through rally #1, earliest is day #4. Until then still only a rally inside of a correction. ",
+            "id": "6aeb40af31dc920041d54939"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "No trading allowed - if FOMO is extreme, check back on the ego with \"I'm here\", \"No need to press\", \"time will come when it's right\" and most importantly \"let the market pull me in...no me forcing my way into the market\"",
+            "id": "6aeb40af31dc920041d5493a"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0%",
+            "id": "6aeb40af31dc920041d5493b"
+          }
+        ],
+        "freeContent": "All those process cycles, fundamentals, views, predictions are an external noise. \nWhat is real is ONE AND ONLY NOW! ",
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-04T14:27:19.573Z",
+        "createdAt": "2026-11-04T14:26:55.472Z"
+      },
+      {
+        "id": 64,
+        "user": 6,
+        "date": "2026-11-05T00:00:00.000Z",
+        "entryType": "post_market_reflection",
+        "title": "Clear proof that Process eventually always wins",
+        "guidedPrompts": [
+          {
+            "prompt": "What trades did I take and why?",
+            "response": "Nothing - I managed to sit on my hands",
+            "id": "6aedbd7831dc920041d54948"
+          },
+          {
+            "prompt": "What decision was I most proud of? What are 1-3 things I did well today?",
+            "response": "Despite FOMO kicking in pre-market and thinking \"I know it is bad market + my follow-through rule has not been triggered, but what if it is a bottom\" & really thinking about trying to trade at least one episodic pivot, I managed to avoid that trade and sat on my hands --> this would hurt me as it showed me that the process always wins. \nManaged to take my mind out of the screen or any compulsive thinking. \nStarting to see things a bit more objectively after some time - taking few days off and in full cash works well. ",
+            "id": "6aedbd7831dc920041d54949"
+          },
+          {
+            "prompt": "What would I do differently if I could replay today? What are 1-3 things I didn't do well?",
+            "response": "Not much to be honest. Maybe I could have read more instead of doing other stuff close to markets (like watching it despite knowing I will absolutely do nothing)",
+            "id": "6aedbd7831dc920041d5494a"
+          },
+          {
+            "prompt": "What is the one thing I need to improve most?",
+            "response": "",
+            "id": "6aedbd7831dc920041d5494b"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-06T11:43:52.005Z",
+        "createdAt": "2026-11-06T11:43:52.004Z"
+      },
+      {
+        "id": 65,
+        "user": 6,
+        "date": "2026-11-06T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "Back to follow-through count OFF",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Even more ready than before",
+            "id": "6aedbf6d31dc920041d5494c"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Market may bounce but all short term trends turned down, some intermediate and long-term as well. \nWe are back at the follow-through day count 0 (earliest then in 4 days to do anything), until then just watch ",
+            "id": "6aedbf6d31dc920041d5494d"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Just watch",
+            "id": "6aedbf6d31dc920041d5494e"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0%",
+            "id": "6aedbf6d31dc920041d5494f"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-06T11:52:13.636Z",
+        "createdAt": "2026-11-06T11:52:13.635Z"
+      },
+      {
+        "id": 66,
+        "user": 6,
+        "date": "2026-11-10T00:00:00.000Z",
+        "entryType": "pre_market_note",
+        "title": "DIdn't give space to FOMO yesterday, now-refocus avoid FOMO all together",
+        "guidedPrompts": [
+          {
+            "prompt": "How ready am I today? Is my mind set right?",
+            "response": "Super ready - clearing up the full mind - stick to process, no space to FOMO, just be simply objective.",
+            "id": "6af3087519a0aa00457a547a"
+          },
+          {
+            "prompt": "What is my sense of the market environment? What am I watching?",
+            "response": "Strong bounce in weak market. \nSome names slowly setting up but nothing too ready. ",
+            "id": "6af3087519a0aa00457a547b"
+          },
+          {
+            "prompt": "What is my game plan if the market does the opposite of what I expect?",
+            "response": "Relax relax relax - do not give in to any abrupt unplanned actions - clarify of the mind is key.",
+            "id": "6af3087519a0aa00457a547c"
+          },
+          {
+            "prompt": "What is my maximum risk for today?",
+            "response": "0% for now - max 0.150% of equity if I take a new trade",
+            "id": "6af3087519a0aa00457a547d"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-10T12:05:09.520Z",
+        "createdAt": "2026-11-10T12:05:09.518Z"
+      },
+      {
+        "id": 67,
+        "user": 6,
+        "date": "2026-11-12T00:00:00.000Z",
+        "entryType": "gratitude",
+        "title": "Gratitude #1",
+        "guidedPrompts": [
+          {
+            "prompt": "3 things I am grateful for today (be specific, not general)",
+            "response": "- Amy: My wife that is patient, respectful, does not cause a havoc even if I'm not 100%, and is there for me \n- Amaya: Everything I ever wished for; having healthy laughing baby, and I can't be more grateful the God has brought it to her and keeps us healthy\n- eMan/former eMan colleagues: that they keep inviting me into events, trying to stay in touch; they're there - they keep out of my solo bubble",
+            "id": "6af565bd74ed670042ae41de"
+          },
+          {
+            "prompt": "A person I am grateful for: what did they do, and what difference did it make?",
+            "response": "Amy\nFlipped my life upside-down - remember 2020? I thought this will never happen and all the good & bad things that come with relationship will never come to fruition.\nShe keeps my head up, she keeps her head up, we're in this world together. She is the blooming flower of my life. ",
+            "id": "6af565bd74ed670042ae41df"
+          },
+          {
+            "prompt": "3 good things that happened, and why did each one happen? What was my part in it?",
+            "response": "- at home we managed to settle / calm down our down mood / uncomfortable argument of last 2 days - I got over my ego and changed my tone and energy field a bit\n- Amy is having now extra lessons (extra income with a vision of potentially more) - I had to push her a little bit to start having lessons with Nina\n- managed to protect financial & some of the mental capital in the latest market mess - if I didn't have the guts to fully pull out, it could have easily been blow up off both my funds & Elliot -> latest setback just delayed it but the long term vision is still there! Pushed me to grow!",
+            "id": "6af565bd74ed670042ae41e0"
+          },
+          {
+            "prompt": "A setback, loss or mistake I can be grateful for: what is it teaching me?",
+            "response": "That latest argument with Amy -> I simply must be more emphatic - remember coach Taylor: \"if you don't have the mood, FAKE it! \" - it helps both you and the person that needs it the most",
+            "id": "6af565bd74ed670042ae41e1"
+          },
+          {
+            "prompt": "Something I usually take for granted: what would my life or trading look like without it?",
+            "response": "Stable healthy family - it is sometimes even rarity than something granted; deep know this is what I'm most grateful for - to have the family, be healthy, be together, be there for each otehr",
+            "id": "6af565bd74ed670042ae41e2"
+          }
+        ],
+        "freeContent": null,
+        "linkedTraps": [],
+        "linkedDate": null,
+        "updatedAt": "2026-11-12T07:07:41.544Z",
+        "createdAt": "2026-11-12T07:07:41.544Z"
+      }
+    ]
+  },
+  "clientDerivedData": {
+    "whatYouMightNotKnowAboutYourself": {
+      "storedInDatabase": false,
+      "computedBy": "koblich-chronicles-fe/src/lib/mental-edge/pattern-insights.ts",
+      "sectionTitle": "What you might not know about yourself",
+      "minimumEvaluatedDays": 6,
+      "evaluatedDays": [
+        {
+          "date": "2026-11-11",
+          "codes": [
+            "cutting_winners_early",
+            "fear_hesitation",
+            "strong_risk_management",
+            "high_intention_adherence",
+            "impatience"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-10",
+          "codes": [
+            "disciplined_no_trade",
+            "poor_sleep_impact",
+            "blind_spot_risk",
+            "honest_self_reflection",
+            "strong_risk_management"
+          ],
+          "score": 7,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-09",
+          "codes": [
+            "disciplined_no_trade",
+            "blind_spot_risk",
+            "fear_hesitation",
+            "poor_sleep_impact",
+            "honest_self_reflection"
+          ],
+          "score": 6,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-05",
+          "codes": [
+            "disciplined_no_trade",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "fomo_entries",
+            "fast_emotional_reset"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-04",
+          "codes": [
+            "disciplined_no_trade",
+            "high_intention_adherence",
+            "fear_hesitation",
+            "honest_self_reflection",
+            "strong_risk_management"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-03",
+          "codes": [
+            "disciplined_no_trade",
+            "fast_emotional_reset",
+            "high_intention_adherence",
+            "honest_self_reflection",
+            "poor_sleep_impact"
+          ],
+          "score": 8,
+          "selfReported": [],
+          "hasCheckIn": true
+        },
+        {
+          "date": "2026-11-02",
+          "codes": [
+            "disciplined_no_trade",
+            "strong_risk_management",
+            "high_intention_adherence",
+            "fast_emotional_reset",
+            "honest_self_reflection"
+          ],
+          "score": 9,
+          "selfReported": [],
+          "hasCheckIn": true
+        }
+      ],
+      "patternFrequency": [
+        {
+          "code": "disciplined_no_trade",
+          "label": "Disciplined no-trade day",
+          "category": "strength",
+          "days": 6,
+          "evidence": [
+            {
+              "date": "2026-11-10",
+              "text": "No trades taken, still waiting for a confirmed follow-through day."
+            },
+            {
+              "date": "2026-11-09",
+              "text": "No trade taken despite a rallying market and a clear FOMO pull."
+            },
+            {
+              "date": "2026-11-05",
+              "text": "Sat on hands with 0% risk and 100% adherence despite strong FOMO pull on a volatile bounce day."
+            },
+            {
+              "date": "2026-11-04",
+              "text": "Sat out despite multi-sector gap-up open, citing no valid setups and style fit."
+            },
+            {
+              "date": "2026-11-03",
+              "text": "Sat out despite a tempting oversold tech bounce, waiting for follow-through confirmation."
+            },
+            {
+              "date": "2026-11-02",
+              "text": "Sat on hands all 5 days with 100% plan adherence despite volatile, gapping market conditions."
+            }
+          ]
+        },
+        {
+          "code": "honest_self_reflection",
+          "label": "Honest self-reflection",
+          "category": "strength",
+          "days": 6,
+          "evidence": [
+            {
+              "date": "2026-11-10",
+              "text": "Explicitly flagged the 'these leaders must work' slippery slope as it was happening."
+            },
+            {
+              "date": "2026-11-09",
+              "text": "Journal explicitly names FOMO kicking in and doubts despite knowing the countertrend-rally risk."
+            },
+            {
+              "date": "2026-11-05",
+              "text": "Journal explicitly walks through the internal FOMO dialogue and why the trade was avoided."
+            },
+            {
+              "date": "2026-11-04",
+              "text": "Journal explicitly interrogates own motives and distinguishes rule-based sitting out from fear."
+            },
+            {
+              "date": "2026-11-03",
+              "text": "Trader specifically identifies need for more in-session mindfulness check-ins as improvement area."
+            },
+            {
+              "date": "2026-11-02",
+              "text": "Journal entries candidly describe FOMO urges and the internal fight against them rather than hiding them."
+            }
+          ]
+        },
+        {
+          "code": "high_intention_adherence",
+          "label": "Stuck to stated intentions",
+          "category": "strength",
+          "days": 5,
+          "evidence": [
+            {
+              "date": "2026-11-11",
+              "text": "100% intention adherence with stated intentions of selectivity and avoiding FOMO both honored."
+            },
+            {
+              "date": "2026-11-05",
+              "text": "Intention adherence logged at 100% with intentions avoid_fomo/stay_calm/stay_patient fully honored."
+            },
+            {
+              "date": "2026-11-04",
+              "text": "Intention adherence logged at 100% with avoid_fomo, stay_calm, stick_to_plan all honored."
+            },
+            {
+              "date": "2026-11-03",
+              "text": "100% intention adherence for second consecutive day with stated intentions to stay patient/calm."
+            },
+            {
+              "date": "2026-11-02",
+              "text": "Intention adherence logged at 100% across all five days."
+            }
+          ]
+        },
+        {
+          "code": "strong_risk_management",
+          "label": "Strong risk management",
+          "category": "strength",
+          "days": 4,
+          "evidence": [
+            {
+              "date": "2026-11-11",
+              "text": "Scaled out of a non-working position keeping loss under 0.5R."
+            },
+            {
+              "date": "2026-11-10",
+              "text": "Max risk set at 0% and fully respected with zero trades and 100% compliance."
+            },
+            {
+              "date": "2026-11-04",
+              "text": "Maximum risk set to 0% for three straight sessions during account-at-low period."
+            },
+            {
+              "date": "2026-11-02",
+              "text": "Max risk stated as 0% every day and followed through with zero rule violations."
+            }
+          ]
+        },
+        {
+          "code": "fast_emotional_reset",
+          "label": "Fast emotional reset",
+          "category": "strength",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-11-05",
+              "text": "Despite recent_loss and account_at_low flags, ratings stayed steady at 5s with no spiral noted."
+            },
+            {
+              "date": "2026-11-03",
+              "text": "Trader notes 'RESET was really needed and letting go is doing its work' after prior drawdown."
+            },
+            {
+              "date": "2026-11-02",
+              "text": "11/02 entry notes reset was needed and 'letting go is doing its work' after prior losses."
+            }
+          ]
+        },
+        {
+          "code": "fear_hesitation",
+          "label": "Fear / hesitation",
+          "category": "emotional",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-11-11",
+              "text": "Intrusive thought about having to chase a rallying name at a sub-optimal entry."
+            },
+            {
+              "date": "2026-11-09",
+              "text": "Unnecessary doubting of the process on a self-identified 'nothing to do day'."
+            },
+            {
+              "date": "2026-11-04",
+              "text": "FOMO level rated 4/5 pre-market yet no entries taken, showing tension between urge and action."
+            }
+          ]
+        },
+        {
+          "code": "poor_sleep_impact",
+          "label": "Poor sleep affecting decisions",
+          "category": "context",
+          "days": 3,
+          "evidence": [
+            {
+              "date": "2026-11-10",
+              "text": "Slept poorly and felt tired through the day, affecting mood with family."
+            },
+            {
+              "date": "2026-11-09",
+              "text": "Context flags show slept_poorly alongside a discipline violation tied to tiredness."
+            },
+            {
+              "date": "2026-11-03",
+              "text": "Context flag slept_poorly and journal note 'tired, didn't sleep well' two days running."
+            }
+          ]
+        },
+        {
+          "code": "blind_spot_risk",
+          "label": "Blind spot on the real risk",
+          "category": "context",
+          "days": 2,
+          "evidence": [
+            {
+              "date": "2026-11-10",
+              "text": "Predicted risk was impatience, but actual risk was pre-planning tomorrow's trades based on EOD strength."
+            },
+            {
+              "date": "2026-11-09",
+              "text": "Predicted risk was impatience but the actual struggle was FOMO and doubting the process."
+            }
+          ]
+        },
+        {
+          "code": "cutting_winners_early",
+          "label": "Cutting winners early",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-11-11",
+              "text": "Took profits early on a breakout due to fear the strong market would reverse."
+            }
+          ]
+        },
+        {
+          "code": "fomo_entries",
+          "label": "FOMO entries",
+          "category": "execution",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-11-05",
+              "text": "Pre-market FOMO level of 2 and journal admits seriously considering an episodic pivot trade against the rule."
+            }
+          ]
+        },
+        {
+          "code": "impatience",
+          "label": "Impatience",
+          "category": "emotional",
+          "days": 1,
+          "evidence": [
+            {
+              "date": "2026-11-11",
+              "text": "Discipline log shows a 'No Shotgun Approach' violation tied to an impatient mental state."
+            }
+          ]
+        }
+      ],
+      "unmatchedLegacyObservations": [],
+      "displayedInsights": [
+        {
+          "kind": "carryover",
+          "headline": "Poor sleep affecting decisions today sets up strong risk management tomorrow",
+          "detail": "After a day with poor sleep affecting decisions, the next session showed strong risk management 3 of 3 times (100%), against a 57% baseline.",
+          "soWhat": "The damage lands the day after. Add a reset routine the evening it happens, not the morning after.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.39375000000000004
+        },
+        {
+          "kind": "cost",
+          "headline": "Poor sleep affecting decisions costs you 1.3 points a day",
+          "detail": "Days with it score 7.0 on average; days without score 8.3. Measured over 3 affected and 4 clean days.",
+          "soWhat": "Of everything you're working on, this has the largest measured drag on your day. Fix it before the smaller stuff.",
+          "supportDays": 3,
+          "confidence": "tentative",
+          "strength": 0.275
+        }
+      ]
+    }
+  }
+}

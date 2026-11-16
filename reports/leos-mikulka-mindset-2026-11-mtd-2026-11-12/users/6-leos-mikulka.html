@@ -1,0 +1,2556 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Leos Mikulka — Trading Gym Mindset Report</title>
+  <style>
+  :root {
+    --ink: #14221d;
+    --muted: #69756f;
+    --line: #dce3de;
+    --paper: #f4f2eb;
+    --card: #fffefa;
+    --navy: #092d36;
+    --green: #187451;
+    --green-soft: #e2f2e9;
+    --red: #ad3b36;
+    --red-soft: #f8e4e1;
+    --gold: #c8952f;
+    --shadow: 0 12px 36px rgba(9, 45, 54, .08);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.55; }
+  button, input { font: inherit; }
+  a { color: inherit; }
+  .report-shell { max-width: 1480px; margin: 0 auto; padding: 28px; }
+  .hero { overflow: hidden; position: relative; color: white; background: var(--navy); border-radius: 26px; padding: 46px; margin-bottom: 28px; box-shadow: var(--shadow); }
+  .hero::after { content: ""; position: absolute; width: 340px; height: 340px; right: -70px; top: -190px; border: 70px solid rgba(255,255,255,.06); border-radius: 50%; }
+  .hero h1 { margin: 7px 0 10px; max-width: 780px; font-family: Georgia, serif; font-size: clamp(2.2rem, 5vw, 4.6rem); line-height: .98; letter-spacing: -.04em; }
+  .hero p { max-width: 820px; margin: 0; color: #cfe0db; font-size: 1.05rem; }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 28px; color: #e8f0ed; font-size: .9rem; }
+  .eyebrow { color: var(--gold); font-size: .74rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+  .privacy { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 28px; padding: 15px 18px; border: 1px solid #e0c987; border-radius: 14px; background: #fff8de; color: #624f1e; }
+  .privacy strong { white-space: nowrap; }
+  .global-summary, .user-overview, .content-section { background: var(--card); border: 1px solid rgba(20,34,29,.07); border-radius: 22px; padding: 28px; margin-bottom: 22px; box-shadow: var(--shadow); }
+  .global-summary h2, .user-title h2, .section-heading h3 { font-family: Georgia, serif; letter-spacing: -.025em; }
+  .global-summary h2 { margin: 0 0 20px; font-size: 2rem; }
+  .metrics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .metric-card { min-height: 132px; display: flex; flex-direction: column; padding: 17px; background: #f7f8f4; border: 1px solid var(--line); border-radius: 15px; }
+  .metric-card > span { color: var(--muted); font-size: .78rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
+  .metric-card strong { margin: auto 0 2px; color: var(--navy); font-family: Georgia, serif; font-size: 2.25rem; line-height: 1; }
+  .metric-card small { color: var(--muted); }
+  .directory { margin: 28px 0; }
+  .directory h2 { font: 1.8rem Georgia, serif; }
+  .directory-tools { position: sticky; top: 12px; z-index: 5; display: flex; gap: 10px; padding: 12px; background: rgba(244,242,235,.94); backdrop-filter: blur(12px); border-radius: 14px; }
+  .directory-tools input { width: min(440px, 100%); padding: 11px 14px; color: var(--ink); background: white; border: 1px solid var(--line); border-radius: 10px; outline: none; }
+  .directory-tools input:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(24,116,81,.12); }
+  .directory-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+  .directory-card { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .directory-card:hover { border-color: var(--green); transform: translateY(-1px); }
+  .directory-card strong { display: block; }
+  .directory-card small { color: var(--muted); }
+  .directory-card i { color: var(--green); font-style: normal; font-size: 1.3rem; }
+  .person { margin-top: 54px; scroll-margin-top: 20px; }
+  .person.hidden, .directory-card.hidden { display: none; }
+  .user-overview { border-top: 6px solid var(--green); }
+  .user-title { display: flex; justify-content: space-between; gap: 24px; align-items: flex-start; margin-bottom: 22px; }
+  .user-title h2 { margin: 2px 0 0; font-size: clamp(2.1rem, 5vw, 3.6rem); line-height: 1.05; }
+  .user-title p { margin: 8px 0 0; color: var(--muted); }
+  .user-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+  .button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 10px 15px; color: white; background: var(--green); border: 1px solid var(--green); border-radius: 10px; text-decoration: none; font-weight: 750; }
+  .button.secondary { color: var(--green); background: white; }
+  .button:hover { filter: brightness(.96); }
+  .insight-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+  .insight { min-height: 230px; padding: 18px; background: #fbfcf8; border: 1px solid var(--line); border-radius: 15px; }
+  .insight.wide { grid-column: span 2; }
+  .insight-heading { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; margin-bottom: 15px; }
+  .insight-heading h3 { margin: 0; font-size: .97rem; }
+  .insight-heading span { color: var(--muted); font-size: .75rem; }
+  .bar-chart { display: grid; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: minmax(85px, 1fr) minmax(70px, 2fr) 26px; gap: 9px; align-items: center; font-size: .76rem; }
+  .bar-track, .rating-row > div { height: 8px; overflow: hidden; background: #e7ebe7; border-radius: 999px; }
+  .bar-track i, .rating-row i { display: block; height: 100%; background: var(--green); border-radius: inherit; }
+  .rating-chart { display: grid; gap: 9px; }
+  .rating-row { display: grid; grid-template-columns: minmax(100px, 1.4fr) minmax(70px, 2fr) 28px; gap: 8px; align-items: center; font-size: .75rem; }
+  .rating-row i { background: var(--gold); }
+  .sparkline { width: 100%; height: 130px; overflow: visible; }
+  .sparkline line { stroke: var(--line); stroke-width: 1; }
+  .sparkline polyline { fill: none; stroke: var(--green); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+  .sparkline circle { fill: var(--card); stroke: var(--green); stroke-width: 2; }
+  .section-heading, .subheading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 15px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .section-heading h3 { margin: 0; font-size: 2rem; }
+  .section-heading > span, .subheading > span { color: var(--muted); }
+  .subheading { margin-top: 28px; }
+  .subheading h4 { margin: 0; font: 1.35rem Georgia, serif; }
+  .rule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; }
+  .rule-card { padding: 18px; background: #fbfcf8; border: 1px solid var(--line); border-radius: 15px; }
+  .rule-card h4 { margin: 0; font-size: 1.05rem; }
+  .rule-card > p { min-height: 48px; }
+  .card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .rule-foot { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-top: 16px; color: var(--muted); font-size: .78rem; }
+  .records { display: grid; gap: 12px; }
+  details.record { background: #fcfdfa; border: 1px solid var(--line); border-radius: 15px; overflow: hidden; }
+  details.record > summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; list-style: none; background: #f6f8f4; }
+  details.record > summary::-webkit-details-marker { display: none; }
+  details.record > summary::before { content: "+"; flex: 0 0 auto; width: 22px; height: 22px; display: grid; place-items: center; color: var(--green); background: white; border: 1px solid var(--line); border-radius: 50%; font-weight: 800; }
+  details.record[open] > summary::before { content: "−"; }
+  details.record > summary > span:first-of-type { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-right: auto; }
+  .summary-side { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 7px; color: var(--muted); font-size: .8rem; }
+  .record-body { padding: 20px; }
+  .owner { display: inline-flex; align-items: center; gap: 5px; color: var(--green); font-size: .7rem; font-weight: 750; }
+  .owner span { color: var(--muted); font-weight: 600; }
+  .badge { display: inline-flex; padding: 4px 8px; color: #40504a; background: #edf0ed; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  .badge.good { color: #0b633f; background: var(--green-soft); }
+  .badge.bad { color: #8f2d2a; background: var(--red-soft); }
+  .badge.muted { color: #737b77; background: #ebecea; }
+  .score { display: inline-grid; place-items: center; min-width: 56px; padding: 6px 9px; color: white; background: var(--navy); border-radius: 9px; font-weight: 850; }
+  .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stage-card, .analysis-card, .ai-group { padding: 18px; background: white; border: 1px solid var(--line); border-radius: 14px; }
+  .stage-title { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .stage-title h4, .analysis-card h4, .ai-group h4 { margin: 0; }
+  .stage-title span { color: var(--muted); font-size: .75rem; }
+  .stage-card > h5, .analysis-card h5, .record-body > h5 { margin: 18px 0 8px; color: var(--muted); font-size: .73rem; letter-spacing: .06em; text-transform: uppercase; }
+  .key-values { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 8px; margin: 0; }
+  .key-values > div { padding: 10px; background: #f5f7f3; border-radius: 9px; }
+  .key-values dt { color: var(--muted); font-size: .67rem; font-weight: 750; text-transform: uppercase; }
+  .key-values dd { margin: 3px 0 0; font-weight: 750; }
+  .key-values dd.good { color: var(--green); }
+  .key-values dd.bad { color: var(--red); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .empty-inline, .empty { color: #8a928e; font-style: italic; }
+  .reflection-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .text-block { padding: 15px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+  .text-block h5 { margin: 0 0 7px; color: var(--muted); font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; }
+  .text-block p { margin: 0; }
+  .preserve { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .preserve.empty { color: #8a928e; font-style: italic; }
+  .analysis-card { margin-top: 14px; background: #f2f7f4; border-color: #cfe0d6; }
+  .record-meta { display: block; margin-top: 14px; color: #939b97; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .65rem; }
+  .compliance-entries { display: grid; gap: 10px; }
+  .compliance-entry { display: grid; grid-template-columns: 100px 1fr; gap: 14px; padding: 14px; background: white; border: 1px solid var(--line); border-left-width: 4px; border-radius: 11px; }
+  .compliance-entry.respected { border-left-color: var(--green); }
+  .compliance-entry.violated { border-left-color: var(--red); }
+  .compliance-entry h5 { margin: 0 0 8px; }
+  .compliance-entry .text-block { padding: 0; border: 0; }
+  .mental-state { margin: 8px 0 0; color: var(--red); font-size: .82rem; }
+  .ai-record { border-left: 4px solid var(--gold) !important; }
+  .ai-columns { margin-top: 14px; }
+  .ai-group { min-height: 160px; }
+  .ai-group.risk { background: #fff8f6; border-color: #f0cbc7; }
+  .ai-group.strength { background: #f2f8f4; border-color: #cbe1d3; }
+  .ai-group.focus { background: #fff9e9; border-color: #ead8a2; }
+  .narrative-list { margin: 10px 0 0; padding-left: 20px; }
+  .narrative-list li + li { margin-top: 7px; }
+  .object-list { display: grid; gap: 8px; margin-top: 10px; }
+  .object-list pre { overflow: auto; margin: 0; padding: 10px; background: #f5f7f3; border-radius: 8px; font-size: .7rem; white-space: pre-wrap; }
+  .evidence { display: grid; gap: 3px; padding: 10px; background: #f5f7f3; border-radius: 9px; }
+  .evidence strong { color: var(--green); font-size: .74rem; text-transform: uppercase; }
+  .evidence span { font-size: .88rem; }
+  .alert { padding: 14px; margin-bottom: 14px; border-radius: 11px; }
+  .alert.bad { color: #7f2824; background: var(--red-soft); }
+  .alert p { margin: 4px 0 0; }
+  .technical { margin-top: 14px; padding: 12px; background: #f4f5f3; border-radius: 10px; color: var(--muted); }
+  .technical > summary { cursor: pointer; font-size: .78rem; font-weight: 750; }
+  .technical .key-values { margin-top: 10px; }
+  .journal-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 14px; color: var(--muted); font-size: .82rem; }
+  .prompt-list { display: grid; gap: 10px; margin-bottom: 12px; }
+  .prompt { padding: 15px; background: #f7f8f4; border-radius: 11px; }
+  .prompt h5 { margin: 0 0 7px; }
+  .prompt p { margin: 0; }
+  .footer { padding: 26px 0 40px; color: var(--muted); text-align: center; font-size: .8rem; }
+  @media (max-width: 1050px) {
+    .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .insight-grid { grid-template-columns: 1fr 1fr; }
+    .insight.wide { grid-column: span 1; }
+  }
+  @media (max-width: 720px) {
+    .report-shell { padding: 12px; }
+    .hero, .global-summary, .user-overview, .content-section { padding: 20px; border-radius: 17px; }
+    .hero { padding-top: 34px; }
+    .privacy { flex-direction: column; gap: 4px; }
+    .privacy strong { white-space: normal; }
+    .directory-tools { flex-wrap: wrap; }
+    .directory-tools input { flex: 1 1 100%; }
+    .metrics, .insight-grid, .two-column, .reflection-grid { grid-template-columns: 1fr; }
+    .user-title, .section-heading { display: block; }
+    .user-actions { justify-content: flex-start; margin-top: 14px; }
+    details.record > summary { align-items: flex-start; }
+    .summary-side { justify-content: flex-start; }
+    .compliance-entry { grid-template-columns: 1fr; }
+    .rule-foot { align-items: flex-start; flex-direction: column; }
+  }
+  @media print {
+    @page { margin: 12mm; size: A4; }
+    body { background: white; font-size: 9.5pt; }
+    .report-shell { max-width: none; padding: 0; }
+    .hero { color: var(--ink); background: white; border: 2px solid var(--navy); box-shadow: none; }
+    .hero p, .hero-meta { color: var(--muted); }
+    .hero::after, .directory, .user-actions, .privacy { display: none !important; }
+    .global-summary, .user-overview, .content-section { box-shadow: none; break-inside: avoid; }
+    .person { margin-top: 18px; break-before: page; }
+    .person:first-of-type { break-before: auto; }
+    details.record { break-inside: avoid; }
+    details.record > summary::before { display: none; }
+    .metric-card { min-height: 100px; }
+    .record-body { display: block !important; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+  <main class="report-shell">
+    <header class="hero">
+      <span class="eyebrow">Confidential personal report</span>
+      <h1>Leos Mikulka · Mindset</h1>
+      <p>Your Trading Gym mindset data for 1 Nov 2026 – 12 Nov 2026: check-ins, personal rules, daily rule outcomes, journal reflections, and AI coaching evaluations.</p>
+      <div class="hero-meta"><span>Generated 12 Nov 2026, 11:47 UTC</span><span>1 Nov 2026 – 12 Nov 2026</span><span>Trading Gym · Mindset</span></div>
+    </header>
+    <aside class="privacy"><strong>Private & sensitive</strong><span>This export contains personal reflections and AI coaching data. Share only the individual user page with that user; do not publish the all-users report.</span></aside>
+    
+    
+  <article class="person" data-person-name="leos mikulka">
+    <section class="user-overview">
+    <div class="user-title">
+      <div><span class="eyebrow">Personal mindset report</span><h2>Leos Mikulka</h2><p>2 Nov 2026 – 12 Nov 2026 · 1 Nov 2026 – 12 Nov 2026</p></div>
+      <div class="user-actions"><button class="button" type="button" onclick="window.print()">Print / save PDF</button></div>
+    </div>
+    <div class="metrics">
+      
+  <div class="metric-card">
+    <span>Check-in days</span>
+    <strong>8</strong>
+    <small>8 fully complete</small>
+  </div>
+      
+  <div class="metric-card">
+    <span>Rule compliance</span>
+    <strong>98%</strong>
+    <small>94 respected · 2 violated</small>
+  </div>
+      
+  <div class="metric-card">
+    <span>Rules set up</span>
+    <strong>13</strong>
+    <small>12 active</small>
+  </div>
+      
+  <div class="metric-card">
+    <span>AI score</span>
+    <strong>7.8/10</strong>
+    <small>9 completed evaluations</small>
+  </div>
+      
+  <div class="metric-card">
+    <span>Journal entries</span>
+    <strong>7</strong>
+    <small>full responses below</small>
+  </div>
+    </div>
+    <div class="insight-grid">
+      <article class="insight"><div class="insight-heading"><h3>Rule outcomes</h3><span>96 entries</span></div><div class="bar-chart"><div class="bar-row">
+        <span>Respected</span>
+        <div class="bar-track"><i style="width:100%"></i></div>
+        <strong>94</strong>
+      </div><div class="bar-row">
+        <span>Violated</span>
+        <div class="bar-track"><i style="width:4%"></i></div>
+        <strong>2</strong>
+      </div></div></article>
+      <article class="insight"><div class="insight-heading"><h3>Average check-in ratings</h3><span>out of 5</span></div><div class="rating-chart"><div class="rating-row"><span>Focus</span><div><i style="width:100%"></i></div><strong>5</strong></div><div class="rating-row"><span>Patience</span><div><i style="width:97.5%"></i></div><strong>4.9</strong></div><div class="rating-row"><span>Confidence</span><div><i style="width:75%"></i></div><strong>3.8</strong></div><div class="rating-row"><span>Calmness</span><div><i style="width:90%"></i></div><strong>4.5</strong></div><div class="rating-row"><span>Plan Adherence</span><div><i style="width:97.5%"></i></div><strong>4.9</strong></div><div class="rating-row"><span>Emotional Stability</span><div><i style="width:92.5%"></i></div><strong>4.6</strong></div><div class="rating-row"><span>Selectivity</span><div><i style="width:100%"></i></div><strong>5</strong></div></div></article>
+      <article class="insight"><div class="insight-heading"><h3>Emotional traps</h3><span>post-market</span></div><p class="empty">No actual traps recorded.</p></article>
+      <article class="insight"><div class="insight-heading"><h3>Violation mental states</h3><span>rule logs</span></div><div class="bar-chart"><div class="bar-row">
+        <span>Tired</span>
+        <div class="bar-track"><i style="width:100%"></i></div>
+        <strong>1</strong>
+      </div><div class="bar-row">
+        <span>Impatient</span>
+        <div class="bar-track"><i style="width:100%"></i></div>
+        <strong>1</strong>
+      </div></div></article>
+      <article class="insight wide"><div class="insight-heading"><h3>Compliance trend</h3><span>oldest → newest</span></div><svg class="sparkline" viewBox="0 0 420 100" role="img" aria-label="Daily rule compliance trend">
+    <line x1="10" y1="90" x2="410" y2="90" />
+    <polyline points="10.0,10.0 67.1,10.0 124.3,10.0 181.4,10.0 238.6,10.0 295.7,16.4 352.9,10.0 410.0,16.4" />
+    <circle cx="10.0" cy="10.0" r="3"><title>100</title></circle><circle cx="67.1" cy="10.0" r="3"><title>100</title></circle><circle cx="124.3" cy="10.0" r="3"><title>100</title></circle><circle cx="181.4" cy="10.0" r="3"><title>100</title></circle><circle cx="238.6" cy="10.0" r="3"><title>100</title></circle><circle cx="295.7" cy="16.4" r="3"><title>92</title></circle><circle cx="352.9" cy="10.0" r="3"><title>100</title></circle><circle cx="410.0" cy="16.4" r="3"><title>92</title></circle>
+  </svg></article>
+      <article class="insight wide"><div class="insight-heading"><h3>AI score trend</h3><span>oldest → newest</span></div><svg class="sparkline" viewBox="0 0 420 100" role="img" aria-label="AI evaluation score trend">
+    <line x1="10" y1="90" x2="410" y2="90" />
+    <polyline points="10.0,27.8 60.0,18.9 110.0,27.8 160.0,27.8 210.0,27.8 260.0,45.6 310.0,27.8 360.0,36.7 410.0,27.8" />
+    <circle cx="10.0" cy="27.8" r="3"><title>8</title></circle><circle cx="60.0" cy="18.9" r="3"><title>9</title></circle><circle cx="110.0" cy="27.8" r="3"><title>8</title></circle><circle cx="160.0" cy="27.8" r="3"><title>8</title></circle><circle cx="210.0" cy="27.8" r="3"><title>8</title></circle><circle cx="260.0" cy="45.6" r="3"><title>6</title></circle><circle cx="310.0" cy="27.8" r="3"><title>8</title></circle><circle cx="360.0" cy="36.7" r="3"><title>7</title></circle><circle cx="410.0" cy="27.8" r="3"><title>8</title></circle>
+  </svg></article>
+    </div>
+  </section>
+    <section class="content-section" id="check-ins-6">
+    <div class="section-heading"><div><span class="eyebrow">Daily practice</span><h3>Mental check-ins</h3></div><span>8 days</span></div>
+    <div class="records"><details class="record" open>
+            <summary>
+              <span><strong>11 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>11 Nov 2026, 14:22</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">4</dd></div><div><dt>Confidence</dt><dd class="">4</dd></div><div><dt>Calmness</dt><dd class="">4</dd></div><div><dt>Urgency To Make Money</dt><dd class="">2</dd></div><div><dt>FOMO Level</dt><dd class="">2</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Market Volatile</span><span class="badge ">Account At Low</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Be Selective</span><span class="badge ">Stick To Plan</span><span class="badge ">Avoid FOMO</span><span class="badge ">Stay Calm</span></div>
+                  <h5>Biggest risk</h5><div class="chips"><span class="badge ">FOMO Entries</span></div>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>11 Nov 2026, 21:29</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">4</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">1. [Self-State] Didn&#039;t allow any space for FOMO despite markets gapping up hard from oversold conditions.
+2. [Process Adherence] Stuck clearly to the process &amp; selectivity with single names; no urge to freestyle all over the place; very planned day
+3. [Process Adherence] No time for losers - no hesitation whether to take a loss, and managed to scale in for a total loss than 0.5R on a not-working position</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">1. [Self-State] Took profits a tiny bit early on a great breakout; got hijacked on &quot;what if this strong market reverses, I better take at least some off&quot;
+2. [Market Engagement] Could have been a few more minutes more patient from the open (despite not jumping the gun right away with too many pre-market orders)
+3. [Market Engagement] There was tiny space during the trading day when I saw one name rallying hard (outside of my process/out of my planned entry) and a thought that got into my head was &quot;damn if this continues rallying like this in next days I may have to buy it from a sub-optimal entry&quot;</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve ">Try to plan action better during the day; no need to go aggressively on 5min charts out of fear</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 163 · created 11 Nov 2026, 14:22 · updated 11 Nov 2026, 21:29</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>10 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>10 Nov 2026, 12:05</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">3</dd></div><div><dt>Calmness</dt><dd class="">4</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">1</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Market Volatile</span><span class="badge ">Losing Streak</span><span class="badge ">Slept Poorly</span><span class="badge ">Recent Loss</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Stay Calm</span><span class="badge ">Stick To Plan</span><span class="badge ">Stay Patient</span></div>
+                  <h5>Biggest risk</h5><div class="chips"><span class="badge ">Impatience</span></div>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>11 Nov 2026, 05:31</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">1. [Self-State] Entered a day with clear &quot;right-now&quot; mindset without any FOMO, just objectively defaulting to single setups
+2. [Process Adherence] No trades - still waiting for a follow-through day (which can come as early as tomorrow)
+3. Managed to quickly scan what&#039;s going on, i.e. only thing in bad markets you can do is to look for a potential new leaders should we finally recover for a next cycle</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">1. [Self-State] Didn&#039;t sleep well and didn&#039;t get enough rest through day
+2. [Self-State] Towards EOD seeing some names hold up I switched to &quot;these leaders must work&quot; and already started planning how I&#039;ll buy them tomorrow. This can be a slippery slope I can&#039;t jump the gun. Tomorrow&#039;s outcome is 50-50
+3. [Self-State] Despite all my tiredness could have been more grateful and engaging with family rather than irritated</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve ">Planning is a good thing but do not &quot;pre-engage&quot;. Really close the cycle. Today let go -&gt; tomorrow on market open Being, be ready with Production -&gt; when you see actual triggers (buy points) go to Performance -&gt; let go of a potential outcome, manage risk</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 161 · created 10 Nov 2026, 06:53 · updated 11 Nov 2026, 05:31</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>9 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>10 Nov 2026, 06:57</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">3</dd></div><div><dt>Calmness</dt><dd class="">3</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">1</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Recent Loss</span><span class="badge ">Market Volatile</span><span class="badge ">Slept Poorly</span><span class="badge ">Account At Low</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Stay Patient</span><span class="badge ">Stay Calm</span></div>
+                  <h5>Biggest risk</h5><div class="chips"><span class="badge ">Impatience</span></div>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>10 Nov 2026, 06:58</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">2</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">- Didn&#039;t breach my hard-rule to wait for a follow-through day, today rally = day#2 -&gt; earlier entry can be Wednesday
+- Managed not to watch charts too much 
+- Recognizing my wild emotions are FOMO kicking in</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">- A lot of stress, FOMO despite knowing largest countertrend rallies come in bear market
+- Unnecessary doubting the process - despite &quot;nothing to do day&quot;</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve ">Observe without FOMO. Process is process, be stoic, be mechanical. Get some rest</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">-0.33</dd></div><div><dt>Intention Adherence</dt><dd class="">50%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 162 · created 10 Nov 2026, 06:57 · updated 10 Nov 2026, 06:58</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>6 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>6 Nov 2026, 11:52</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">4</dd></div><div><dt>Calmness</dt><dd class="">5</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">1</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Market Volatile</span><span class="badge ">Losing Streak</span><span class="badge ">Account At Low</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Stick To Plan</span><span class="badge ">Stay Calm</span></div>
+                  <h5>Biggest risk</h5><span class="empty-inline">None recorded</span>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>9 Nov 2026, 12:59</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">Again - perfectly sitting on my hands. Doing nothing. Stress is down now.</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.17</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">emotionally_set</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 160 · created 6 Nov 2026, 11:52 · updated 9 Nov 2026, 12:59</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>5 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>5 Nov 2026, 19:24</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">5</dd></div><div><dt>Calmness</dt><dd class="">5</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">2</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Recent Loss</span><span class="badge ">Account At Low</span><span class="badge ">Market Volatile</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Avoid FOMO</span><span class="badge ">Stay Calm</span><span class="badge ">Stay Patient</span></div>
+                  <h5>Biggest risk</h5><span class="empty-inline">None recorded</span>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>6 Nov 2026, 11:45</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">Solid sitting on my hands, despite FOMO kicking in premarket </p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve ">Process always wins at the end; even though there may be times pushing it too much may work temporarily, when you need it the most, your process will save you. And it showed clearly today - one of the worst days in last 2 years , and if I did not stuck to my rules &amp; process I&#039;d be much more under water</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.17</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">emotionally_set</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 159 · created 5 Nov 2026, 19:24 · updated 6 Nov 2026, 11:45</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>4 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>4 Nov 2026, 14:27</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">4</dd></div><div><dt>Calmness</dt><dd class="">5</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">4</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Losing Streak</span><span class="badge ">Recent Loss</span><span class="badge ">Market Volatile</span><span class="badge ">Account At Low</span><span class="badge ">Big News Day</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Avoid FOMO</span><span class="badge ">Stay Calm</span><span class="badge ">Stick To Plan</span></div>
+                  <h5>Biggest risk</h5><div class="chips"><span class="badge ">FOMO Entries</span></div>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>4 Nov 2026, 21:17</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">I managed to sit on my hands despite the market gapping up in several areas (consumer defensive, real estate, materials, financials), I managed to sit on my hands and do nothing. Mistake? I don&#039;t think so. Why:
+- Know your style = no style drift allowed -&gt; and my style is a swing-trader focused on growth/momentum (I&#039;m not a value guy)
+- There were no clear setups
+- I&#039;m not a gap chaser
+
+Even during the day I came back to the ego repeating &quot;this is FOMO&quot;, &quot;this is FOMO talking&quot;, &quot;I&#039;m here and that&#039;s all that matters&quot;, &quot;let the market pull me in - not me forcing something into the messy market&quot;, &quot;God will show me when&quot;</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">Not much - maybe could have spent time reading a book? </p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve ">Another day to watch, today was a follow-through watch day #2 (still 2 days to potential day #4)</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve ">Practicing sit out power is the key for survival</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.67</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 158 · created 4 Nov 2026, 14:27 · updated 4 Nov 2026, 21:17</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>3 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>3 Nov 2026, 12:58</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">3</dd></div><div><dt>Calmness</dt><dd class="">5</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">2</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Recent Loss</span><span class="badge ">Losing Streak</span><span class="badge ">Slept Poorly</span><span class="badge ">Account At Low</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Stick To Plan</span><span class="badge ">Avoid FOMO</span><span class="badge ">Stay Calm</span><span class="badge ">Stay Patient</span></div>
+                  <h5>Biggest risk</h5><span class="empty-inline">None recorded</span>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>4 Nov 2026, 14:18</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">Again in a bad tape sitting on my hands, and actually not even feeling any FOMO or urge to overact. </p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">Again, could have been more checking back on mindfulness during a day, like &quot;I&#039;m here&quot;, &quot;this is all I need&quot;, &quot;God has the plan for us and always knows when there is the right time&quot;, ... </p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve ">Must stay patient - follow through wait rally day #1 today -&gt; meaning earliest we can get now is Friday (on 4th day).</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve ">It seems that RESET was really needed and letting go is doing its work</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">emotionally_set</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 157 · created 3 Nov 2026, 12:58 · updated 4 Nov 2026, 14:18</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>2 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge good">Pre Complete</span><span class="badge good">Post Complete</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="two-column">
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Pre-market check-in</h4><span>2 Nov 2026, 11:52</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Focus</dt><dd class="">5</dd></div><div><dt>Patience</dt><dd class="">5</dd></div><div><dt>Confidence</dt><dd class="">4</dd></div><div><dt>Calmness</dt><dd class="">5</dd></div><div><dt>Urgency To Make Money</dt><dd class="">1</dd></div><div><dt>FOMO Level</dt><dd class="">1</dd></div></dl>
+                  <h5>Context flags</h5><div class="chips"><span class="badge ">Losing Streak</span><span class="badge ">Recent Loss</span><span class="badge ">Market Volatile</span><span class="badge ">Account At Low</span></div>
+                  <h5>Intentions</h5><div class="chips"><span class="badge ">Stay Patient</span><span class="badge ">Stick To Plan</span></div>
+                  <h5>Biggest risk</h5><div class="chips"><span class="badge ">Impatience</span></div>
+                </div>
+                <div class="stage-card">
+                  <div class="stage-title"><h4>Post-market review</h4><span>2 Nov 2026, 21:24</span></div>
+                  <h5>Ratings (1–5)</h5>
+                  <dl class="key-values"><div><dt>Plan Adherence</dt><dd class="">5</dd></div><div><dt>Emotional Stability</dt><dd class="">5</dd></div><div><dt>Selectivity</dt><dd class="">5</dd></div></dl>
+                  <h5>Behaviours</h5>
+                  <dl class="key-values"><div><dt>Forced Trades</dt><dd class="good">No</dd></div><div><dt>Felt FOMO</dt><dd class="good">No</dd></div><div><dt>Reactive After Loss</dt><dd class="good">No</dd></div><div><dt>Careless After Win</dt><dd class="good">No</dd></div></dl>
+                  <h5>Actual traps</h5><span class="empty-inline">None recorded</span>
+                </div>
+              </div>
+              <div class="reflection-grid">
+                
+  <div class="text-block">
+    <h5>What went well</h5>
+    <p class="preserve ">I managed to sit on my hands &amp; most importantly not to watch markets most of the time. Really needed time to reset; spend largest part of my day with my daughter, out of the screen</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>What went poorly</h5>
+    <p class="preserve ">Still working more on being phase - coming back to &quot;this is now&quot;, &quot;everything is perfect now - God brings for us everything we need at the right time&quot;, etc.</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Lessons learned</h5>
+    <p class="preserve ">Reset is needed - if I held on trades from last week, yes they&#039;d have rebounded but eventually closed lower and I&#039;d be now in a death spiral</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Tomorrow’s focus</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                
+  <div class="text-block">
+    <h5>Emotional highlight</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+              </div>
+              <div class="analysis-card">
+                <h4>Computed analysis</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.17</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              
+  <span class="record-meta">Record 156 · created 2 Nov 2026, 11:52 · updated 2 Nov 2026, 21:24</span>
+            </div>
+          </details></div>
+  </section>
+    <section class="content-section" id="rules-6">
+    <div class="section-heading"><div><span class="eyebrow">Discipline</span><h3>Rules set up</h3></div><span>13 rules</span></div>
+    <div class="rule-grid"><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Am I me as a trader? </h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Pre-market: is this my process? 
+Post-market (during close): am I on my process?
+During: is it my process or my ego?</p>
+            <div class="rule-foot">
+              <span class="badge ">Emotional</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 18 · created 10 May 2026, 17:41 · updated 10 May 2026, 17:41</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Decent cushion names - wait for 10day/20day MA close</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Leaders lead - and usually the longest</p>
+            <div class="rule-foot">
+              <span class="badge ">Exit Rules</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 5 · created 30 Mar 2026, 18:40 · updated 30 Mar 2026, 18:40</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Hard stops only</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Even when a name can be spready, honor the stops. You may get picked up but will save damage during other times.</p>
+            <div class="rule-foot">
+              <span class="badge ">Risk Management</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 4 · created 28 Mar 2026, 18:59 · updated 30 Mar 2026, 18:34</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Journal</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Even if bullet points, check on yourself pre-during-post</p>
+            <div class="rule-foot">
+              <span class="badge ">Routine</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 14 · created 14 Apr 2026, 06:03 · updated 10 May 2026, 17:40</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Never more than 1.5% risk on trade (unless a decent cushion)</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Unless at least ~50% cushion, never risk more than 1.5% of equity
+No traction: max 0.25%
+&lt;50%: max 1.5%
+&gt;50%: max 2.5%</p>
+            <div class="rule-foot">
+              <span class="badge ">Risk Management</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 6 · created 30 Mar 2026, 18:41 · updated 14 Apr 2026, 06:00</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>No Shotgun Approach</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Progressive Exposure - max. 2 new positions at the same time.
+Cannot increase until traction on those 2 (2R, ideally 3R+).
+Otherwise this disturbs sDDR as I need to move stops to keep it under control and I&#039;m facing the risk of circumventing winners.</p>
+            <div class="rule-foot">
+              <span class="badge ">Position Sizing</span>
+              <span>8 logged · 7 respected · 1 violated · 88%</span>
+            </div>
+            
+  <span class="record-meta">Record 16 · created 10 May 2026, 17:39 · updated 9 Oct 2026, 20:34</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>No size increase if equity below 10day MA</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Cannot increase position size on a new trade if equity below 10day MA</p>
+            <div class="rule-foot">
+              <span class="badge ">Position Sizing</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 11 · created 14 Apr 2026, 06:02 · updated 14 Apr 2026, 06:02</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>No traction right off the gate</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">If a new position is more than 1% below the buy price on the buy date -&gt; cut in half</p>
+            <div class="rule-foot">
+              <span class="badge ">Exit Rules</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 13 · created 14 Apr 2026, 06:03 · updated 14 Apr 2026, 06:03</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve empty">No description provided.</p>
+            <div class="rule-foot">
+              <span class="badge ">Risk Management</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 22 · created 7 Aug 2026, 11:09 · updated 7 Aug 2026, 11:09</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>sDDR rules</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">House money is house money! If you have it, don&#039;t lose it
+No cushion: ~half of profits up to +16%
++16-50%: max 8%
++50-100%: max 12%
++100% above: max 15%</p>
+            <div class="rule-foot">
+              <span class="badge ">Risk Management</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 9 · created 30 Mar 2026, 18:43 · updated 9 Jun 2026, 12:53</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Size decrease if equity below 20day MA</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve ">Must decrease position size on a new trade if equity below 20day MA</p>
+            <div class="rule-foot">
+              <span class="badge ">Position Sizing</span>
+              <span>8 logged · 8 respected · 0 violated · 100%</span>
+            </div>
+            
+  <span class="record-meta">Record 12 · created 14 Apr 2026, 06:02 · updated 14 Apr 2026, 06:02</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Tomorrow Be Somebody Greater Than Today</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge good">Active</span>
+            </div>
+            <p class="preserve empty">No description provided.</p>
+            <div class="rule-foot">
+              <span class="badge ">Emotional</span>
+              <span>8 logged · 7 respected · 1 violated · 88%</span>
+            </div>
+            
+  <span class="record-meta">Record 17 · created 10 May 2026, 17:40 · updated 10 May 2026, 17:40</span>
+          </article><article class="rule-card">
+            <div class="card-heading">
+              <div><h4>Increasing equity risk</h4><span class="owner"><span>User</span>Leos Mikulka</span></div>
+              <span class="badge muted">Inactive</span>
+            </div>
+            <p class="preserve ">Can increase only if 2 consecutive trades are working OR 2R+ has been paid</p>
+            <div class="rule-foot">
+              <span class="badge ">Position Sizing</span>
+              <span>0 logged · 0 respected · 0 violated</span>
+            </div>
+            
+  <span class="record-meta">Record 10 · created 14 Apr 2026, 06:01 · updated 5 Aug 2026, 07:40</span>
+          </article></div>
+    <div class="subheading"><h4>Rules followed or not</h4><span>8 logged days</span></div>
+    <div class="records"><details class="record" open>
+            <summary>
+              <span><strong>11 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">92% compliance <span class="badge bad">1 Violated</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry violated">
+                        <div class="entry-status"><span class="badge bad">Violated</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve ">Took 3 positions with a tiny risk; 1 extra than allowed - not a major violation though as risk was contained to 0.1% of the equity. </p>
+  </div>
+                          <p class="mental-state">Mental state: <strong>Impatient</strong></p>
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 64 · created 11 Nov 2026, 21:20 · updated 11 Nov 2026, 21:20</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>10 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 63 · created 11 Nov 2026, 05:23 · updated 11 Nov 2026, 05:23</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>9 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">92% compliance <span class="badge bad">1 Violated</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry violated">
+                        <div class="entry-status"><span class="badge bad">Violated</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve ">I am not sure if I improve today anyhow. I was extremely tired - it shown on my irritation</p>
+  </div>
+                          <p class="mental-state">Mental state: <strong>Tired</strong></p>
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 62 · created 10 Nov 2026, 06:55 · updated 10 Nov 2026, 06:56</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>6 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 61 · created 9 Nov 2026, 12:58 · updated 9 Nov 2026, 12:58</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>5 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 60 · created 5 Nov 2026, 19:24 · updated 5 Nov 2026, 19:24</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>4 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 58 · created 4 Nov 2026, 14:16 · updated 4 Nov 2026, 14:16</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>3 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 59 · created 4 Nov 2026, 14:16 · updated 4 Nov 2026, 14:16</span>
+            </div>
+          </details><details class="record" open>
+            <summary>
+              <span><strong>2 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side">100% compliance <span class="badge good">All Respected</span></span>
+            </summary>
+            <div class="record-body">
+              <div class="compliance-entries"><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR - drop to 50% of the total risk on daily equals min. 50% reduction of the overall equity</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Am I me as a trader? </h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Tomorrow Be Somebody Greater Than Today</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No Shotgun Approach</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Journal</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No traction right off the gate</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Size decrease if equity below 20day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>No size increase if equity below 10day MA</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>sDDR rules</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Never more than 1.5% risk on trade (unless a decent cushion)</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Decent cushion names - wait for 10day/20day MA close</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div><div class="compliance-entry respected">
+                        <div class="entry-status"><span class="badge good">Respected</span></div>
+                        <div>
+                          <h5>Hard stops only</h5>
+                          
+  <div class="text-block">
+    <h5>Notes</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+                          
+                        </div>
+                      </div></div>
+              
+  <span class="record-meta">Record 57 · created 2 Nov 2026, 21:21 · updated 2 Nov 2026, 21:21</span>
+            </div>
+          </details></div>
+  </section>
+    <section class="content-section" id="evaluations-6">
+    <div class="section-heading"><div><span class="eyebrow">Coaching</span><h3>AI evaluations</h3></div><span>9 evaluations</span></div>
+    <div class="records"><details class="record ai-record" open>
+            <summary>
+              <span><strong>11 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Your last action step was to avoid &#039;pre-engaging&#039; and only move from Being to Performance once an actual trigger appeared — today&#039;s data shows strong follow-through: 100% intention adherence, no FOMO shotgun entries despite a gap-up open, and disciplined cutting of a non-working position at 0.5R. The follow-through day trigger fired and you engaged selectively rather than emotionally, which is exactly the Production→Performance sequencing you set out to practice.
+
+Where the gap shows up is subtler: you held the right process but your Self-State still got hijacked twice — once into a slightly early profit-take on a winner, and once with an intrusive &#039;I may have to chase this&#039; thought on a rallying name outside your plan. Both are small, but they&#039;re the same root pattern (fear of missing/losing the move) wearing a different mask than yesterday&#039;s FOMO. The discipline log also flags a &#039;No Shotgun Approach&#039; violation tied to impatience, worth reconciling against your otherwise clean selectivity rating.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Self-State remains the recurring weak pillar across the last several entries (did well x2 vs for improvement x4), even as Process Adherence stays consistently strong (3-0)</li><li>Fear-driven reactivity is shifting shape: pre-market FOMO on bounce days, now mid-day urge-to-chase and early profit-taking on winners</li><li>Pattern of excellent planning/preparation consistently outpacing in-the-moment emotional control once trades are live</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Cutting Winners Early</strong><span>Took profits early on a breakout due to fear the strong market would reverse.</span></div><div class="evidence"><strong>Fear Hesitation</strong><span>Intrusive thought about having to chase a rallying name at a sub-optimal entry.</span></div><div class="evidence"><strong>Strong Risk Management</strong><span>Scaled out of a non-working position keeping loss under 0.5R.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>100% intention adherence with stated intentions of selectivity and avoiding FOMO both honored.</span></div><div class="evidence"><strong>Impatience</strong><span>Discipline log shows a &#039;No Shotgun Approach&#039; violation tied to an impatient mental state.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>[Self-State] Build a 10-second pause rule before trimming a winner early — ask &#039;is this invalidation or just discomfort?&#039;</li><li>[Market Engagement] When an outside-plan name rallies, write down the thought and the price level you&#039;d actually buy at, then close the loop instead of carrying it mentally</li><li>[Process Adherence] Reconcile the &#039;No Shotgun Approach&#039; violation with today&#039;s otherwise clean selectivity rating to find the exact moment it slipped</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>[Self-State] Held firm against FOMO on a hard gap-up open driven by oversold bounce conditions</li><li>[Process Adherence] Stuck to single-name selectivity with no freestyling across the session</li><li>[Process Adherence] Cut a non-working position quickly, capping loss under 0.5R with no hesitation</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Before trimming any winner or reacting to an outside-plan mover, name the specific invalidation level out loud — if price hasn&#039;t hit it, hold and let the plan play out.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">163</dd></div><div><dt>Discipline Log Id</dt><dd class="">64</dd></div><div><dt>Data Hash</dt><dd class="">a07c5bab738380c6</dd></div><div><dt>Input Tokens</dt><dd class="">7220</dd></div><div><dt>Output Tokens</dt><dd class="">1109</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0383</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 124 · created 11 Nov 2026, 21:29 · updated 11 Nov 2026, 21:29</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>10 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">7/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Your last action step was to observe without FOMO, stay mechanical, and rest — and on the discipline/no-trade side you nailed it again today (100% compliance, no trades, waiting for a confirmed follow-through day). The rest part clearly didn&#039;t happen though, and that fatigue is starting to leak into both your mindset and your home life.
+
+The bigger flag today isn&#039;t FOMO in the classic sense — it&#039;s a subtler version: mentally pre-committing to tomorrow&#039;s trades based on names &#039;holding up&#039; into EOD. You caught it yourself, which is good self-awareness, but this is exactly the blind spot that can erode an otherwise flawless process streak. Treat today as closed, fully closed, and let tomorrow&#039;s triggers decide tomorrow&#039;s action — not tonight&#039;s narrative.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Strong recurring discipline on no-trade days despite market volatility and FOMO temptation</li><li>Repeated pre-market acknowledgment of FOMO risk followed by successful avoidance, but poor sleep is a consistent undercurrent</li><li>Tendency to start building a thesis/narrative before confirmation triggers appear</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>No trades taken, still waiting for a confirmed follow-through day.</span></div><div class="evidence"><strong>Poor Sleep Impact</strong><span>Slept poorly and felt tired through the day, affecting mood with family.</span></div><div class="evidence"><strong>Blind Spot Risk</strong><span>Predicted risk was impatience, but actual risk was pre-planning tomorrow&#039;s trades based on EOD strength.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Explicitly flagged the &#039;these leaders must work&#039; slippery slope as it was happening.</span></div><div class="evidence"><strong>Strong Risk Management</strong><span>Max risk set at 0% and fully respected with zero trades and 100% compliance.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>[Self-State] Prioritize sleep hygiene tonight — fatigue is now showing up in family interactions, not just trading.</li><li>[Self-State] Catch the &#039;these leaders must work&#039; narrative-building before it hardens into a tomorrow-morning bias.</li><li>[Self-State] Build in a small gratitude/reset practice at EOD to separate trading fatigue from family time.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><ul class="narrative-list"><li>Pre-committing to tomorrow&#039;s buys based on today&#039;s late strength could override mechanical trigger-based entries if not checked at the open.</li></ul></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>[Self-State] Operated with a clear, FOMO-free mindset and defaulted to objective observation.</li><li>[Process Adherence] Held the no-trade discipline, still awaiting a confirmed follow-through day.</li><li>[Self-State] Proactively scanned for potential new leaders without jumping the gun on entries.</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">At the open, fully close yesterday&#039;s cycle: enter in &#039;Being&#039; mode with no pre-set bias, wait for an actual trigger before shifting to &#039;Performance&#039; and risk management.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">161</dd></div><div><dt>Discipline Log Id</dt><dd class="">63</dd></div><div><dt>Data Hash</dt><dd class="">5213cf61c0e28cf4</dd></div><div><dt>Input Tokens</dt><dd class="">6528</dd></div><div><dt>Output Tokens</dt><dd class="">1016</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0348</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 123 · created 11 Nov 2026, 09:09 · updated 11 Nov 2026, 09:09</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>10 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Your last action step was to observe without FOMO, stay mechanical, and rest — you held the discipline side well with 100% intention adherence and no trades taken while waiting for a follow-through day, but rest did not happen and it&#039;s showing up in subtle ways (EOD narrative-building about &#039;these leaders must work,&#039; irritability with family). The process itself is rock solid; the leak is in how fatigue is quietly pre-loading tomorrow&#039;s bias before any trigger exists.
+
+Bring to your next coaching session: how sleep deprivation is bleeding into pre-engagement with trade ideas before confirmation, and how to convert &#039;good mood from no-FOMO days&#039; into actual rest/recovery behavior rather than more screen-watching.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Consistent high discipline (0% risk, no premature trades) across a multi-day follow-through wait</li><li>Recurring poor sleep mentioned repeatedly (11/10, 11/03) without a stated recovery fix</li><li>Tendency to pre-plan trades mentally before setups confirm, even on disciplined no-trade days</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>No trades taken, still waiting for follow-through day, 0% max risk.</span></div><div class="evidence"><strong>Poor Sleep Impact</strong><span>Didn&#039;t sleep well and didn&#039;t get enough rest through the day.</span></div><div class="evidence"><strong>Blind Spot Risk</strong><span>Predicted risk was impatience but actual risk was EOD pre-engagement/planning bias.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>100% intention adherence with stay_calm, stick_to_plan, stay_patient all honored.</span></div><div class="evidence"><strong>External Stress</strong><span>Irritation with family despite wanting to be more grateful/engaging.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>[Self-State] Treat sleep as a non-negotiable risk input — set a hard wind-down time tonight regardless of market excitement.</li><li>[Self-State] Catch the &#039;these leaders must work&#039; narrative in real time and label it as pre-engagement, not analysis.</li><li>[Self-State] Redirect irritability at home by closing the market screen earlier instead of watching with no intention to act.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><ul class="narrative-list"><li>Mental pre-commitment to buying specific leaders tomorrow before any actual trigger — watch for confirmation bias hijacking the follow-through rule.</li></ul></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>[Self-State] Entered the day FOMO-free with an objective, single-setup mindset.</li><li>[Process Adherence] Sat on hands with 0% risk while still correctly scanning for potential new leaders.</li><li>[Process Adherence] 100% plan adherence and intention adherence despite volatile, loss-streak market conditions.</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">On open, stay strictly in &#039;Being&#039; mode — no buying decisions until an actual trigger prints; if the pre-planned leaders set up, size and manage risk mechanically without attaching to the outcome.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">161</dd></div><div><dt>Discipline Log Id</dt><dd class="">63</dd></div><div><dt>Data Hash</dt><dd class="">5213cf61c0e28cf4</dd></div><div><dt>Input Tokens</dt><dd class="">6544</dd></div><div><dt>Output Tokens</dt><dd class="">1002</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0347</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 122 · created 11 Nov 2026, 05:31 · updated 11 Nov 2026, 05:31</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>9 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">6/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">You held the line on the hard rule again today - no trade despite the market rallying into a second follow-through day - and that&#039;s the fourth or fifth consecutive day you&#039;ve done this under real pressure. That&#039;s genuinely strong behavioral discipline. But the internal cost is rising: emotional stability dropped to 2/5, drift hit -0.33 (your worst in this stretch outside 11/04), and intention adherence fell to just 50% against your stated goals of staying patient and calm. You correctly predicted impatience as your risk, but the real story today was FOMO and self-doubt about the process itself - a classic blind spot since you named the wrong threat. The combination of poor sleep, recent losses, account at a low, and volatile markets is clearly compounding your emotional load even while your hands stay still. Mechanically you&#039;re doing everything right; internally you&#039;re burning more fuel than the price action demands.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Behavioral discipline (no trade) holding while emotional state deteriorates underneath it</li><li>Predicted risk (impatience) didn&#039;t match actual risk (FOMO/process-doubt)</li><li>Rising emotional cost of sitting out despite correct process</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>No trade taken despite a rallying market and a clear FOMO pull.</span></div><div class="evidence"><strong>Blind Spot Risk</strong><span>Predicted risk was impatience but the actual struggle was FOMO and doubting the process.</span></div><div class="evidence"><strong>Fear Hesitation</strong><span>Unnecessary doubting of the process on a self-identified &#039;nothing to do day&#039;.</span></div><div class="evidence"><strong>Poor Sleep Impact</strong><span>Context flags show slept_poorly alongside a discipline violation tied to tiredness.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Journal explicitly names FOMO kicking in and doubts despite knowing the countertrend-rally risk.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>Before market open, write down your actual predicted risk AND a backup risk (today impatience was named but FOMO/doubt was the real one) to widen your radar.</li><li>Given slept_poorly + recent_loss + account_at_low context flags stacking, schedule a lighter pre-market routine (shorter screen time) rather than full prep to protect emotional bandwidth.</li><li>Log a quick 1-line midday emotional check during volatile &#039;nothing to do&#039; days so drift is caught before it compounds into next-day carryover.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><ul class="narrative-list"><li>Emotional stability (2/5) is trending well below plan adherence (5/5) - the behavioral win is masking internal fatigue that could crack on a less clear-cut setup day.</li><li>Stacked context flags (recent_loss, slept_poorly, account_at_low, market_volatile) create a higher-risk psychological environment than usual; watch for a delayed FOMO trade on the actual follow-through day (Wednesday).</li></ul></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>Held the hard follow-through-day rule for a 5th straight session despite a rallying market.</li><li>Self-aware recognition in real time that &#039;wild emotions are FOMO kicking in&#039; rather than acting on it.</li><li>Avoided excessive chart-watching despite high stress.</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Separate the behavioral win (no trade) from the emotional read - name the real risk (FOMO/process-doubt, not just impatience) each morning and build in a recovery routine for the poor sleep/stress stack before Wednesday&#039;s potential entry.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">-0.33</dd></div><div><dt>Intention Adherence</dt><dd class="">50%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">162</dd></div><div><dt>Discipline Log Id</dt><dd class="">62</dd></div><div><dt>Data Hash</dt><dd class="">11382b3259967b6e</dd></div><div><dt>Input Tokens</dt><dd class="">5428</dd></div><div><dt>Output Tokens</dt><dd class="">1161</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0337</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 121 · created 10 Nov 2026, 06:58 · updated 10 Nov 2026, 06:59</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>5 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Four straight days of 100% plan adherence during one of the toughest stretches in two years is a genuinely strong display of discipline, especially given the context flags: recent loss, account at a low, volatile market. Your pre-market note on 11/4 calling out the exact FOMO trap (&#039;futures bouncing hard into the open&#039;) before it happened, and then actually avoiding it today, shows you&#039;re closing the gap between knowing your rules and living them. This is a real recovery pattern after the 10/31 weekly review where you admitted getting heavy on conviction without respecting risk — you&#039;ve clearly internalized that lesson and are now reacting instead of predicting.
+
+The standout moment today was resisting the &#039;what if it&#039;s a bottom&#039; narrative when your follow-through rule hadn&#039;t triggered. That&#039;s the exact mental trap that wrecked you in late October, and this time you caught it in real time and sat on your hands anyway. Your reflection that &#039;process always wins&#039; isn&#039;t just a nice sentiment — you have the receipts from 10/31 showing what happens when you deviate.
+
+One small flag: you noted watching the market closely despite knowing you&#039;d do nothing, which still exposes you to the FOMO pull unnecessarily. Given you&#039;re actively fighting FOMO urges, removing the visual trigger (closing the screen, as you literally wrote in your 11/4 plan) would reduce the cognitive load of resisting temptation. Keep building this streak — the real test will be the first green/high-conviction day after the follow-through rule triggers, where overconfidence from this discipline could tempt you to oversize to &#039;make it back.&#039;</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Four-day streak of 100% intention adherence during account drawdown</li><li>Proactively identified own FOMO blind spot in pre-market notes before it occurred</li><li>Continued watching screens despite no intention to trade, adding unnecessary temptation exposure</li><li>Clear behavioral contrast and self-awareness versus the 10/31 overtrading/moving_stops blowup</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>Sat on hands with 0% risk and 100% adherence despite strong FOMO pull on a volatile bounce day.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>Intention adherence logged at 100% with intentions avoid_fomo/stay_calm/stay_patient fully honored.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Journal explicitly walks through the internal FOMO dialogue and why the trade was avoided.</span></div><div class="evidence"><strong>FOMO Entries</strong><span>Pre-market FOMO level of 2 and journal admits seriously considering an episodic pivot trade against the rule.</span></div><div class="evidence"><strong>Fast Emotional Reset</strong><span>Despite recent_loss and account_at_low flags, ratings stayed steady at 5s with no spiral noted.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>Close the trading screens entirely during no-trade days instead of passively watching, per your own 11/4 plan.</li><li>Pre-commit a specific risk cap and size reduction for the first trade after the follow-through rule finally triggers, to guard against overconfidence after this disciplined streak.</li><li>Use idle market-watching time for the reading you mentioned instead, to reduce temptation exposure.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>100% discipline compliance and plan adherence across 4 consecutive high-stress days</li><li>Accurately predicted and then avoided the exact FOMO trap identified in pre-market notes</li><li>Strong contrast/learning shown from the 10/31 drawdown event</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">When the follow-through rule finally triggers, re-enter with reduced size on the first trade to avoid overcorrecting after this disciplined no-trade streak.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.17</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">emotionally_set</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">159</dd></div><div><dt>Discipline Log Id</dt><dd class="">60</dd></div><div><dt>Data Hash</dt><dd class="">1df390cfbdaf746c</dd></div><div><dt>Input Tokens</dt><dd class="">5289</dd></div><div><dt>Output Tokens</dt><dd class="">1267</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0349</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 119 · created 6 Nov 2026, 11:45 · updated 6 Nov 2026, 11:45</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>4 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Three straight days of 100% intention adherence and 100% compliance during a losing streak with the account at a low point is exactly the kind of discipline that rebuilds accounts. Today was the real test — gap-up open across multiple sectors, your own FOMO level rated 4/5 pre-market, and you still sat on your hands. Your internal dialogue (&#039;this is FOMO talking&#039;, &#039;let the market pull me in&#039;) shows you&#039;ve built a real-time defense mechanism against your own impulses, and it worked under pressure, not just in calm conditions. Your reasoning for not trading (no setups matching your style, not a gap-chaser, not a value player) is sound process logic rather than fear-based avoidance — that distinction matters.
+
+The context here is critical: this follows the 10/31 weekly review where you identified that prediction-based conviction trading (ignoring risk) caused a 3-month drawdown. You&#039;re now visibly applying that lesson — mechanical follow-through rules, 0% max risk days, and explicit no-trade enforcement. The drift score of 0.67 today is a bit elevated compared to 11/02&#039;s 0.17, worth watching since your ratings (5,5,4,5,1,4) show slightly more internal tension even though behavior stayed clean. That gap between felt urge and executed discipline is good news for willpower but something to monitor if it widens.
+
+Keep reinforcing this. The risk now isn&#039;t today&#039;s action, it&#039;s whether prolonged sitting-out breeds eventual impatience that breaks through on a day when a real setup does appear but gets rejected out of overcorrection, or conversely gets overtraded out of pent-up urge.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Three consecutive 0%-risk disciplined no-trade days during a losing streak</li><li>Active real-time self-talk countering FOMO impulses</li><li>Elevated FOMO rating (4/5) despite perfect behavioral adherence</li><li>Clear post-drawdown correction from prediction-based to rule-based trading</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>Sat out despite multi-sector gap-up open, citing no valid setups and style fit.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>Intention adherence logged at 100% with avoid_fomo, stay_calm, stick_to_plan all honored.</span></div><div class="evidence"><strong>Fear Hesitation</strong><span>FOMO level rated 4/5 pre-market yet no entries taken, showing tension between urge and action.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Journal explicitly interrogates own motives and distinguishes rule-based sitting out from fear.</span></div><div class="evidence"><strong>Strong Risk Management</strong><span>Maximum risk set to 0% for three straight sessions during account-at-low period.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>Continue logging the specific self-talk phrases that work (&#039;this is FOMO talking&#039;) as a reusable toolkit for future high-pressure opens.</li><li>Pre-define exactly what a valid swing/momentum setup looks like so the &#039;no clear setups&#039; judgment stays objective, not just a feeling.</li><li>Since drift ticked up to 0.67, add a quick midday check-in on days with FOMO &gt;=4 to catch any erosion before it becomes action.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>100% plan adherence and 100% discipline compliance for three consecutive days amid a losing streak</li><li>Resisted a strong multi-sector gap-up by sticking to stated trading style (swing/momentum, not gap-chasing)</li><li>Applied lessons from the 10/31 drawdown review by enforcing a strict 0% risk, mechanical follow-through rule</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Maintain the 0%-risk discipline until a true follow-through day confirms, while staying alert that rising FOMO ratings don&#039;t quietly erode your threshold for what counts as a valid setup.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.67</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">158</dd></div><div><dt>Discipline Log Id</dt><dd class="">58</dd></div><div><dt>Data Hash</dt><dd class="">a986f5728a07414b</dd></div><div><dt>Input Tokens</dt><dd class="">5118</dd></div><div><dt>Output Tokens</dt><dd class="">1305</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0349</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 118 · created 4 Nov 2026, 21:17 · updated 4 Nov 2026, 21:17</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>3 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Two days in a row of disciplined no-trade behavior during a difficult, drawdown-affected stretch. Your pre-market ratings show low urgency (1) and low FOMO (2), and that translated directly into 100% intention adherence and 100% rule compliance despite account being at a low and a losing streak flag active. This is exactly the reset you need after the weekly review incident where prediction replaced reaction and risk discipline broke down. The fact you&#039;re explicitly waiting for follow-through confirmation and holding 0% max risk shows you&#039;ve internalized the lesson from 10/31, even with a tempting oversold tech bounce in front of you that you correctly identified as a FOMO trap and sat out.
+
+Your own &#039;what went poorly&#039; note is the most valuable data point here: you recognize you need more in-session mindfulness check-ins (&#039;I&#039;m here, this is all I need&#039;) rather than just passively not trading. That&#039;s a mature, process-level refinement, not a surface-level complaint. Poor sleep is also present again - worth watching since fatigue can erode patience exactly when discipline is most tested, as it was leading into the 10/31 drawdown.
+
+Keep reinforcing this reset period. The risk now isn&#039;t impulsive action, it&#039;s drifting into complacency since &#039;doing nothing&#039; has been easy with no real setups. When follow-through finally confirms on Friday, your first re-entry will be the real test of whether this discipline holds under live decision pressure, not just in sit-on-hands mode.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>Sat out despite a tempting oversold tech bounce, waiting for follow-through confirmation.</span></div><div class="evidence"><strong>Fast Emotional Reset</strong><span>Trader notes &#039;RESET was really needed and letting go is doing its work&#039; after prior drawdown.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>100% intention adherence for second consecutive day with stated intentions to stay patient/calm.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Trader specifically identifies need for more in-session mindfulness check-ins as improvement area.</span></div><div class="evidence"><strong>Poor Sleep Impact</strong><span>Context flag slept_poorly and journal note &#039;tired, didn&#039;t sleep well&#039; two days running.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>Build a simple mid-session mindfulness trigger (e.g., hourly alarm) to practice the &#039;I&#039;m here, this is all I need&#039; check-in you identified as missing.</li><li>Prioritize sleep hygiene this week since poor sleep has appeared two days in a row and could undermine patience once follow-through confirms and you re-engage.</li><li>Before Friday&#039;s potential re-entry, write a pre-committed sizing plan now while calm, so the first live trade after this reset doesn&#039;t default back into oversized conviction-based risk.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>Zero FOMO reaction to a visible oversold bounce setup that invited impulsive entry.</li><li>100% rule compliance and plan adherence for two consecutive days during a stressful losing-streak period.</li><li>Clear self-awareness linking current calm behavior to a needed emotional reset from the prior drawdown.</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Continue the follow-through wait with zero risk, while adding periodic in-session mindfulness check-ins to actively reinforce calm rather than just passively avoiding trades.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.5</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">emotionally_set</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">157</dd></div><div><dt>Discipline Log Id</dt><dd class="">59</dd></div><div><dt>Data Hash</dt><dd class="">d05e4826f58881c9</dd></div><div><dt>Input Tokens</dt><dd class="">4447</dd></div><div><dt>Output Tokens</dt><dd class="">1149</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0306</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 117 · created 4 Nov 2026, 14:18 · updated 4 Nov 2026, 14:18</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>2 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Weekly Summary</span><span class="badge good">Completed</span><span class="score">9/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">This is an exceptional week of discipline under genuinely difficult conditions. You were trading (or rather, not trading) through a losing streak, account at a low, poor sleep, and a volatile, gap-heavy tape — and across all five days you maintained 100% plan adherence, 100% intention follow-through, and zero rule violations. That&#039;s not luck, that&#039;s a process working exactly as designed. The follow-through count rule gave you an objective mechanical anchor, and you used it correctly even when futures were bouncing hard into the open on 11/04 — recognizing that pull as FOMO rather than opportunity is a high-level skill most traders never develop. Your internal dialogue (&#039;I&#039;m here&#039;, &#039;let the market pull me in, not me forcing it&#039;, &#039;no style drift allowed&#039;) shows you&#039;ve built real self-awareness tools and are using them in real time, not just journaling about them after the fact.
+
+The pattern worth watching isn&#039;t a behavioral slip — it&#039;s that FOMO intensity actually crept up mid-week (fomoLevel 4 on 11/04) even as your calmness/confidence ratings stayed artificially flat around 5. State drift of 0.67 on 11/04 and 0.5 on 11/03 suggests more internal friction than your numeric self-ratings captured, which you then had to fight with explicit mantras. The good news: you won that fight every time. Going forward, the risk isn&#039;t this week — it&#039;s the day the follow-through signal finally triggers after this much pent-up stillness. You&#039;ll need to make sure the itch to finally &#039;do something&#039; doesn&#039;t translate into oversized or rushed first entries.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Consistent use of follow-through-day rule as an objective no-trade trigger</li><li>Rising FOMO intensity mid-week despite flat self-ratings, indicating some rating ceiling effect</li><li>Strong verbal/mantra-based emotional regulation technique used in real time</li><li>Account-at-low and losing-streak context handled without any compensatory urgency</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>Sat on hands all 5 days with 100% plan adherence despite volatile, gapping market conditions.</span></div><div class="evidence"><strong>Strong Risk Management</strong><span>Max risk stated as 0% every day and followed through with zero rule violations.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>Intention adherence logged at 100% across all five days.</span></div><div class="evidence"><strong>Fast Emotional Reset</strong><span>11/02 entry notes reset was needed and &#039;letting go is doing its work&#039; after prior losses.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Journal entries candidly describe FOMO urges and the internal fight against them rather than hiding them.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>When the follow-through signal finally confirms, pre-commit to a smaller-than-usual starting size for the first 1-2 trades to counteract pent-up urgency.</li><li>Add a mid-day check-in rating (not just pre/post) on days with high state drift like 11/04 to catch internal friction your flat pre-market numbers may be masking.</li><li>Keep using the specific mantras that worked this week (&#039;let the market pull me in&#039;) as a written pre-market checklist item, not just an in-the-moment reaction.</li><li>Consider logging FOMO level changes intraday, since it jumped from 1-2 to 4 within a day and your rating only captured the morning snapshot.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><ul class="narrative-list"><li>Extended no-trade streak combined with account-at-low context creates pressure that could surface as oversizing or urgency once the follow-through signal finally confirms — watch the first re-entry trade closely.</li></ul></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>Zero discipline violations across 5 difficult days</li><li>Objective mechanical rule (follow-through count) used correctly to override emotional urges</li><li>Transparent, specific journaling that names FOMO and ego patterns in real time</li><li>Protected personal time (e.g., time with daughter) as part of emotional reset strategy</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Prepare a specific, pre-committed sizing and entry plan for the first trade once the follow-through signal confirms, so discipline carries through the transition from sitting out to re-engaging.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">Not provided</dd></div><div><dt>Intention Adherence</dt><dd class="">Not provided</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">Not provided</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">Not provided</dd></div><div><dt>Discipline Log Id</dt><dd class="">61</dd></div><div><dt>Data Hash</dt><dd class="">81083b9c9195c631</dd></div><div><dt>Input Tokens</dt><dd class="">6804</dd></div><div><dt>Output Tokens</dt><dd class="">1389</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.0412</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 120 · created 9 Nov 2026, 12:59 · updated 9 Nov 2026, 13:00</span>
+            </div>
+          </details><details class="record ai-record" open>
+            <summary>
+              <span><strong>2 Nov 2026</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+              <span class="summary-side"><span class="badge ">Daily Post Market</span><span class="badge good">Completed</span><span class="score">8/10</span></span>
+            </summary>
+            <div class="record-body">
+              
+              
+  <div class="text-block">
+    <h5>AI coaching feedback</h5>
+    <p class="preserve ">Today was a clean, intentional reset day after a rough stretch, and it shows discipline maturity. You correctly identified that the environment (losing streak, volatile tape, account at a low) called for stepping away rather than forcing action, and you executed that plan with 100% intention adherence and zero rule violations. The decision to spend time with your daughter instead of staring at screens is exactly the kind of behavior that breaks a frustration spiral before it compounds - your own lesson learned note explicitly recognizes this, referencing how holding onto last week&#039;s trades would have led to a &#039;death spiral.&#039; That&#039;s strong self-awareness carried over from the 10/31 weekly review where you admitted drifting from process into prediction and oversizing on conviction alone.
+
+The one area to keep working on is the &#039;being present / peaceful mind&#039; practice you mentioned - you&#039;re still working toward true calm rather than just mechanical restraint. That&#039;s fine; a 0% max-risk day with full compliance is a solid foundation. Just be mindful that this same discipline needs to hold once Thursday&#039;s follow-through window opens and you&#039;re tempted back into the tape - the real test isn&#039;t the no-trade day, it&#039;s the first trade back.</p>
+  </div>
+              <div class="two-column ai-columns">
+                <div class="ai-group"><h4>Patterns identified</h4><ul class="narrative-list"><li>Deliberate screen-detox to interrupt a losing streak</li><li>Explicit recognition of death-spiral risk from prior week&#039;s mismanaged positions</li><li>Still building present-moment calmness practice</li></ul></div>
+                <div class="ai-group"><h4>Pattern evidence</h4><div class="object-list"><div class="evidence"><strong>Disciplined No Trade</strong><span>Set 0% max risk and stayed off screens during a losing streak at account low.</span></div><div class="evidence"><strong>Fast Emotional Reset</strong><span>Chose family time over markets and explicitly reasoned through avoiding a death spiral.</span></div><div class="evidence"><strong>Honest Self Reflection</strong><span>Journal notes ongoing work on being present and references prior week&#039;s loss of 3 months&#039; profits.</span></div><div class="evidence"><strong>High Intention Adherence</strong><span>100% intention adherence with stay_patient and stick_to_plan both honored.</span></div></div></div>
+                <div class="ai-group"><h4>Actionable insights</h4><ul class="narrative-list"><li>Define concrete re-entry criteria now for Thursday&#039;s follow-through window so the first trade back isn&#039;t driven by pent-up urgency.</li><li>Continue the screen-limiting practice but pair it with a short written re-grounding ritual (e.g., 2-3 lines) before any market re-engagement.</li><li>Revisit the 10/31 review lessons on sizing discipline before resuming trading to ensure conviction doesn&#039;t override risk limits again.</li></ul></div>
+                <div class="ai-group risk"><h4>Risk alerts</h4><p class="empty">None recorded.</p></div>
+                <div class="ai-group strength"><h4>Strengths highlighted</h4><ul class="narrative-list"><li>Zero rule violations and 100% plan adherence during a vulnerable period</li><li>Proactively reduced market exposure to protect emotional state</li><li>Clear-eyed recognition of how holding losers could have worsened drawdown</li></ul></div>
+                <div class="ai-group focus"><h4>Focus for tomorrow</h4><p class="preserve ">Prepare specific, written re-entry rules for Thursday so patience doesn&#039;t flip into impulsive urgency when the follow-through window opens.</p></div>
+              </div>
+              <div class="analysis-card">
+                <h4>Deterministic analysis snapshot</h4>
+                <dl class="key-values"><div><dt>State Consistency</dt><dd class="">0.17</dd></div><div><dt>Intention Adherence</dt><dd class="">100%</dd></div><div><dt>Risk Prediction Accuracy</dt><dd class="">worry_not_fulfilled</dd></div></dl>
+                <h5>Emotional drift</h5><p class="empty">None recorded.</p>
+              </div>
+              <details class="technical">
+                <summary>Technical evaluation details</summary>
+                <dl class="key-values"><div><dt>Check In Id</dt><dd class="">156</dd></div><div><dt>Discipline Log Id</dt><dd class="">57</dd></div><div><dt>Data Hash</dt><dd class="">79ae9412a4360388</dd></div><div><dt>Input Tokens</dt><dd class="">4126</dd></div><div><dt>Output Tokens</dt><dd class="">977</dd></div><div><dt>Estimated Cost Usd</dt><dd class="">0.027</dd></div></dl>
+              </details>
+              
+  <span class="record-meta">Record 116 · created 2 Nov 2026, 21:24 · updated 2 Nov 2026, 21:24</span>
+            </div>
+          </details></div>
+  </section>
+    <section class="content-section" id="journal-6">
+    <div class="section-heading"><div><span class="eyebrow">Reflection</span><h3>Mindset journal</h3></div><span>7 entries</span></div>
+    <div class="records"><details class="record" open>
+          <summary>
+            <span><strong>Gratitude #1</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Gratitude</span><span>12 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>12 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>3 things I am grateful for today (be specific, not general)</h5><p class="preserve ">- Amy: My wife that is patient, respectful, does not cause a havoc even if I&#039;m not 100%, and is there for me 
+- Amaya: Everything I ever wished for; having healthy laughing baby, and I can&#039;t be more grateful the God has brought it to her and keeps us healthy
+- eMan/former eMan colleagues: that they keep inviting me into events, trying to stay in touch; they&#039;re there - they keep out of my solo bubble</p></div><div class="prompt"><h5>A person I am grateful for: what did they do, and what difference did it make?</h5><p class="preserve ">Amy
+Flipped my life upside-down - remember 2020? I thought this will never happen and all the good &amp; bad things that come with relationship will never come to fruition.
+She keeps my head up, she keeps her head up, we&#039;re in this world together. She is the blooming flower of my life. </p></div><div class="prompt"><h5>3 good things that happened, and why did each one happen? What was my part in it?</h5><p class="preserve ">- at home we managed to settle / calm down our down mood / uncomfortable argument of last 2 days - I got over my ego and changed my tone and energy field a bit
+- Amy is having now extra lessons (extra income with a vision of potentially more) - I had to push her a little bit to start having lessons with Nina
+- managed to protect financial &amp; some of the mental capital in the latest market mess - if I didn&#039;t have the guts to fully pull out, it could have easily been blow up off both my funds &amp; Elliot -&gt; latest setback just delayed it but the long term vision is still there! Pushed me to grow!</p></div><div class="prompt"><h5>A setback, loss or mistake I can be grateful for: what is it teaching me?</h5><p class="preserve ">That latest argument with Amy -&gt; I simply must be more emphatic - remember coach Taylor: &quot;if you don&#039;t have the mood, FAKE it! &quot; - it helps both you and the person that needs it the most</p></div><div class="prompt"><h5>Something I usually take for granted: what would my life or trading look like without it?</h5><p class="preserve ">Stable healthy family - it is sometimes even rarity than something granted; deep know this is what I&#039;m most grateful for - to have the family, be healthy, be together, be there for each otehr</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 67 · created 12 Nov 2026, 07:07 · updated 12 Nov 2026, 07:07</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>DIdn&#039;t give space to FOMO yesterday, now-refocus avoid FOMO all together</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Pre Market Note</span><span>10 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>10 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>How ready am I today? Is my mind set right?</h5><p class="preserve ">Super ready - clearing up the full mind - stick to process, no space to FOMO, just be simply objective.</p></div><div class="prompt"><h5>What is my sense of the market environment? What am I watching?</h5><p class="preserve ">Strong bounce in weak market. 
+Some names slowly setting up but nothing too ready. </p></div><div class="prompt"><h5>What is my game plan if the market does the opposite of what I expect?</h5><p class="preserve ">Relax relax relax - do not give in to any abrupt unplanned actions - clarify of the mind is key.</p></div><div class="prompt"><h5>What is my maximum risk for today?</h5><p class="preserve ">0% for now - max 0.150% of equity if I take a new trade</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 66 · created 10 Nov 2026, 12:05 · updated 10 Nov 2026, 12:05</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>Back to follow-through count OFF</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Pre Market Note</span><span>6 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>6 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>How ready am I today? Is my mind set right?</h5><p class="preserve ">Even more ready than before</p></div><div class="prompt"><h5>What is my sense of the market environment? What am I watching?</h5><p class="preserve ">Market may bounce but all short term trends turned down, some intermediate and long-term as well. 
+We are back at the follow-through day count 0 (earliest then in 4 days to do anything), until then just watch </p></div><div class="prompt"><h5>What is my game plan if the market does the opposite of what I expect?</h5><p class="preserve ">Just watch</p></div><div class="prompt"><h5>What is my maximum risk for today?</h5><p class="preserve ">0%</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 65 · created 6 Nov 2026, 11:52 · updated 6 Nov 2026, 11:52</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>Clear proof that Process eventually always wins</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Post Market Reflection</span><span>5 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>5 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>What trades did I take and why?</h5><p class="preserve ">Nothing - I managed to sit on my hands</p></div><div class="prompt"><h5>What decision was I most proud of? What are 1-3 things I did well today?</h5><p class="preserve ">Despite FOMO kicking in pre-market and thinking &quot;I know it is bad market + my follow-through rule has not been triggered, but what if it is a bottom&quot; &amp; really thinking about trying to trade at least one episodic pivot, I managed to avoid that trade and sat on my hands --&gt; this would hurt me as it showed me that the process always wins. 
+Managed to take my mind out of the screen or any compulsive thinking. 
+Starting to see things a bit more objectively after some time - taking few days off and in full cash works well. </p></div><div class="prompt"><h5>What would I do differently if I could replay today? What are 1-3 things I didn&#039;t do well?</h5><p class="preserve ">Not much to be honest. Maybe I could have read more instead of doing other stuff close to markets (like watching it despite knowing I will absolutely do nothing)</p></div><div class="prompt"><h5>What is the one thing I need to improve most?</h5><p class="preserve empty">No response provided.</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 64 · created 6 Nov 2026, 11:43 · updated 6 Nov 2026, 11:43</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>IMPORTANT: Real FOMO test under not-confirmed follow-through day</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Pre Market Note</span><span>4 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>4 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>How ready am I today? Is my mind set right?</h5><p class="preserve ">Fully ready - must sit on my hands no matter what. 
+I fully understand I cannot get influenced by all these talk by &quot;the best minds in business&quot; with predictions (like we are now in seasonally extremely strong market, etc) - I have my rules - I have my style --&gt; no style drift allowed! </p></div><div class="prompt"><h5>What is my sense of the market environment? What am I watching?</h5><p class="preserve ">Today is the real FOMO test as futures are bouncing hard into the open -&gt; this feeling is exactly what FOMO is - urge not during regular hours, but the blind spot could be planning too many entries despite the strict mechanical rule that I cannot trade until at least Friday. Yesterday was only a follow-through rally #1, earliest is day #4. Until then still only a rally inside of a correction. </p></div><div class="prompt"><h5>What is my game plan if the market does the opposite of what I expect?</h5><p class="preserve ">No trading allowed - if FOMO is extreme, check back on the ego with &quot;I&#039;m here&quot;, &quot;No need to press&quot;, &quot;time will come when it&#039;s right&quot; and most importantly &quot;let the market pull me in...no me forcing my way into the market&quot;</p></div><div class="prompt"><h5>What is my maximum risk for today?</h5><p class="preserve ">0%</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve ">All those process cycles, fundamentals, views, predictions are an external noise. 
+What is real is ONE AND ONLY NOW! </p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 63 · created 4 Nov 2026, 14:26 · updated 4 Nov 2026, 14:27</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>Follow-through not even day #1 yet</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Pre Market Note</span><span>3 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>3 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>How ready am I today? Is my mind set right?</h5><p class="preserve ">Fully ready, just tired, didn&#039;t sleep well</p></div><div class="prompt"><h5>What is my sense of the market environment? What am I watching?</h5><p class="preserve ">Nothing - Follow-through wait is on - further decline yesterday - meaning earliest I can get involved is Friday.
+Premarket it looks like there might be a strong bounce in oversold tech == FOMO can be kicking in. But a follow-through rule is a rule and I have to wait.</p></div><div class="prompt"><h5>What is my game plan if the market does the opposite of what I expect?</h5><p class="preserve ">Sit, wait &amp; observe. If FOMO is strong, close the screen completely. Enjoy the time off</p></div><div class="prompt"><h5>What is my maximum risk for today?</h5><p class="preserve ">0%</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 62 · created 3 Nov 2026, 12:58 · updated 3 Nov 2026, 12:58</span>
+          </div>
+        </details><details class="record" open>
+          <summary>
+            <span><strong>Bad market, account at low, need to mentally reset</strong><span class="owner"><span>User</span>Leos Mikulka</span></span>
+            <span class="summary-side"><span class="badge ">Pre Market Note</span><span>2 Nov 2026</span></span>
+          </summary>
+          <div class="record-body">
+            <div class="journal-meta"><span>Entry date: <strong>2 Nov 2026</strong></span></div>
+            <div class="prompt-list"><div class="prompt"><h5>How ready am I today? Is my mind set right?</h5><p class="preserve ">Ready in the way that I have to step back, calm down, don&#039;t watch markets too much - there is nothing to do.</p></div><div class="prompt"><h5>What is my sense of the market environment? What am I watching?</h5><p class="preserve ">Tech very volatile, value leading; but we may be close to upcycle</p></div><div class="prompt"><h5>What is my game plan if the market does the opposite of what I expect?</h5><p class="preserve ">Nothing - Follow-through wait is on: meaning earliest I can get involved is Thursday</p></div><div class="prompt"><h5>What is my maximum risk for today?</h5><p class="preserve ">0%</p></div></div>
+            
+  <div class="text-block">
+    <h5>Free-form journal content</h5>
+    <p class="preserve empty">Not provided</p>
+  </div>
+            <h5>Linked emotional traps</h5><span class="empty-inline">None recorded</span>
+            
+  <span class="record-meta">Record 61 · created 2 Nov 2026, 11:53 · updated 2 Nov 2026, 11:53</span>
+          </div>
+        </details></div>
+  </section>
+  </article>
+    <footer class="footer">Koblich Chronicles · Trading Gym Mindset report · generated from a read-only production export</footer>
+  </main>
+  <script>
+  const search = document.querySelector('[data-user-search]');
+  if (search) {
+    search.addEventListener('input', () => {
+      const query = search.value.trim().toLowerCase();
+      document.querySelectorAll('[data-person-name]').forEach((item) => item.classList.toggle('hidden', !item.dataset.personName.includes(query)));
+      document.querySelectorAll('[data-directory-name]').forEach((item) => item.classList.toggle('hidden', !item.dataset.directoryName.includes(query)));
+    });
+  }
+  document.querySelectorAll('[data-details-action]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const shouldOpen = button.dataset.detailsAction === 'open';
+      document.querySelectorAll('details.record').forEach((item) => item.open = shouldOpen);
+    });
+  });
+</script>
+</body>
+</html>

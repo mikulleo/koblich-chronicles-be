@@ -21,3 +21,6 @@ public/sitemap*.xml
 # Reports generated from other users' private mindset data — never commit
 reports/other-users-*/
 reports/trading-gym-*/
+
+# Personal mindset report generator (local only, needs pg)
+src/scripts/generateMindsetReport.ts

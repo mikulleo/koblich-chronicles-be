@@ -84,6 +84,10 @@ export interface Config {
     'mindset-evaluations': MindsetEvaluation;
     'trade-submissions': TradeSubmission;
     'gym-activity': GymActivity;
+    'weekly-notes': WeeklyNote;
+    'member-questions': MemberQuestion;
+    'session-requests': SessionRequest;
+    'session-interest': SessionInterest;
     redirects: Redirect;
     forms: Form;
     'form-submissions': FormSubmission;
@@ -113,6 +117,10 @@ export interface Config {
     'mindset-evaluations': MindsetEvaluationsSelect<false> | MindsetEvaluationsSelect<true>;
     'trade-submissions': TradeSubmissionsSelect<false> | TradeSubmissionsSelect<true>;
     'gym-activity': GymActivitySelect<false> | GymActivitySelect<true>;
+    'weekly-notes': WeeklyNotesSelect<false> | WeeklyNotesSelect<true>;
+    'member-questions': MemberQuestionsSelect<false> | MemberQuestionsSelect<true>;
+    'session-requests': SessionRequestsSelect<false> | SessionRequestsSelect<true>;
+    'session-interest': SessionInterestSelect<false> | SessionInterestSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     forms: FormsSelect<false> | FormsSelect<true>;
     'form-submissions': FormSubmissionsSelect<false> | FormSubmissionsSelect<true>;
@@ -131,11 +139,13 @@ export interface Config {
     header: Header;
     footer: Footer;
     'mindset-config': MindsetConfig;
+    'membership-config': MembershipConfig;
   };
   globalsSelect: {
     header: HeaderSelect<false> | HeaderSelect<true>;
     footer: FooterSelect<false> | FooterSelect<true>;
     'mindset-config': MindsetConfigSelect<false> | MindsetConfigSelect<true>;
+    'membership-config': MembershipConfigSelect<false> | MembershipConfigSelect<true>;
   };
   locale: null;
   widgets: {
@@ -429,6 +439,45 @@ export interface User {
    */
   country?: string | null;
   roles: ('admin' | 'user')[];
+  /**
+   * Paid membership. PayPal subscribers are kept in sync automatically. To give someone a free membership: status Active, plan Complimentary, provider Manual, and leave "Paid through" empty (or set a date for a time-limited one).
+   */
+  membership?: {
+    status?: ('none' | 'active' | 'cancelled' | 'past_due' | 'expired') | null;
+    plan?: ('monthly' | 'yearly' | 'complimentary') | null;
+    provider?: ('paypal' | 'manual') | null;
+    startedAt?: string | null;
+    currentPeriodEnd?: string | null;
+    /**
+     * Per month or per year, as on their PayPal plan
+     */
+    price?: number | null;
+    foundingMember?: boolean | null;
+    paypalSubscriptionId?: string | null;
+    /**
+     * Last time the subscription was checked with PayPal
+     */
+    lastSyncedAt?: string | null;
+    emailNotes?: boolean | null;
+    /**
+     * The 14-day withdrawal period runs from here
+     */
+    subscriptionStartedAt?: string | null;
+    termsAcceptedAt?: string | null;
+    termsVersion?: string | null;
+    /**
+     * Set when the member uses "Withdraw from contract". You must refund everything they paid within 14 days of this date.
+     */
+    withdrawnAt?: string | null;
+    /**
+     * Fill in after you refunded a withdrawal in PayPal — your own record. A refund or chargeback made any other way is filled in by the site, which also ends the membership.
+     */
+    refundedAt?: string | null;
+    /**
+     * Yearly plans get a reminder email before they renew
+     */
+    renewalReminderFor?: string | null;
+  };
   preferences?: {
     defaultTimeframe?: ('all' | 'year' | 'month' | 'week' | 'last30') | null;
     defaultChartView?: ('grid' | 'list' | 'timeline') | null;
@@ -1843,6 +1892,174 @@ export interface GymActivity {
   createdAt: string;
 }
 /**
+ * Your weekly view on the markets for paying members. Title and teaser are public; the content is members-only.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "weekly-notes".
+ */
+export interface WeeklyNote {
+  id: number;
+  title: string;
+  /**
+   * One or two sentences everybody can see (also non-members) — what this week is about, without giving the view away.
+   */
+  teaser: string;
+  /**
+   * Members only. Market view, groups, what you are watching — no single-ticker calls. If you ever do name a stock or ETF together with a view on it, the rules for "investment recommendations" apply: put in the note itself (not behind a link) your name, the date and time, what is fact and what is opinion, and whether you hold a position in it.
+   */
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  status: 'draft' | 'published';
+  /**
+   * Filled in automatically when you publish
+   */
+  publishedAt?: string | null;
+  /**
+   * Sent once, at the moment the note is first saved as Published.
+   */
+  emailMembers?: boolean | null;
+  emailSentAt?: string | null;
+  /**
+   * Emails delivered to the mail server
+   */
+  emailRecipients?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Questions from members. Write the answer (you can drop a screenshot into it), set status to Answered — the member gets an email.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "member-questions".
+ */
+export interface MemberQuestion {
+  id: number;
+  excerpt?: string | null;
+  user: number | User;
+  question: string;
+  /**
+   * Ticked by the member: do not show this Q&A to other members.
+   */
+  keepPrivate?: boolean | null;
+  /**
+   * Declined = you will not answer this one. ALWAYS decline (never answer, not even privately) a question that asks what to buy, sell or hold, or about the member's own positions or portfolio: an individual answer to that is licensed investment advice, and a disclaimer does not change it. Answer about method, process, risk and psychology, with past or closed examples.
+   */
+  status: 'open' | 'answered' | 'declined';
+  /**
+   * Written answer. Screenshots and other images can be added from the toolbar.
+   */
+  answer?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  answeredAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Members asking for a 1-on-1. Each request already carries the price announced on the site. Set status to Approved or Declined — the member is emailed either way. They can only pay after you approve.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "session-requests".
+ */
+export interface SessionRequest {
+  id: number;
+  excerpt?: string | null;
+  user: number | User;
+  /**
+   * What the member wants to talk about
+   */
+  topic: string;
+  /**
+   * Their time zone and when they are usually free
+   */
+  availability?: string | null;
+  status: 'requested' | 'approved' | 'confirmed' | 'completed' | 'declined' | 'cancelled';
+  /**
+   * Filled in with the announced price. Change it only if you agreed something else with this member; 0 = no charge.
+   */
+  price?: number | null;
+  currency?: ('USD' | 'EUR' | 'CZK') | null;
+  durationMinutes?: number | null;
+  /**
+   * Optional — included in the approval / decline email and shown on their request.
+   */
+  responseNote?: string | null;
+  /**
+   * Agreed date and time
+   */
+  scheduledAt?: string | null;
+  /**
+   * Zoom / Meet link — shown to the member once the session is confirmed
+   */
+  meetingLink?: string | null;
+  paypalOrderId?: string | null;
+  paidAt?: string | null;
+  /**
+   * Set when the member cancels a paid session before it took place. Refund the payment in PayPal within 14 days of this date.
+   */
+  withdrawnAt?: string | null;
+  /**
+   * Fill in after you refunded the payment in PayPal — your own record.
+   */
+  refundedAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Who would use a 1-on-1 and what they would pay for an hour. Anyone can answer — on the Trades page or the 1-on-1 page — without signing in; answers without a user came from visitors without an account. A summary of all answers is shown to you on the 1-on-1 page of the site.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "session-interest".
+ */
+export interface SessionInterest {
+  id: number;
+  /**
+   * Empty when answered without signing in.
+   */
+  user?: (number | null) | User;
+  /**
+   * Random ID kept in the browser, so a visitor without an account answers once.
+   */
+  visitor?: string | null;
+  wouldUse: 'yes' | 'maybe' | 'no';
+  /**
+   * Empty when the answer above is No.
+   */
+  priceRange?: ('under_50' | '50_99' | '100_149' | '150_249' | '250_plus') | null;
+  /**
+   * Had an active membership when answering.
+   */
+  isMember?: boolean | null;
+  source?: ('trades' | 'one_on_one') | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
  */
@@ -2098,6 +2315,22 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'gym-activity';
         value: number | GymActivity;
+      } | null)
+    | ({
+        relationTo: 'weekly-notes';
+        value: number | WeeklyNote;
+      } | null)
+    | ({
+        relationTo: 'member-questions';
+        value: number | MemberQuestion;
+      } | null)
+    | ({
+        relationTo: 'session-requests';
+        value: number | SessionRequest;
+      } | null)
+    | ({
+        relationTo: 'session-interest';
+        value: number | SessionInterest;
       } | null)
     | ({
         relationTo: 'redirects';
@@ -2465,6 +2698,26 @@ export interface UsersSelect<T extends boolean = true> {
   name?: T;
   country?: T;
   roles?: T;
+  membership?:
+    | T
+    | {
+        status?: T;
+        plan?: T;
+        provider?: T;
+        startedAt?: T;
+        currentPeriodEnd?: T;
+        price?: T;
+        foundingMember?: T;
+        paypalSubscriptionId?: T;
+        lastSyncedAt?: T;
+        emailNotes?: T;
+        subscriptionStartedAt?: T;
+        termsAcceptedAt?: T;
+        termsVersion?: T;
+        withdrawnAt?: T;
+        refundedAt?: T;
+        renewalReminderFor?: T;
+      };
   preferences?:
     | T
     | {
@@ -2909,6 +3162,74 @@ export interface GymActivitySelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "weekly-notes_select".
+ */
+export interface WeeklyNotesSelect<T extends boolean = true> {
+  title?: T;
+  teaser?: T;
+  content?: T;
+  status?: T;
+  publishedAt?: T;
+  emailMembers?: T;
+  emailSentAt?: T;
+  emailRecipients?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "member-questions_select".
+ */
+export interface MemberQuestionsSelect<T extends boolean = true> {
+  excerpt?: T;
+  user?: T;
+  question?: T;
+  keepPrivate?: T;
+  status?: T;
+  answer?: T;
+  answeredAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "session-requests_select".
+ */
+export interface SessionRequestsSelect<T extends boolean = true> {
+  excerpt?: T;
+  user?: T;
+  topic?: T;
+  availability?: T;
+  status?: T;
+  price?: T;
+  currency?: T;
+  durationMinutes?: T;
+  responseNote?: T;
+  scheduledAt?: T;
+  meetingLink?: T;
+  paypalOrderId?: T;
+  paidAt?: T;
+  withdrawnAt?: T;
+  refundedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "session-interest_select".
+ */
+export interface SessionInterestSelect<T extends boolean = true> {
+  user?: T;
+  visitor?: T;
+  wouldUse?: T;
+  priceRange?: T;
+  isMember?: T;
+  source?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects_select".
  */
 export interface RedirectsSelect<T extends boolean = true> {
@@ -3312,6 +3633,67 @@ export interface MindsetConfig {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "membership-config".
+ */
+export interface MembershipConfig {
+  id: number;
+  /**
+   * Off = the Membership section and all its announcements stay hidden from visitors (admins still see it, to preview). Turn on when you are ready to launch.
+   */
+  enabled?: boolean | null;
+  currency: 'USD' | 'EUR' | 'CZK';
+  monthlyPrice: number;
+  yearlyPrice: number;
+  /**
+   * A lower price for the first members. Whoever subscribes while it is on keeps it for as long as that subscription runs. Turn it off when the founding period is over: from then on new members pay the regular price above, and founding members are not affected. Shown only once its PayPal plans exist (`pnpm paypal:create-plans`).
+   */
+  founding?: {
+    active?: boolean | null;
+    monthlyPrice?: number | null;
+    yearlyPrice?: number | null;
+  };
+  /**
+   * Plan IDs (P-…) of the PayPal billing plans. Created by `pnpm paypal:create-plans`, which reads the prices above. The price a member is charged is the one stored in the PayPal plan — after changing a price here, run the script again to get new plans (existing members stay on their old price).
+   */
+  paypal?: {
+    monthlyPlanId?: string | null;
+    yearlyPlanId?: string | null;
+    foundingMonthlyPlanId?: string | null;
+    foundingYearlyPlanId?: string | null;
+  };
+  /**
+   * ISO country codes, separated by commas (e.g. "GB"). People who chose one of these countries at sign-up cannot subscribe. Default GB: the United Kingdom makes a foreign seller of digital subscriptions register for UK VAT from the very first sale, with no small-seller threshold. Clear the field once you are registered there, or if you decide otherwise.
+   */
+  notSoldIn?: string | null;
+  /**
+   * How many unanswered questions one member can have waiting at a time
+   */
+  maxOpenQuestions: number;
+  /**
+   * There is no fixed Q&A day: you answer as questions come in. The site says questions are usually answered within a week, and at the latest within the number of days below.
+   */
+  qa: {
+    /**
+     * 14 = "two weeks at the latest". The email about a new question tells you the date this gives for it.
+     */
+    answerWithinDays: number;
+  };
+  oneOnOne: {
+    /**
+     * Start with the survey: no price is shown anywhere and nobody can request a session. The answers are under Membership → 1-on-1 Survey Answers, with a summary on the 1-on-1 page of the site (only you see it). Switch to Requests once you know what to charge.
+     */
+    mode: 'survey' | 'requests' | 'off';
+    /**
+     * Only used in Requests mode: announced on the site before anyone asks, and copied into each new request. You can still change it on a single request before approving (0 = no charge).
+     */
+    defaultPrice?: number | null;
+    durationMinutes?: number | null;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "header_select".
  */
 export interface HeaderSelect<T extends boolean = true> {
@@ -3384,6 +3766,48 @@ export interface MindsetConfigSelect<T extends boolean = true> {
         lookbackDays?: T;
         dailyRateLimit?: T;
         systemPromptOverride?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "membership-config_select".
+ */
+export interface MembershipConfigSelect<T extends boolean = true> {
+  enabled?: T;
+  currency?: T;
+  monthlyPrice?: T;
+  yearlyPrice?: T;
+  founding?:
+    | T
+    | {
+        active?: T;
+        monthlyPrice?: T;
+        yearlyPrice?: T;
+      };
+  paypal?:
+    | T
+    | {
+        monthlyPlanId?: T;
+        yearlyPlanId?: T;
+        foundingMonthlyPlanId?: T;
+        foundingYearlyPlanId?: T;
+      };
+  notSoldIn?: T;
+  maxOpenQuestions?: T;
+  qa?:
+    | T
+    | {
+        answerWithinDays?: T;
+      };
+  oneOnOne?:
+    | T
+    | {
+        mode?: T;
+        defaultPrice?: T;
+        durationMinutes?: T;
       };
   updatedAt?: T;
   createdAt?: T;

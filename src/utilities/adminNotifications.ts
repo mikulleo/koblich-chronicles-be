@@ -28,7 +28,7 @@ const escapeHtml = (value: unknown): string =>
 export type NotificationRow = { label: string; value: string | number | null | undefined }
 
 /** Server-side log only — never anything the API could hand back to a client. */
-export const logQuietly = (req: PayloadRequest, message: string): void => {
+export const logQuietly = (req: Pick<PayloadRequest, 'payload'>, message: string): void => {
   try {
     req.payload.logger.error(message)
   } catch {
@@ -37,7 +37,8 @@ export const logQuietly = (req: PayloadRequest, message: string): void => {
 }
 
 type NotifyAdminArgs = {
-  req: PayloadRequest
+  /** A request, or `{ payload }` when there is none (background jobs) */
+  req: Pick<PayloadRequest, 'payload'>
   subject: string
   heading: string
   intro: string

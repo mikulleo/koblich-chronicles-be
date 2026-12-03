@@ -1,4 +1,5 @@
 import { CollectionConfig, PayloadRequest } from 'payload'
+import { isAdmin } from '../access/adminOnly'
 import { calculateTradeMetricsHook } from '../hooks/calculateTradeMetrics'
 import { updateTickerTradeStatsHook } from '../hooks/updateTickerTradeStats'
 import { calculateCurrentMetricsHook } from '../hooks/calculateCurrentMetrics'
@@ -59,7 +60,12 @@ export const Trades: CollectionConfig = {
     listSearchableFields: ['ticker.symbol', 'notes'],
   },
   access: {
+    // Sign-up is public, so only admins may write. (Payload's default for an
+    // undefined rule is "any signed-in user".)
+    create: isAdmin,
     read: () => true,
+    update: isAdmin,
+    delete: isAdmin,
   },
   fields: [
     {
@@ -654,7 +660,7 @@ export const Trades: CollectionConfig = {
       path: '/stats/refresh',
       method: 'post',
       handler: async (req: PayloadRequest) => {
-        if (!req.user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+        if (!isAdmin({ req })) return Response.json({ error: 'Forbidden' }, { status: 403 })
         invalidateTradeStatsSnapshot()
         return Response.json({ ok: true })
       },
@@ -847,6 +853,8 @@ export const Trades: CollectionConfig = {
       path: '/:tradeId/story/charts/:chartId',
       method: 'patch',
       handler: async (req: PayloadRequest) => {
+        // Writes to a chart: admins only (this had no check at all)
+        if (!isAdmin({ req })) return Response.json({ error: 'Forbidden' }, { status: 403 })
         try {
           const { tradeId, chartId } = req.routeParams || {}
           if (!tradeId || !chartId) {

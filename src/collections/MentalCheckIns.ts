@@ -987,7 +987,9 @@ export const MentalCheckIns: CollectionConfig = {
         // 1. Logged-in user → recalculate only their check-ins
         // 2. CRON_SECRET header → recalculate ALL users (for production migration)
         const authHeader = req.headers.get('authorization')
-        const isCronAuth = authHeader === `Bearer ${process.env.CRON_SECRET}`
+        // Without the guard an unset secret would accept the literal "Bearer undefined"
+        const isCronAuth =
+          Boolean(process.env.CRON_SECRET) && authHeader === `Bearer ${process.env.CRON_SECRET}`
         const isUserAuth = !!req.user
 
         if (!isUserAuth && !isCronAuth) {

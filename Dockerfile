@@ -55,8 +55,6 @@ ENV PORT=3000
 ENV HOSTNAME="0.0.0.0"
 ENV PAYLOAD_CONFIG_PATH=src/payload.config.ts
 
-RUN npx -y playwright@1.57.0 install --with-deps chromium
-
 # Next.js standalone
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/.next/standalone ./
@@ -70,6 +68,11 @@ COPY --from=builder /app/src/payload-types.ts ./src/payload-types.ts
 
 # Runtime deps for payload migrate
 COPY --from=deps /app/node_modules ./node_modules
+
+# Chromium for the PDFs (chart export, members' weekly note and Q&A). Installed by the
+# Playwright that sits in node_modules: each Playwright version only finds its own
+# browser build, so a version pinned here drifts from the lockfile and breaks every PDF.
+RUN node_modules/.bin/playwright install --with-deps chromium
 
 RUN mkdir -p /app/uploads
 

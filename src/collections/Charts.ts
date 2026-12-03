@@ -1,5 +1,6 @@
 // src/collections/Charts.ts
 import { CollectionConfig, PayloadRequest, Where } from 'payload'
+import { isAdmin } from '../access/adminOnly'
 import { updateTickerStatsAfterDeleteHook } from '../hooks/updateTickerStatsAfterDelete'
 
 // Helper function to format chart display names
@@ -42,7 +43,12 @@ export const Charts: CollectionConfig = {
     },
   },
   access: {
+    // Sign-up is public, so only admins may write. (Payload's default for an
+    // undefined rule is "any signed-in user".)
+    create: isAdmin,
     read: () => true,
+    update: isAdmin,
+    delete: isAdmin,
   },
   fields: [
     {
@@ -644,6 +650,7 @@ export const Charts: CollectionConfig = {
       path: '/refresh-ticker-stats/:tickerId',
       method: 'post',
       handler: async (req: PayloadRequest) => {
+        if (!isAdmin({ req })) return Response.json({ error: 'Forbidden' }, { status: 403 })
         try {
           const tickerId = req.routeParams?.tickerId
 

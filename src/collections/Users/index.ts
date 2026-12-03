@@ -1,19 +1,37 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig, CollectionSlug } from 'payload'
 
-import { authenticated } from '../../access/authenticated'
+import { isAdmin } from '../../access/adminOnly'
+import { selfOrAdmin } from '../../access/selfOrAdmin'
 import { userEngagementStats } from '../../endpoints/userEngagementStats'
+import { cancelSubscription } from '../../membership/paypal'
+
+// Collections whose documents belong to one user and are removed with the account
+const USER_OWNED_COLLECTIONS = [
+  'discipline-log',
+  'discipline-rules',
+  'mental-check-ins',
+  'mindset-journal',
+  'mindset-evaluations',
+  'trade-submissions',
+  'gym-activity',
+  'member-questions',
+  'session-requests',
+  'session-interest',
+] as const satisfies readonly CollectionSlug[]
 
 export const Users: CollectionConfig = {
   slug: 'users',
   access: {
-    admin: authenticated,
+    // Sign-up is public, so "logged in" must not mean "trusted": the admin panel is
+    // for admins, and a user can only read / change / delete their own account.
+    admin: isAdmin,
     create: () => true,
-    delete: authenticated,
-    read: authenticated,
-    update: authenticated,
+    delete: selfOrAdmin,
+    read: selfOrAdmin,
+    update: selfOrAdmin,
   },
   admin: {
-    defaultColumns: ['name', 'email'],
+    defaultColumns: ['name', 'email', 'membership.status', 'membership.plan'],
     useAsTitle: 'name',
   },
   endpoints: [userEngagementStats],
@@ -56,19 +74,58 @@ export const Users: CollectionConfig = {
   },
   hooks: {
     beforeChange: [
-      ({ req, operation, data }) => {
+      ({ req, operation, data, originalDoc }) => {
         // On public registration (no user logged in), force 'user' role
         if (operation === 'create' && !req.user) {
           data.roles = ['user']
         }
-        // Prevent non-admins from escalating to admin
+        // Prevent non-admins from escalating to admin: keep whatever roles they had.
+        // (Deleting the key instead fails the "roles is required" validation, which
+        // made every self-edit of an account return 400.)
         if (operation === 'update' && req.user) {
           const userRoles = req.user.roles as string[] | undefined
           if (!userRoles?.includes('admin')) {
-            delete data.roles
+            data.roles = originalDoc?.roles ?? ['user']
           }
         }
         return data
+      },
+    ],
+    beforeDelete: [
+      async ({ id, req }) => {
+        // Everything the person wrote or logged goes with the account. Every one of these
+        // tables has a required user column, so leaving rows behind also made the database
+        // reject the delete itself ("Delete account" failed for anyone who had used the gym).
+        // Order matters: discipline logs point at discipline rules.
+        for (const collection of USER_OWNED_COLLECTIONS) {
+          await req.payload.delete({
+            collection,
+            where: { user: { equals: id } },
+            overrideAccess: true,
+            req,
+          })
+        }
+        // Deleting the account must not leave a PayPal subscription billing forever.
+        try {
+          const user = await req.payload.findByID({
+            collection: 'users',
+            id,
+            depth: 0,
+            overrideAccess: true,
+          })
+          const membership = user.membership
+          if (
+            membership?.provider === 'paypal' &&
+            membership.paypalSubscriptionId &&
+            (membership.status === 'active' || membership.status === 'past_due')
+          ) {
+            await cancelSubscription(membership.paypalSubscriptionId, 'Account deleted')
+          }
+        } catch (err) {
+          req.payload.logger.error(
+            `Could not cancel the PayPal subscription of deleted user ${id}: ${err}`,
+          )
+        }
       },
     ],
     afterChange: [
@@ -153,6 +210,183 @@ export const Users: CollectionConfig = {
       ],
       defaultValue: ['user'],
       required: true,
+    },
+    {
+      name: 'membership',
+      type: 'group',
+      label: 'Membership',
+      // Only an admin (or the server itself, via the /api/membership endpoints) may
+      // change these — otherwise anyone could PATCH themselves into a paid member.
+      access: {
+        create: isAdmin,
+        update: isAdmin,
+      },
+      admin: {
+        description:
+          'Paid membership. PayPal subscribers are kept in sync automatically. To give someone a free membership: status Active, plan Complimentary, provider Manual, and leave "Paid through" empty (or set a date for a time-limited one).',
+      },
+      fields: [
+        {
+          type: 'row',
+          fields: [
+            {
+              name: 'status',
+              type: 'select',
+              defaultValue: 'none',
+              index: true,
+              options: [
+                { label: 'None', value: 'none' },
+                { label: 'Active', value: 'active' },
+                { label: 'Cancelled (access until paid-through date)', value: 'cancelled' },
+                { label: 'Payment failed', value: 'past_due' },
+                { label: 'Expired', value: 'expired' },
+              ],
+            },
+            {
+              name: 'plan',
+              type: 'select',
+              options: [
+                { label: 'Monthly', value: 'monthly' },
+                { label: 'Yearly', value: 'yearly' },
+                { label: 'Complimentary', value: 'complimentary' },
+              ],
+            },
+            {
+              name: 'provider',
+              type: 'select',
+              options: [
+                { label: 'PayPal', value: 'paypal' },
+                { label: 'Manual', value: 'manual' },
+              ],
+            },
+          ],
+        },
+        {
+          type: 'row',
+          fields: [
+            {
+              name: 'startedAt',
+              type: 'date',
+              label: 'Member since',
+            },
+            {
+              name: 'currentPeriodEnd',
+              type: 'date',
+              label: 'Paid through',
+              admin: { date: { pickerAppearance: 'dayAndTime' } },
+            },
+          ],
+        },
+        {
+          type: 'row',
+          fields: [
+            {
+              name: 'price',
+              type: 'number',
+              label: 'Price they pay',
+              admin: {
+                readOnly: true,
+                description: 'Per month or per year, as on their PayPal plan',
+              },
+            },
+            {
+              name: 'foundingMember',
+              type: 'checkbox',
+              label: 'Founding member',
+              admin: { readOnly: true },
+            },
+          ],
+        },
+        {
+          name: 'paypalSubscriptionId',
+          type: 'text',
+          index: true,
+          admin: { readOnly: true },
+        },
+        {
+          name: 'lastSyncedAt',
+          type: 'date',
+          admin: {
+            readOnly: true,
+            date: { pickerAppearance: 'dayAndTime' },
+            description: 'Last time the subscription was checked with PayPal',
+          },
+        },
+        {
+          name: 'emailNotes',
+          type: 'checkbox',
+          defaultValue: true,
+          label: 'Receives the weekly note by email',
+        },
+        {
+          type: 'collapsible',
+          label: 'Contract record (consent, withdrawal, refund)',
+          admin: { initCollapsed: true },
+          fields: [
+            {
+              type: 'row',
+              fields: [
+                {
+                  name: 'subscriptionStartedAt',
+                  type: 'date',
+                  label: 'Current subscription started',
+                  admin: {
+                    readOnly: true,
+                    date: { pickerAppearance: 'dayAndTime' },
+                    description: 'The 14-day withdrawal period runs from here',
+                  },
+                },
+                {
+                  name: 'termsAcceptedAt',
+                  type: 'date',
+                  label: 'Terms accepted',
+                  admin: { readOnly: true, date: { pickerAppearance: 'dayAndTime' } },
+                },
+                {
+                  name: 'termsVersion',
+                  type: 'text',
+                  label: 'Terms version accepted',
+                  admin: { readOnly: true },
+                },
+              ],
+            },
+            {
+              type: 'row',
+              fields: [
+                {
+                  name: 'withdrawnAt',
+                  type: 'date',
+                  label: 'Withdrew from the contract',
+                  admin: {
+                    readOnly: true,
+                    date: { pickerAppearance: 'dayAndTime' },
+                    description:
+                      'Set when the member uses "Withdraw from contract". You must refund everything they paid within 14 days of this date.',
+                  },
+                },
+                {
+                  name: 'refundedAt',
+                  type: 'date',
+                  label: 'Refund sent',
+                  admin: {
+                    description:
+                      'Fill in after you refunded a withdrawal in PayPal — your own record. A refund or chargeback made any other way is filled in by the site, which also ends the membership.',
+                  },
+                },
+                {
+                  name: 'renewalReminderFor',
+                  type: 'date',
+                  label: 'Renewal reminder sent for',
+                  admin: {
+                    readOnly: true,
+                    description: 'Yearly plans get a reminder email before they renew',
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
     },
     {
       name: 'preferences',

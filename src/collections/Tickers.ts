@@ -1,4 +1,5 @@
 import { CollectionConfig, PayloadRequest } from 'payload'
+import { isAdmin } from '../access/adminOnly'
 import {
   MARKET_OPTIONS,
   DEFAULT_MARKET,
@@ -23,7 +24,12 @@ export const Tickers: CollectionConfig = {
     },
   },
   access: {
+    // Sign-up is public, so only admins may write. (Payload's default for an
+    // undefined rule is "any signed-in user".)
+    create: isAdmin,
     read: () => true,
+    update: isAdmin,
+    delete: isAdmin,
   },
   hooks: {
     beforeChange: [
@@ -265,6 +271,7 @@ export const Tickers: CollectionConfig = {
       path: '/refresh-counts',
       method: 'post',
       handler: async (req: PayloadRequest) => {
+        if (!isAdmin({ req })) return Response.json({ error: 'Forbidden' }, { status: 403 })
         try {
           let tickerId: string | number | undefined
 

@@ -1,7 +1,6 @@
 import type { CollectionConfig } from 'payload'
 
-import { authenticated } from '../../access/authenticated'
-import { authenticatedOrPublished } from '../../access/authenticatedOrPublished'
+import { isAdmin } from '../../access/adminOnly'
 import { Archive } from '../../blocks/ArchiveBlock/config'
 import { CallToAction } from '../../blocks/CallToAction/config'
 import { Content } from '../../blocks/Content/config'
@@ -23,17 +22,12 @@ import {
 
 export const Pages: CollectionConfig<'pages'> = {
   slug: 'pages',
-  /*access: {
-    create: authenticated,
-    delete: authenticated,
-    read: authenticatedOrPublished,
-    update: authenticated,
-  },*/
   access: {
-    create: () => true,
+    // Reading stays public; writing was open to everyone (even signed out) — admins only.
+    create: isAdmin,
     read: () => true,
-    update: () => true,
-    delete: () => true,
+    update: isAdmin,
+    delete: isAdmin,
   },
   // This config controls what's populated by default when a page is referenced
   // https://payloadcms.com/docs/queries/select#defaultpopulate-collection-config-property

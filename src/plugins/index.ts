@@ -13,6 +13,11 @@ import { beforeSyncWithSearch } from '@/search/beforeSync'
 
 import { Page, Post } from '@/payload-types'
 import { getServerSideURL } from '@/utilities/getURL'
+import { isAdmin } from '@/access/adminOnly'
+
+// Sign-up is public, and Payload's default for an undefined rule is "any signed-in user",
+// so every plugin collection states its write rules explicitly.
+const adminWrites = { create: isAdmin, update: isAdmin, delete: isAdmin }
 
 const generateTitle: GenerateTitle<Post | Page> = ({ doc }) => {
   return doc?.title ? `${doc.title} | Payload Website Template` : 'Payload Website Template'
@@ -28,6 +33,7 @@ export const plugins: Plugin[] = [
   redirectsPlugin({
     collections: ['pages', 'posts'],
     overrides: {
+      access: adminWrites,
       // @ts-expect-error - This is a valid override, mapped fields don't resolve to the same type
       fields: ({ defaultFields }) => {
         return defaultFields.map((field) => {
@@ -59,7 +65,12 @@ export const plugins: Plugin[] = [
     fields: {
       payment: false,
     },
+    formSubmissionOverrides: {
+      // Visitors may still submit a form; only admins read or remove submissions
+      access: { read: isAdmin, delete: isAdmin },
+    },
     formOverrides: {
+      access: adminWrites,
       fields: ({ defaultFields }) => {
         return defaultFields.map((field) => {
           if ('name' in field && field.name === 'confirmationMessage') {
@@ -85,6 +96,7 @@ export const plugins: Plugin[] = [
     collections: ['posts'],
     beforeSync: beforeSyncWithSearch,
     searchOverrides: {
+      access: { update: isAdmin, delete: isAdmin },
       fields: ({ defaultFields }) => {
         return [...defaultFields, ...searchFields]
       },

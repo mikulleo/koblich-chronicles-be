@@ -6,10 +6,11 @@ export const MindsetConfig: GlobalConfig = {
     group: 'Mental Edge',
   },
   access: {
+    // Admins only over REST/GraphQL. Server-side code reads it through the local API,
+    // which bypasses access control, so it needs no "signed out may read" exception
+    // (that exception made the whole config public).
     read: ({ req }) => {
-      // Allow read from server-side hooks (no user context) or admin users
-      if (!req.user) return true
-      const roles = (req.user as { roles?: string[] }).roles
+      const roles = (req.user as { roles?: string[] } | null)?.roles
       return roles?.includes('admin') ?? false
     },
     update: ({ req }) => {

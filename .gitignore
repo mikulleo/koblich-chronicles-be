@@ -6,6 +6,9 @@ charts.pdf
 tsconfig.tsbuildinfo
 .DS_Store
 .env
+# Local secrets (database password, PayPal secret, admin password, API keys) — never commit
+.env.local
+.env.*.local
 .next
 .vercel
 
@@ -14,3 +17,7 @@ public/media/
 
 public/robots.txt
 public/sitemap*.xml
+
+# Reports generated from other users' private mindset data — never commit
+reports/other-users-*/
+reports/trading-gym-*/

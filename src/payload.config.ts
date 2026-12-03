@@ -26,6 +26,13 @@ import { DisciplineLog } from '@/collections/DisciplineLog'
 import { MindsetEvaluations } from '@/collections/MindsetEvaluations'
 import { TradeSubmissions } from '@/collections/TradeSubmissions'
 import { GymActivity } from '@/collections/GymActivity'
+import { WeeklyNotes } from '@/collections/WeeklyNotes'
+import { MemberQuestions } from '@/collections/MemberQuestions'
+import { SessionRequests } from '@/collections/SessionRequests'
+import { SessionInterest } from '@/collections/SessionInterest'
+import { MembershipConfig } from '@/globals/MembershipConfig'
+import { membershipEndpoints } from '@/membership/endpoints'
+import { startMembershipScheduler } from '@/membership/scheduler'
 import { Footer } from '@/Footer/config'
 import { Header } from '@/Header/config'
 import { MindsetConfig } from '@/globals/MindsetConfig'
@@ -40,6 +47,31 @@ import { startTradeStatsScheduler } from '@/utilities/tradeStats'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
+
+/**
+ * Testing real email delivery without mailing real people: when EMAIL_OVERRIDE_TO is set,
+ * every email this server sends goes to that one address instead (the intended recipient
+ * is shown at the start of the subject). Used by `pnpm dev:local`, whose database is a
+ * copy of production with real users in it. Never set it on the live site.
+ */
+function onlyTo<T extends nodemailer.Transporter>(transport: T, override: string | undefined): T {
+  const to = override?.trim()
+  if (!to) return transport
+  const send = transport.sendMail.bind(transport) as (...args: unknown[]) => unknown
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  ;(transport as any).sendMail = (mail: nodemailer.SendMailOptions, ...rest: unknown[]) =>
+    send(
+      {
+        ...mail,
+        to,
+        cc: undefined,
+        bcc: undefined,
+        subject: `[test, was for ${String(mail.to)}] ${mail.subject ?? ''}`,
+      },
+      ...rest,
+    )
+  return transport
+}
 
 const PAYLOAD_SECRET =
   process.env.PAYLOAD_SECRET || 'temporary_secret_for_build_only_not_for_production'
@@ -97,21 +129,28 @@ export default buildConfig({
     defaultFromName: process.env.SMTP_FROM_NAME || 'Koblich Chronicles',
     skipVerify: true,
     transport: process.env.SMTP_HOST
-      ? nodemailer.createTransport({
-          host: process.env.SMTP_HOST,
-          port: Number(process.env.SMTP_PORT) || 465,
-          secure: process.env.SMTP_SECURE !== 'false',
-          auth: {
-            user: process.env.SMTP_USER,
-            pass: process.env.SMTP_PASS,
-          },
-        })
+      ? onlyTo(
+          nodemailer.createTransport({
+            host: process.env.SMTP_HOST,
+            port: Number(process.env.SMTP_PORT) || 465,
+            secure: process.env.SMTP_SECURE !== 'false',
+            auth: {
+              user: process.env.SMTP_USER,
+              pass: process.env.SMTP_PASS,
+            },
+          }),
+          process.env.EMAIL_OVERRIDE_TO,
+        )
       : process.env.NODE_ENV === 'production'
         ? // No network call to api.nodemailer.com during Docker builds; emails are logged, not sent
           nodemailer.createTransport({ jsonTransport: true })
         : undefined, // Falls back to ethereal test account in dev when SMTP is not configured
   }),
   db: postgresAdapter({
+    // Dev schema push (drizzle) is on by default outside production. Set
+    // PAYLOAD_DB_PUSH=false when pointing a local script at a shared/PROD DB,
+    // so the local (not yet deployed) schema is never pushed to it.
+    push: process.env.PAYLOAD_DB_PUSH === 'false' ? false : undefined,
     pool: {
       connectionString: process.env.DATABASE_URI || '',
       // Connection pool configuration to prevent transaction timeouts
@@ -122,7 +161,7 @@ export default buildConfig({
       allowExitOnIdle: true, // Allow the pool to exit cleanly
     },
   }),
-  collections: [Pages, Posts, Media, Categories, Users, Tags, Tickers, Charts, Trades, Donations, MentalCheckIns, MindsetJournal, DisciplineRules, DisciplineLog, MindsetEvaluations, TradeSubmissions, GymActivity],
+  collections: [Pages, Posts, Media, Categories, Users, Tags, Tickers, Charts, Trades, Donations, MentalCheckIns, MindsetJournal, DisciplineRules, DisciplineLog, MindsetEvaluations, TradeSubmissions, GymActivity, WeeklyNotes, MemberQuestions, SessionRequests, SessionInterest],
   cors: {
     origins: [
       getServerSideURL(),
@@ -133,13 +172,18 @@ export default buildConfig({
       'https://koblich-chronicles-fe-3g6s-leos-mikulkas-projects.vercel.app',
       'https://koblich-chronicles-fe-3g6s.vercel.app',
       'https://www.koblich-chronicles.com',
+      // Extra origins for local work on other ports, comma-separated
+      ...(process.env.EXTRA_CORS_ORIGINS?.split(',').map((origin) => origin.trim()) ?? []),
     ].filter((v): v is string => Boolean(v)),
     headers: ['Content-Range', 'X-Total-Count'],
   },
-  globals: [Header, Footer, MindsetConfig],
+  globals: [Header, Footer, MindsetConfig, MembershipConfig],
+  endpoints: membershipEndpoints,
   onInit: async (payload) => {
     // Daily 10:00 (Prague) refresh of the trade statistics snapshot
     startTradeStatsScheduler(payload)
+    // Reminder email before a yearly membership renews
+    startMembershipScheduler(payload)
   },
   /*meta: {
     titleSuffix: '- Koblich Chronicles',
@@ -171,14 +215,17 @@ export default buildConfig({
   jobs: {
     access: {
       run: ({ req }: { req: PayloadRequest }): boolean => {
-        // Allow logged in users to execute this endpoint (default)
-        if (req.user) return true
+        // Sign-up is public, so only admins may run jobs
+        if (req.user) return Boolean(req.user.roles?.includes('admin'))
 
         // If there is no logged in user, then check
         // for the Vercel Cron secret to be present as an
         // Authorization header:
         const authHeader = req.headers.get('authorization')
-        return authHeader === `Bearer ${process.env.CRON_SECRET}`
+        // Without the guard an unset secret would accept the literal "Bearer undefined"
+        return (
+          Boolean(process.env.CRON_SECRET) && authHeader === `Bearer ${process.env.CRON_SECRET}`
+        )
       },
     },
     tasks: [],

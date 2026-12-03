@@ -17,6 +17,10 @@ import * as migration_20261110_100000_add_action_journal from './20261110_100000
 import * as migration_20261111_100000_add_gratitude_journal from './20261111_100000_add_gratitude_journal';
 import * as migration_20261111_120000_add_pre_market_notes_three_ps from './20261111_120000_add_pre_market_notes_three_ps';
 import * as migration_20261116_100000_update_mindset_model_ids_claude_5_5 from './20261116_100000_update_mindset_model_ids_claude_5_5';
+import * as migration_20261130_100000_add_membership from './20261130_100000_add_membership';
+import * as migration_20261201_100000_add_founding_member_price from './20261201_100000_add_founding_member_price';
+import * as migration_20261201_200000_qa_answer_within_days from './20261201_200000_qa_answer_within_days';
+import * as migration_20261203_100000_open_session_survey from './20261203_100000_open_session_survey';
 
 export const migrations = [
   {
@@ -113,5 +117,25 @@ export const migrations = [
     up: migration_20261116_100000_update_mindset_model_ids_claude_5_5.up,
     down: migration_20261116_100000_update_mindset_model_ids_claude_5_5.down,
     name: '20261116_100000_update_mindset_model_ids_claude_5_5',
+  },
+  {
+    up: migration_20261130_100000_add_membership.up,
+    down: migration_20261130_100000_add_membership.down,
+    name: '20261130_100000_add_membership',
+  },
+  {
+    up: migration_20261201_100000_add_founding_member_price.up,
+    down: migration_20261201_100000_add_founding_member_price.down,
+    name: '20261201_100000_add_founding_member_price',
+  },
+  {
+    up: migration_20261201_200000_qa_answer_within_days.up,
+    down: migration_20261201_200000_qa_answer_within_days.down,
+    name: '20261201_200000_qa_answer_within_days',
+  },
+  {
+    up: migration_20261203_100000_open_session_survey.up,
+    down: migration_20261203_100000_open_session_survey.down,
+    name: '20261203_100000_open_session_survey',
   },
 ];

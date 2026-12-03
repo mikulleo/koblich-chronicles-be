@@ -1,5 +1,7 @@
 import { CollectionConfig } from 'payload'
 
+import { isAdmin } from '../access/adminOnly'
+
 export const Donations: CollectionConfig = {
   slug: 'donations',
   admin: {
@@ -8,10 +10,13 @@ export const Donations: CollectionConfig = {
     group: 'Finances',
   },
   access: {
-    create: () => true, // Anyone can create a donation
-    read: () => true, // Public read access
-    //update: ({ req }) => req.user?.roles?.includes('admin'), // Only admins can update
-    //delete: ({ req }) => req.user?.roles?.includes('admin'), // Only admins can delete
+    // Donation records hold donor names and emails: admins only. Visitors never touch
+    // this collection directly — /api/donations and the PayPal routes write through
+    // the local API, which bypasses these rules.
+    create: isAdmin,
+    read: isAdmin,
+    update: isAdmin,
+    delete: isAdmin,
   },
   fields: [
     {

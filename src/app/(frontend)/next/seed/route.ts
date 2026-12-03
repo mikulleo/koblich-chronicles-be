@@ -12,7 +12,10 @@ export async function POST(): Promise<Response> {
   // Authenticate by passing request headers
   const { user } = await payload.auth({ headers: requestHeaders })
 
-  if (!user) {
+  // Seeding WIPES pages, posts, media, categories and forms before writing the template
+  // demo content. Sign-up is public, so "signed in" is not enough: admins only, and only
+  // when ALLOW_SEED=true is set on purpose (never on the live site).
+  if (!user?.roles?.includes('admin') || process.env.ALLOW_SEED !== 'true') {
     return new Response('Action forbidden.', { status: 403 })
   }
 

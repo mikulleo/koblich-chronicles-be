@@ -1,4 +1,5 @@
 import { CollectionConfig } from 'payload';
+import { isAdmin } from '../access/adminOnly'
 
 export const Tags: CollectionConfig = {
   slug: 'tags',
@@ -7,7 +8,12 @@ export const Tags: CollectionConfig = {
     defaultColumns: ['name', 'color', 'chartsCount'],
   },
   access: {
+    // Sign-up is public, so only admins may write. (Payload's default for an
+    // undefined rule is "any signed-in user".)
+    create: isAdmin,
     read: () => true,
+    update: isAdmin,
+    delete: isAdmin,
   },
   fields: [
     {

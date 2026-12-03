@@ -1,4 +1,6 @@
-import type { SerializedEditorState } from 'lexical'
+// Payload re-exports lexical; the bare 'lexical' package is not a direct dependency
+// and only resolved locally through pnpm hoisting (it broke the Railway build).
+import type { SerializedEditorState } from '@payloadcms/richtext-lexical/lexical'
 
 import {
   BlockquoteFeature,
